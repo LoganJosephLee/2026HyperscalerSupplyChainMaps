@@ -1,15 +1,15 @@
 {
  "meta": {
-  "built": "2026-11-19",
+  "built": "2026-12-02",
   "newest_source_date": "2026-08-18",
   "sec_data_as_of": "2026-08-18",
   "company_count": 93,
-  "relationship_count": 143,
-  "citation_count": 237,
+  "relationship_count": 193,
+  "citation_count": 295,
   "citations_by_type": {
-   "sec_filing": 158,
-   "company": 68,
-   "press": 11
+   "sec_filing": 165,
+   "company": 116,
+   "press": 14
   },
   "source_types": {
    "sec_filing": "SEC filing",
@@ -27,7 +27,7 @@
    "acquires": "agreed to buy",
    "unclear": "has a relationship with"
   },
-  "unverified_web_quotes": 6
+  "unverified_web_quotes": 2
  },
  "layers": [
   {
@@ -170,7 +170,7 @@
     }
    },
    "is_seed": true,
-   "degree": 11
+   "degree": 17
   },
   {
    "id": "cik-0001018724",
@@ -196,7 +196,7 @@
     }
    },
    "is_seed": true,
-   "degree": 14
+   "degree": 18
   },
   {
    "id": "cik-0000002488",
@@ -222,7 +222,7 @@
     }
    },
    "is_seed": false,
-   "degree": 16
+   "degree": 20
   },
   {
    "id": "cik-0001047127",
@@ -274,7 +274,7 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "cik-0000320193",
@@ -366,7 +366,7 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "name-advanced-semiconductor-engineering",
@@ -418,7 +418,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "name-bizlink-technology",
@@ -458,7 +458,7 @@
    "summary": "Makes fuel cells that generate power on site; it is deploying them at some Oracle Cloud data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0001823945",
@@ -472,7 +472,7 @@
    "summary": "An investment firm whose funds co-own Meta's Hyperion data center campus.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0001730168",
@@ -498,7 +498,7 @@
     }
    },
    "is_seed": false,
-   "degree": 9
+   "degree": 12
   },
   {
    "id": "cik-0001533232",
@@ -616,7 +616,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0001819989",
@@ -656,7 +656,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0000820318",
@@ -745,7 +745,7 @@
     "verified": {
      "method": "Fetched the page and matched the quote word for word",
      "status": "found",
-     "checked": "2026-11-19"
+     "checked": "2026-12-02"
     }
    },
    "is_seed": false,
@@ -815,7 +815,7 @@
     }
    },
    "is_seed": false,
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "cik-0001571996",
@@ -841,7 +841,7 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "cik-0001297996",
@@ -893,7 +893,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "cik-0001101302",
@@ -933,7 +933,7 @@
    "summary": "A utility; Louisiana regulators approved its plan to build three gas plants to power Meta's Hyperion data center.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0001101239",
@@ -959,7 +959,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 2
   },
   {
    "id": "cik-0000746515",
@@ -1037,7 +1037,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "cik-0000866374",
@@ -1077,7 +1077,7 @@
    "summary": "An AI cloud platform. It leases data center capacity from TeraWulf and Cipher and is building Anthropic's data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "name-hon-hai-precision-industry",
@@ -1103,7 +1103,7 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "cik-0001859392",
@@ -1143,7 +1143,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "cik-0001709048",
@@ -1221,7 +1221,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0000051143",
@@ -1247,7 +1247,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0000050863",
@@ -1273,7 +1273,7 @@
     }
    },
    "is_seed": false,
-   "degree": 6
+   "degree": 10
   },
   {
    "id": "name-intersect",
@@ -1310,7 +1310,7 @@
     "verified": {
      "method": "Fetched the page and matched the quote word for word",
      "status": "found",
-     "checked": "2026-11-19"
+     "checked": "2026-12-02"
     }
    },
    "is_seed": false,
@@ -1366,7 +1366,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "name-kairos-power",
@@ -1481,11 +1481,11 @@
     "verified": {
      "method": "Fetched the page and matched the quote word for word",
      "status": "found",
-     "checked": "2026-11-19"
+     "checked": "2026-12-02"
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0000018926",
@@ -1511,7 +1511,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 5
   },
   {
    "id": "cik-0001633978",
@@ -1563,7 +1563,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "cik-0001326801",
@@ -1589,7 +1589,7 @@
     }
    },
    "is_seed": true,
-   "degree": 12
+   "degree": 19
   },
   {
    "id": "cik-0000723125",
@@ -1641,7 +1641,7 @@
     }
    },
    "is_seed": true,
-   "degree": 15
+   "degree": 21
   },
   {
    "id": "cik-0001513845",
@@ -1664,11 +1664,11 @@
     "verified": {
      "method": "Fetched the page and matched the quote word for word",
      "status": "found",
-     "checked": "2026-11-19"
+     "checked": "2026-12-02"
     }
    },
    "is_seed": false,
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "cik-0000753308",
@@ -1679,10 +1679,10 @@
    "cik": 753308,
    "files_with_sec": true,
    "layer": "power",
-   "summary": "A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant.",
+   "summary": "A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant, and it has about 2.5 GW of clean energy contracts with Meta.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 4
   },
   {
    "id": "cik-0000924613",
@@ -1708,7 +1708,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "name-nscale",
@@ -1719,10 +1719,10 @@
    "cik": null,
    "files_with_sec": false,
    "layer": "neocloud",
-   "summary": "An AI cloud company with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.",
+   "summary": "An AI cloud company backed by NVIDIA, Dell and Nokia, with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 5
   },
   {
    "id": "cik-0001045810",
@@ -1748,7 +1748,7 @@
     }
    },
    "is_seed": false,
-   "degree": 25
+   "degree": 37
   },
   {
    "id": "cik-0001849056",
@@ -1759,10 +1759,10 @@
    "cik": 1849056,
    "files_with_sec": true,
    "layer": "power",
-   "summary": "An energy company Vertiv is working with to explore power for future data centers.",
+   "summary": "Develops small modular nuclear reactors. Meta has committed funding for its early development work, and Equinix and Vertiv also work with it.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 3
   },
   {
    "id": "name-openai",
@@ -1788,7 +1788,7 @@
     }
    },
    "is_seed": false,
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "cik-0001341439",
@@ -1814,7 +1814,7 @@
     }
    },
    "is_seed": true,
-   "degree": 6
+   "degree": 9
   },
   {
    "id": "cik-0000804328",
@@ -1866,7 +1866,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 2
   },
   {
    "id": "name-samsung-electronics",
@@ -1981,10 +1981,10 @@
    "cik": null,
    "files_with_sec": false,
    "layer": "other",
-   "summary": "A Japanese investment group. It has put $30 billion into OpenAI through its Vision Fund 2.",
+   "summary": "A Japanese investment group. It has put $30 billion into OpenAI and $2 billion into Intel.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "name-siliconware-precision-industries",
@@ -2036,7 +2036,7 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "degree": 6
   },
   {
    "id": "cik-0000883241",
@@ -2062,7 +2062,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 2
   },
   {
    "id": "cik-0001622536",
@@ -2142,7 +2142,7 @@
     }
    },
    "is_seed": false,
-   "degree": 0
+   "degree": 1
   },
   {
    "id": "cik-0001046179",
@@ -2168,7 +2168,7 @@
     }
    },
    "is_seed": false,
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "cik-0001033767",
@@ -2194,7 +2194,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "cik-0001090727",
@@ -2306,6 +2306,45 @@
  "edges": [
   {
    "source": "cik-0000002488",
+   "target": "cik-0000051143",
+   "deals": [
+    {
+     "id": "amd-ibm-mi300x",
+     "relationship": "supplies",
+     "what": "AMD Instinct MI300X accelerators offered as a service on IBM Cloud",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "IBM (NYSE: IBM) and AMD have announced a collaboration to deploy AMD Instinct MI300X accelerators as a service on IBM Cloud.",
+       "url": "https://newsroom.ibm.com/2024-11-18-ibm-expands-its-ai-accelerator-offerings-announces-collaboration-with-amd",
+       "publisher": "IBM",
+       "type": "company",
+       "date": "2024-11-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000002488--cik-0000051143",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-11-18"
+  },
+  {
+   "source": "cik-0000002488",
    "target": "cik-0000789019",
    "deals": [
     {
@@ -2328,7 +2367,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2342,6 +2381,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-06-12"
+  },
+  {
+   "source": "cik-0000002488",
+   "target": "cik-0001018724",
+   "deals": [
+    {
+     "id": "amd-amzn-epyc",
+     "relationship": "supplies",
+     "what": "AMD EPYC processors for Amazon EC2 cloud instances",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "AMD (NASDAQ: AMD) announced Amazon Web Services, Inc. (AWS) has expanded its AMD EPYC™ processor-based offerings with the general availability of general-purpose Amazon EC2 M6a instances.",
+       "url": "https://ir.amd.com/news-events/press-releases/detail/1035/amd-epyc-processor-offerings-continue-to-grow-at-aws-with-new-instances-for-general-purpose-compute",
+       "publisher": "AMD",
+       "type": "company",
+       "date": "2021-11-30",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000002488--cik-0001018724",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2021-11-30"
   },
   {
    "source": "cik-0000002488",
@@ -2367,7 +2445,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2406,7 +2484,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2420,6 +2498,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-10-14"
+  },
+  {
+   "source": "cik-0000002488",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "amd-googl-epyc",
+     "relationship": "supplies",
+     "what": "AMD EPYC processors for Google Cloud C4D virtual machines",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Powered by 5th Gen AMD EPYC processors (Turin) paired with Google Titanium's latest advancements",
+       "url": "https://cloud.google.com/blog/products/compute/c4d-vms-unparalleled-performance-for-business-workloads",
+       "publisher": "Google Cloud",
+       "type": "company",
+       "date": "",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000002488--cik-0001652044",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": ""
   },
   {
    "source": "cik-0000002488",
@@ -2496,6 +2613,162 @@
    "latest_date": "2026-02-04"
   },
   {
+   "source": "cik-0000018926",
+   "target": "cik-0000789019",
+   "deals": [
+    {
+     "id": "lumn-msft",
+     "relationship": "supplies",
+     "what": "Dedicated fiber network capacity between Microsoft's data centers (Private Connectivity Fabric)",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Lumen's Private Connectivity Fabric℠ expands Microsoft's network capacity and capability to support rising demand on datacenters.",
+       "url": "https://ir.lumen.com/news/news-details/2024/Microsoft-and-Lumen-Technologies-partner-to-power-the-future-of-AI-and-enable-digital-transformation-to-benefit-hundreds-of-millions-of-customers/default.aspx",
+       "publisher": "Lumen",
+       "type": "company",
+       "date": "2024-07-24",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000018926--cik-0000789019",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-07-24"
+  },
+  {
+   "source": "cik-0000018926",
+   "target": "cik-0001018724",
+   "deals": [
+    {
+     "id": "lumn-amzn",
+     "relationship": "supplies",
+     "what": "Private fiber connections between AWS Regions and Local Zones",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Through its Private Connectivity FabricSM solution, Lumen will provide dedicated infrastructure with private fiber connections between AWS Regions and Local Zones.",
+       "url": "https://www.nasdaq.com/press-release/lumen-and-aws-partner-unlock-power-generative-ai-through-enhanced-network-operations",
+       "publisher": "Lumen and AWS (press release via Nasdaq)",
+       "type": "company",
+       "date": "2024-10-30",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000018926--cik-0001018724",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-10-30"
+  },
+  {
+   "source": "cik-0000018926",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "lumn-meta",
+     "relationship": "supplies",
+     "what": "Dedicated network capacity for Meta's AI infrastructure",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Lumen Technologies (NYSE: LUMN) and Meta are partnering to significantly increase Meta's network capacity and help drive its bold AI ambitions.",
+       "url": "https://www.vktr.com/the-wire/lumen-and-meta-partner-to-drive-ai-network-expansion",
+       "publisher": "Lumen (press release via VKTR)",
+       "type": "company",
+       "date": "2024-10-21",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000018926--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-10-21"
+  },
+  {
+   "source": "cik-0000018926",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "lumn-googl",
+     "relationship": "supplies",
+     "what": "Dedicated fiber to expand Google's network",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Lumen Private Connectivity Fabric℠ will expand Google's network to support demand growth for Google Cloud's products and AI innovations",
+       "url": "https://gurufocus.com/news/2583634",
+       "publisher": "Lumen (press release via GuruFocus)",
+       "type": "company",
+       "date": "2024-11-05",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000018926--cik-0001652044",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-11-05"
+  },
+  {
    "source": "cik-0000050863",
    "target": "cik-0000789019",
    "deals": [
@@ -2524,15 +2797,15 @@
       },
       {
        "quote": "Microsoft CEO Satya Nadella shares that Microsoft has chosen a chip design it plans to produce on the Intel 18A process.",
-       "url": "https://newsroom.intel.com/intel-foundry/foundry-news-roadmaps-updates",
+       "url": "https://newsroom.intel.cn/?p=2757",
        "publisher": "Intel",
        "type": "company",
        "date": "2024-02-21",
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and matched the quote word for word",
-        "status": "unreachable",
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
         "checked": "2026-11-19"
        }
       }
@@ -2603,6 +2876,45 @@
   },
   {
    "source": "cik-0000050863",
+   "target": "cik-0001033767",
+   "deals": [
+    {
+     "id": "intc-umc-12nm",
+     "relationship": "partners_with",
+     "what": "Developing a 12-nanometer chipmaking process, to be made in Intel fabs in Arizona",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "and United Microelectronics Corporation (NYSE: UMC; TWSE: 2303) (“UMC”), a leading global semiconductor foundry, today announced that they will collaborate on the development of a 12-nanometer semiconductor process platform",
+       "url": "https://www.umc.com/en/News/press_release/Content/corporate/20240125",
+       "publisher": "UMC",
+       "type": "company",
+       "date": "2024-01-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000050863--cik-0001033767",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-01-25"
+  },
+  {
+   "source": "cik-0000050863",
    "target": "cik-0001045810",
    "deals": [
     {
@@ -2625,7 +2937,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2639,6 +2951,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-09-18"
+  },
+  {
+   "source": "cik-0000050863",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "intc-googl-ipu",
+     "relationship": "supplies",
+     "what": "The E2000 infrastructure chip, co-designed with Google Cloud, plus Xeon CPUs for Google Cloud servers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Intel Corp and Alphabet Inc's Google Cloud on Tuesday said they have launched a co-designed chip that can make data centers more secure and efficient.",
+       "url": "https://finance.yahoo.com/news/intel-google-cloud-launch-chip-121343898.html",
+       "publisher": "Reuters (via Yahoo Finance)",
+       "type": "press",
+       "date": "2022-10-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000050863--cik-0001652044",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2022-10-11"
   },
   {
    "source": "cik-0000050863",
@@ -2701,7 +3052,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -2715,7 +3066,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2939,7 +3290,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -2993,6 +3344,45 @@
   },
   {
    "source": "cik-0000753308",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "nee-meta-ppas",
+     "relationship": "supplies",
+     "what": "About 2.5 GW of solar power and storage under 11 power purchase agreements and two storage agreements",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "(Meta), one of the world's leading technology companies, have reached approximately 2.5 gigawatts (GW) of clean energy contracts.",
+       "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2025/12-08-2025-123107665",
+       "publisher": "NextEra Energy",
+       "type": "company",
+       "date": "2025-12-08",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000753308--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-12-08"
+  },
+  {
+   "source": "cik-0000753308",
    "target": "cik-0001652044",
    "deals": [
     {
@@ -3015,7 +3405,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -3029,7 +3419,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -3096,6 +3486,84 @@
   },
   {
    "source": "cik-0000789019",
+   "target": "cik-0001048911",
+   "deals": [
+    {
+     "id": "fdx-msft",
+     "relationship": "partners_with",
+     "what": "A multiyear collaboration on logistics software built on Microsoft Azure",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Together, FedEx and Microsoft aim to create opportunities for their customers through multiple joint offerings powered by Azure and Dynamics 365",
+       "url": "https://news.microsoft.com/2020/05/18/fedex-and-microsoft-join-forces-to-transform-commerce/",
+       "publisher": "Microsoft",
+       "type": "company",
+       "date": "2020-05-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000789019--cik-0001048911",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2020-05-18"
+  },
+  {
+   "source": "cik-0000789019",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "msft-meta-azure",
+     "relationship": "supplies",
+     "what": "Azure cloud computing for Meta AI research",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Now, the Meta AI team is expanding their usage and bringing more cutting-edge machine learning training workloads to Azure to help further advance their leading AI research.",
+       "url": "https://azure.microsoft.com/ja-jp/blog/meta-selects-azure-as-strategic-cloud-provider-to-advance-ai-innovation-and-deepen-pytorch-collaboration/",
+       "publisher": "Microsoft Azure",
+       "type": "company",
+       "date": "2022-05-24",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000789019--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2022-05-24"
+  },
+  {
+   "source": "cik-0000789019",
    "target": "name-anthropic",
    "deals": [
     {
@@ -3118,7 +3586,32 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    },
+    {
+     "id": "msft-anthropic-invest",
+     "relationship": "invests_in",
+     "what": "A commitment to invest up to $5 billion in Anthropic",
+     "what_is_label": false,
+     "amount": "up to $5 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "As part of the partnership, NVIDIA and Microsoft are committing to invest up to $10 billion and up to $5 billion respectively in Anthropic.",
+       "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+       "publisher": "Anthropic",
+       "type": "company",
+       "date": "2025-11-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -3180,7 +3673,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -3205,7 +3698,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -3283,6 +3776,84 @@
    "latest_date": "2026-08-14"
   },
   {
+   "source": "cik-0000833444",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "jci-nvda",
+     "relationship": "partners_with",
+     "what": "Cooling reference designs for gigawatt-scale AI data centers built on NVIDIA's DSX architecture",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "By supporting the NVIDIA DSX reference architecture and improving water and energy efficiency in the cooling process",
+       "url": "https://marketchameleon.com/PressReleases/i/2242324/JCI/johnson-controls-launches-series-of-thermal-management",
+       "publisher": "Johnson Controls (press release via Market Chameleon)",
+       "type": "company",
+       "date": "2026-02-02",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000833444--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2026-02-02"
+  },
+  {
+   "source": "cik-0000858877",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "csco-nvda",
+     "relationship": "partners_with",
+     "what": "Cisco Silicon One chips become part of NVIDIA's Spectrum-X Ethernet networking platform",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "NVIDIA will enable Cisco Silicon One coupled with NVIDIA SuperNICs to become part of the NVIDIA Spectrum-X Ethernet networking platform.",
+       "url": "https://investor.cisco.com/news/news-details/2025/Cisco-Expands-Partnership-with-NVIDIA-to-Accelerate-AI-Adoption-in-the-Enterprise/default.aspx",
+       "publisher": "Cisco",
+       "type": "company",
+       "date": "2025-02-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000858877--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-02-25"
+  },
+  {
    "source": "cik-0000866374",
    "target": "cik-0001018724",
    "deals": [
@@ -3318,6 +3889,44 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2026-05-20"
+  },
+  {
+   "source": "cik-0000883241",
+   "target": "cik-0000789019",
+   "deals": [
+    {
+     "id": "snps-msft",
+     "relationship": "partners_with",
+     "what": "A chip-design (EDA) software service built with Microsoft Azure",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Our Synopsys Cloud offering provides customers additional options for accessing our EDA products in their own cloud environments and in the industry's first EDA Software-as-a-Service solution developed in partnership with Microsoft Azure.",
+       "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+       "publisher": "Synopsys 10-K",
+       "type": "sec_filing",
+       "date": "2025-12-22",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000883241--cik-0000789019",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-12-22"
   },
   {
    "source": "cik-0000897723",
@@ -3491,6 +4100,84 @@
    "latest_date": "2026-02-17"
   },
   {
+   "source": "cik-0000924613",
+   "target": "name-nscale",
+   "deals": [
+    {
+     "id": "nok-nscale-invest",
+     "relationship": "invests_in",
+     "what": "Part of Nscale's $1.1 billion Series B round",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "The financing was led by Aker ASA, with continued support from existing shareholders, including Sandton Capital, and participation from Blue Owl Managed Funds, Dell, Fidelity Management & Research Company, G Squared, Nokia, NVIDIA, Point72 and T.Capital.",
+       "url": "https://nscale.com/press-releases/nscale-series-b",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-09-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000924613--name-nscale",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-09-25"
+  },
+  {
+   "source": "cik-0000936395",
+   "target": "cik-0000018926",
+   "deals": [
+    {
+     "id": "cien-lumn",
+     "relationship": "supplies",
+     "what": "Coherent optical equipment for Lumen's network, which carries traffic for cloud and AI customers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Lumen Technologies (NYSE:LUMN), the trusted network for AI, is enhancing its network with Ciena’s (NYSE:CIEN) coherent optical innovations.",
+       "url": "https://ciena.com/about/newsroom/press-releases/lumen-selects-ciena-optical-tech-to-support-ai-workloads",
+       "publisher": "Ciena",
+       "type": "company",
+       "date": "2025-02-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000936395--cik-0000018926",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-02-25"
+  },
+  {
    "source": "cik-0000937966",
    "target": "cik-0000050863",
    "deals": [
@@ -3505,29 +4192,29 @@
      "evidence": [
       {
        "quote": "Intel Foundry has received and assembled the industry’s first High Numerical Aperture (High NA) Extreme Ultraviolet (EUV) lithography system.",
-       "url": "https://www.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
+       "url": "https://download-software.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
        "publisher": "Intel",
        "type": "company",
        "date": "",
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and matched the quote word for word",
-        "status": "unreachable",
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
         "checked": "2026-11-19"
        }
       },
       {
        "quote": "High NA EUV is the next-generation lithography system developed by ASML following decades of collaboration with Intel.",
-       "url": "https://www.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
+       "url": "https://download-software.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
        "publisher": "Intel",
        "type": "company",
        "date": "",
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and matched the quote word for word",
-        "status": "unreachable",
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
         "checked": "2026-11-19"
        }
       }
@@ -3542,6 +4229,83 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": ""
+  },
+  {
+   "source": "cik-0000937966",
+   "target": "cik-0001046179",
+   "deals": [
+    {
+     "id": "asml-tsm-award",
+     "relationship": "supplies",
+     "what": "Lithography systems; TSMC gave ASML a supplier award in November 2025",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "In November 2025, we were honored to receive the TSMC Supplier 'Excellence in Green Manufacturing' Award",
+       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+       "publisher": "ASML 20-F",
+       "type": "sec_filing",
+       "date": "2026-02-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000937966--cik-0001046179",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-02-25"
+  },
+  {
+   "source": "cik-0001018724",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "amzn-meta-aws",
+     "relationship": "supplies",
+     "what": "AWS compute, storage, database and security services",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "announced that Meta (NASDAQ: FB) has deepened its relationship with AWS as a strategic cloud provider.",
+       "url": "https://press.aboutamazon.com/2021/12/meta-selects-aws-as-key-long-term-strategic-cloud-provider",
+       "publisher": "Amazon",
+       "type": "company",
+       "date": "2021-12-01",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001018724--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2021-12-01"
   },
   {
    "source": "cik-0001018724",
@@ -3590,7 +4354,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -3654,7 +4418,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -3668,7 +4432,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4190,7 +4954,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -4243,7 +5007,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4335,6 +5099,84 @@
   },
   {
    "source": "cik-0001045810",
+   "target": "cik-0000883241",
+   "deals": [
+    {
+     "id": "nvda-snps-invest",
+     "relationship": "invests_in",
+     "what": "$2 billion of Synopsys stock, as part of a partnership on chip design and engineering software",
+     "what_is_label": false,
+     "amount": "$2 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "NVIDIA invested $2 billion in Synopsys common stock.",
+       "url": "https://news.synopsys.com/2025-12-01-NVIDIA-and-Synopsys-Announce-Strategic-Partnership-to-Revolutionize-Engineering-and-Design",
+       "publisher": "Synopsys",
+       "type": "company",
+       "date": "2025-12-01",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--cik-0000883241",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-12-01"
+  },
+  {
+   "source": "cik-0001045810",
+   "target": "cik-0000924613",
+   "deals": [
+    {
+     "id": "nvda-nok-invest",
+     "relationship": "invests_in",
+     "what": "$1 billion of Nokia shares, alongside a partnership on AI for mobile networks",
+     "what_is_label": false,
+     "amount": "$1 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "NVIDIA will also invest $1 billion in Nokia at a subscription price of $6.01 per share.",
+       "url": "https://www.nokia.com/about-us/news/releases/2025/10/28/nvidia-and-nokia-to-pioneer-the-ai-platform-for-6g-powering-americas-return-to-telecommunications-leadership/",
+       "publisher": "Nokia",
+       "type": "company",
+       "date": "2025-10-28",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--cik-0000924613",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-10-28"
+  },
+  {
+   "source": "cik-0001045810",
    "target": "cik-0001018724",
    "deals": [
     {
@@ -4357,7 +5199,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4396,7 +5238,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -4410,7 +5252,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4449,7 +5291,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4500,6 +5342,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-08-28"
+  },
+  {
+   "source": "cik-0001045810",
+   "target": "cik-0001513845",
+   "deals": [
+    {
+     "id": "nvda-nbis-invest",
+     "relationship": "invests_in",
+     "what": "Part of Nebius's $700 million private placement in December 2024",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "today announced that it has entered into definitive agreements for a USD 700 million private placement financing from a select group of institutional and accredited investors, including participation from Accel, NVIDIA, and certain accounts managed by Orbis Investments.",
+       "url": "https://nebius.com/newsroom/nebius-announces-oversubscribed-strategic-equity-financing-of-usd-700-million-to-accelerate-roll-out-of-full-stack-ai-infrastructure",
+       "publisher": "Nebius",
+       "type": "company",
+       "date": "2024-12-02",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--cik-0001513845",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2024-12-02"
   },
   {
    "source": "cik-0001045810",
@@ -4563,7 +5444,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4716,6 +5597,45 @@
   },
   {
    "source": "cik-0001045810",
+   "target": "cik-0001835632",
+   "deals": [
+    {
+     "id": "nvda-mrvl-invest",
+     "relationship": "invests_in",
+     "what": "$2 billion invested in Marvell, alongside an NVLink Fusion partnership",
+     "what_is_label": false,
+     "amount": "$2 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "In addition, NVIDIA has invested $2 billion in Marvell.",
+       "url": "https://www.marvell.com/company/newsroom/nvidia-ai-ecosystem-expands-marvell-joins-forces-through-nvlink-fusion.html",
+       "publisher": "Marvell",
+       "type": "company",
+       "date": "2026-03-31",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--cik-0001835632",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2026-03-31"
+  },
+  {
+   "source": "cik-0001045810",
    "target": "name-anthropic",
    "deals": [
     {
@@ -4738,7 +5658,32 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nvda-anthropic-invest",
+     "relationship": "invests_in",
+     "what": "A commitment to invest up to $10 billion in Anthropic",
+     "what_is_label": false,
+     "amount": "up to $10 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "As part of the partnership, NVIDIA and Microsoft are committing to invest up to $10 billion and up to $5 billion respectively in Anthropic.",
+       "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+       "publisher": "Anthropic",
+       "type": "company",
+       "date": "2025-11-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4749,9 +5694,112 @@
     "company"
    ],
    "strongest_source": "company",
-   "kind": "undirected",
+   "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-11-18"
+  },
+  {
+   "source": "cik-0001045810",
+   "target": "name-lambda",
+   "deals": [
+    {
+     "id": "nvda-lambda",
+     "relationship": "supplies",
+     "what": "Tens of thousands of NVIDIA GPUs, including GB300 NVL72 systems, for Lambda's Microsoft deal",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Lambda, the Superintelligence Cloud, today announced a multibillion-dollar agreement with Microsoft to deploy AI infrastructure powered by tens of thousands of NVIDIA GPUs, including NVIDIA GB300 NVL72 systems.",
+       "url": "https://lambda.ai/blog/lambda-announces-multibillion-dollar-agreement-with-microsoft-to-deploy-ai-infrastructure-powered-by-tens-of-thousands-of-nvidia-gpus",
+       "publisher": "Lambda",
+       "type": "company",
+       "date": "2025-11-03",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--name-lambda",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-11-03"
+  },
+  {
+   "source": "cik-0001045810",
+   "target": "name-nscale",
+   "deals": [
+    {
+     "id": "nvda-nscale-invest",
+     "relationship": "invests_in",
+     "what": "Part of Nscale's $1.1 billion Series B round",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "The financing was led by Aker ASA, with continued support from existing shareholders, including Sandton Capital, and participation from Blue Owl Managed Funds, Dell, Fidelity Management & Research Company, G Squared, Nokia, NVIDIA, Point72 and T.Capital.",
+       "url": "https://nscale.com/press-releases/nscale-series-b",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-09-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    },
+    {
+     "id": "nvda-nscale-gpus",
+     "relationship": "supplies",
+     "what": "About 200,000 NVIDIA GB300 GPUs for Nscale's Microsoft deal",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Nscale today announced it has signed an expanded deal with Microsoft to approximately 200,000 NVIDIA GB300 GPUs of hyperscale NVIDIA AI infrastructure across Europe and the U.S.",
+       "url": "https://www.nscale.com/press-releases/nscale-microsoft-2025",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-10-15",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--name-nscale",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-10-15"
   },
   {
    "source": "cik-0001045810",
@@ -4777,7 +5825,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4802,7 +5850,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -4930,7 +5978,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -5019,7 +6067,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -5312,16 +6360,16 @@
       },
       {
        "quote": "Under the agreement, TSMC will contract turnkey advanced packaging and test services from Amkor in their planned facility in Peoria, Arizona.",
-       "url": "https://www.businesswire.com/news/home/20241003738370/en",
-       "publisher": "Amkor and TSMC (via Business Wire)",
+       "url": "https://www.silicon.co.uk/press-release/amkor-and-tsmc-to-expand-partnership-and-collaborate-on-advanced-packaging-in-arizona",
+       "publisher": "Amkor and TSMC (press release via Silicon UK)",
        "type": "company",
        "date": "2024-10-03",
        "context": null,
        "note": null,
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
-        "status": "unreachable",
-        "checked": "2026-11-19"
+        "status": "found",
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -5422,6 +6470,82 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2026-06-15"
+  },
+  {
+   "source": "cik-0001050915",
+   "target": "cik-0000065984",
+   "deals": [
+    {
+     "id": "pwr-etr",
+     "relationship": "supplies",
+     "what": "Electric infrastructure services; Entergy is one of Quanta's representative customers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "l PG&E Corporation l Entergy Corporation l Puget Sound Energy, Inc.",
+       "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+       "publisher": "Quanta Services 10-K",
+       "type": "sec_filing",
+       "date": "2026-02-19",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001050915--cik-0000065984",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-02-19"
+  },
+  {
+   "source": "cik-0001050915",
+   "target": "cik-0000753308",
+   "deals": [
+    {
+     "id": "pwr-nee",
+     "relationship": "supplies",
+     "what": "Electric infrastructure services; NextEra is one of Quanta's representative customers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Representative customers include: l American Electric Power Company, Inc. l National Grid plc l CenterPoint Energy, Inc. l NextEra Energy, Inc.",
+       "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+       "publisher": "Quanta Services 10-K",
+       "type": "sec_filing",
+       "date": "2026-02-19",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001050915--cik-0000753308",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-02-19"
   },
   {
    "source": "cik-0001083301",
@@ -5587,7 +6711,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -5679,6 +6803,204 @@
    "latest_date": "2026-02-13"
   },
   {
+   "source": "cik-0001326801",
+   "target": "cik-0001849056",
+   "deals": [
+    {
+     "id": "meta-oklo-funding",
+     "relationship": "finances",
+     "what": "Funding for early procurement and development of Oklo's planned nuclear plant in Ohio",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Meta’s funding commitment in support of early procurement and development activity is a major step in moving advanced nuclear forward",
+       "url": "https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/",
+       "publisher": "Meta",
+       "type": "company",
+       "date": "2026-01-09",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001326801--cik-0001849056",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2026-01-09"
+  },
+  {
+   "source": "cik-0001341439",
+   "target": "cik-0000789019",
+   "deals": [
+    {
+     "id": "orcl-msft-multicloud",
+     "relationship": "partners_with",
+     "what": "Oracle Database@Azure: Oracle's database service runs inside Microsoft Azure data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Oracle is collaborating with AWS, Google Cloud, and Microsoft Azure to help customers accelerate their application migrations and modernizations.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "Oracle Database@AWS, Oracle Database@Azure, and Oracle Database@Google Cloud give customers direct access to Oracle Database services running on Oracle Cloud Infrastructure (OCI) and deployed in AWS, Google Cloud, and Microsoft Azure data centers, respectively.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001341439--cik-0000789019",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-09-11"
+  },
+  {
+   "source": "cik-0001341439",
+   "target": "cik-0001018724",
+   "deals": [
+    {
+     "id": "orcl-amzn-multicloud",
+     "relationship": "partners_with",
+     "what": "Oracle Database@AWS: Oracle's database service runs inside AWS data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Oracle is collaborating with AWS, Google Cloud, and Microsoft Azure to help customers accelerate their application migrations and modernizations.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "Oracle Database@AWS, Oracle Database@Azure, and Oracle Database@Google Cloud give customers direct access to Oracle Database services running on Oracle Cloud Infrastructure (OCI) and deployed in AWS, Google Cloud, and Microsoft Azure data centers, respectively.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001341439--cik-0001018724",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-09-11"
+  },
+  {
+   "source": "cik-0001341439",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "orcl-googl-multicloud",
+     "relationship": "partners_with",
+     "what": "Oracle Database@Google Cloud: Oracle's database service runs inside Google Cloud data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Oracle is collaborating with AWS, Google Cloud, and Microsoft Azure to help customers accelerate their application migrations and modernizations.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "Oracle Database@AWS, Oracle Database@Azure, and Oracle Database@Google Cloud give customers direct access to Oracle Database services running on Oracle Cloud Infrastructure (OCI) and deployed in AWS, Google Cloud, and Microsoft Azure data centers, respectively.",
+       "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+       "publisher": "Oracle",
+       "type": "company",
+       "date": "2024-09-11",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001341439--cik-0001652044",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-09-11"
+  },
+  {
    "source": "cik-0001341439",
    "target": "name-openai",
    "deals": [
@@ -5702,7 +7024,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -5716,6 +7038,82 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-07-22"
+  },
+  {
+   "source": "cik-0001375365",
+   "target": "cik-0000002488",
+   "deals": [
+    {
+     "id": "smci-amd",
+     "relationship": "partners_with",
+     "what": "Works closely with AMD so its servers support new AMD EPYC CPUs and Instinct GPUs",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "We work closely with NVIDIA, Intel and AMD, among others, to develop products that are compatible with the latest generation of industry-standard technologies under development.",
+       "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm",
+       "publisher": "Supermicro 10-K",
+       "type": "sec_filing",
+       "date": "2025-08-28",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001375365--cik-0000002488",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-08-28"
+  },
+  {
+   "source": "cik-0001375365",
+   "target": "cik-0000050863",
+   "deals": [
+    {
+     "id": "smci-intc",
+     "relationship": "partners_with",
+     "what": "Works closely with Intel so its servers support new Intel Xeon processors",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "We work closely with NVIDIA, Intel and AMD, among others, to develop products that are compatible with the latest generation of industry-standard technologies under development.",
+       "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm",
+       "publisher": "Supermicro 10-K",
+       "type": "sec_filing",
+       "date": "2025-08-28",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001375365--cik-0000050863",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-08-28"
   },
   {
    "source": "cik-0001375365",
@@ -6083,6 +7481,45 @@
    "latest_date": "2026-08-18"
   },
   {
+   "source": "cik-0001466258",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "tt-nvda",
+     "relationship": "partners_with",
+     "what": "A cooling (thermal management) reference design for gigawatt-scale NVIDIA AI data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Trane Technologies (NYSE:TT), a global climate innovator, today announced the launch of the industry’s first comprehensive thermal management system reference design, specifically engineered for the NVIDIA Omniverse DSX Blueprint for gigawatt-scale AI data centers.",
+       "url": "https://www.businesswire.com/news/home/20251028272299/en",
+       "publisher": "Trane Technologies (via Business Wire)",
+       "type": "company",
+       "date": "2025-10-28",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001466258--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-10-28"
+  },
+  {
    "source": "cik-0001513845",
    "target": "cik-0000789019",
    "deals": [
@@ -6106,7 +7543,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -6160,7 +7597,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6213,6 +7650,59 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2024-05-01"
+  },
+  {
+   "source": "cik-0001551182",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "etn-nvda-800vdc",
+     "relationship": "partners_with",
+     "what": "One of NVIDIA's data center power partners for its 800-volt DC architecture",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "To accelerate adoption, NVIDIA is collaborating with key industry partners across the data center electrical ecosystem, including:",
+       "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+       "publisher": "NVIDIA Technical Blog",
+       "type": "company",
+       "date": "",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "Data center power systems: Eaton, Schneider Electric, Vertiv",
+       "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+       "publisher": "NVIDIA Technical Blog",
+       "type": "company",
+       "date": "",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001551182--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": ""
   },
   {
    "source": "cik-0001571996",
@@ -6275,7 +7765,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -6289,7 +7779,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6328,7 +7818,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6342,6 +7832,109 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-11-03"
+  },
+  {
+   "source": "cik-0001571996",
+   "target": "name-nscale",
+   "deals": [
+    {
+     "id": "dell-nscale-invest",
+     "relationship": "invests_in",
+     "what": "Part of Nscale's $1.1 billion Series B round",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "The financing was led by Aker ASA, with continued support from existing shareholders, including Sandton Capital, and participation from Blue Owl Managed Funds, Dell, Fidelity Management & Research Company, G Squared, Nokia, NVIDIA, Point72 and T.Capital.",
+       "url": "https://nscale.com/press-releases/nscale-series-b",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-09-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dell-nscale-supply",
+     "relationship": "supplies",
+     "what": "Dell AI infrastructure",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Nscale will expand its relationship with Dell Technologies, using Dell AI infrastructure",
+       "url": "https://nscale.com/press-releases/nscale-series-b",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-09-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001571996--name-nscale",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-09-25"
+  },
+  {
+   "source": "cik-0001596532",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "anet-meta",
+     "relationship": "supplies",
+     "what": "Arista 7800 switches in one of Meta's two 24,576-GPU training clusters",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "based on the Arista 7800 with Wedge400 and Minipack2 OCP rack switches",
+       "url": "https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/",
+       "publisher": "Meta Engineering",
+       "type": "company",
+       "date": "2024-03-12",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001596532--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-03-12"
   },
   {
    "source": "cik-0001622536",
@@ -6381,6 +7974,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-06-11"
+  },
+  {
+   "source": "cik-0001645590",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "hpe-nvda",
+     "relationship": "partners_with",
+     "what": "\"NVIDIA AI Computing by HPE\", a co-developed portfolio of AI systems",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "HPE and NVIDIA announce new NVIDIA AI Computing by HPE, a portfolio of co-developed AI solutions and joint go-to-market integration",
+       "url": "https://hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+       "publisher": "HPE",
+       "type": "company",
+       "date": "2024-06-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001645590--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-06-18"
   },
   {
    "source": "cik-0001652044",
@@ -6445,7 +8077,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6484,7 +8116,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6523,7 +8155,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6537,6 +8169,45 @@
    "kind": "money",
    "confirmed": true,
    "latest_date": "2025-06-30"
+  },
+  {
+   "source": "cik-0001652044",
+   "target": "name-fluidstack",
+   "deals": [
+    {
+     "id": "googl-fluidstack-backstop",
+     "relationship": "finances",
+     "what": "A backstop of some of Fluidstack's lease obligations to TeraWulf",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Fluidstack and Google LLC (“Google”), pursuant to which Google has agreed to backstop (the “Google BackStop”) certain obligations of Fluidstack under the Fluidstack Leases.",
+       "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-078084/0001104659-25-078084.pdf",
+       "publisher": "TeraWulf 8-K (copy on TeraWulf investor site)",
+       "type": "company",
+       "date": "2025-08-14",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "unreadable",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001652044--name-fluidstack",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-08-14"
   },
   {
    "source": "cik-0001652044",
@@ -6600,7 +8271,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6614,6 +8285,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": ""
+  },
+  {
+   "source": "cik-0001664703",
+   "target": "cik-0001101239",
+   "deals": [
+    {
+     "id": "be-eqix",
+     "relationship": "supplies",
+     "what": "Fuel cells for on-site power, expanding to more than 100 MW at over 19 Equinix data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Bloom Energy: Equinix has an agreement to expand its deployment of solid-oxide fuel cells to more than 100MW at over 19 data centers in six states to provide onsite power generation.",
+       "url": "https://investor.equinix.com/news-events/press-releases/detail/1079/equinix-collaborates-with-leading-alternative-energy",
+       "publisher": "Equinix",
+       "type": "company",
+       "date": "2025-08-14",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001664703--cik-0001101239",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-08-14"
   },
   {
    "source": "cik-0001664703",
@@ -6754,7 +8464,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -6831,6 +8541,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2026-02-04"
+  },
+  {
+   "source": "cik-0001730168",
+   "target": "cik-0001326801",
+   "deals": [
+    {
+     "id": "avgo-meta-mtia",
+     "relationship": "supplies",
+     "what": "Technology for Meta's custom MTIA AI chips, under a partnership extended through 2029",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Building on their existing partnership, Broadcom will deliver technology supporting Meta Training and Inference Accelerator (MTIA) chips, with plans to extend through 2029.",
+       "url": "https://www.benzinga.com/node/51820149",
+       "publisher": "Broadcom (press release via Benzinga)",
+       "type": "company",
+       "date": "2026-04-14",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001730168--cik-0001326801",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-04-14"
   },
   {
    "source": "cik-0001730168",
@@ -6944,6 +8693,84 @@
   },
   {
    "source": "cik-0001730168",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "avgo-googl-tpu",
+     "relationship": "supplies",
+     "what": "Future generations of Google's custom AI chips (TPUs) and rack components, under an agreement through 2031",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Broadcom said on Monday it has signed a long-term agreement with Google to develop and supply future generations of custom artificial intelligence chips and other components for the company's next-generation AI racks through 2031.",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/04/07/broadcom-signs-long-term-deal-to-develop-googles-custom-ai-chips",
+       "publisher": "Reuters (via The Star)",
+       "type": "press",
+       "date": "2026-04-06",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "not_found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001730168--cik-0001652044",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-04-06"
+  },
+  {
+   "source": "cik-0001730168",
+   "target": "name-anthropic",
+   "deals": [
+    {
+     "id": "avgo-anthropic-tpu",
+     "relationship": "supplies",
+     "what": "Multiple gigawatts of next-generation TPU capacity, with Google, starting in 2027",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "We have signed a new agreement with Google and Broadcom for multiple gigawatts of next-generation TPU capacity that we expect to come online starting in 2027.",
+       "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+       "publisher": "Anthropic",
+       "type": "company",
+       "date": "2026-04-06",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001730168--name-anthropic",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-04-06"
+  },
+  {
+   "source": "cik-0001730168",
    "target": "name-openai",
    "deals": [
     {
@@ -6966,7 +8793,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -6980,7 +8807,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7056,7 +8883,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -7070,7 +8897,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7159,6 +8986,44 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2026-03-02"
+  },
+  {
+   "source": "cik-0001807794",
+   "target": "cik-0000789019",
+   "deals": [
+    {
+     "id": "crdo-msft",
+     "relationship": "partners_with",
+     "what": "A switch cable built with Microsoft for its data center network design",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Created switch cable and open-sourced implementation with Microsoft to realize their vision for a highly reliable network-managed dual-ToR architecture",
+       "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm",
+       "publisher": "Credo 10-K",
+       "type": "sec_filing",
+       "date": "2026-06-15",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Matched word for word in the cached filing",
+        "status": "found"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001807794--cik-0000789019",
+   "source_types": [
+    "sec_filing"
+   ],
+   "strongest_source": "sec_filing",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2026-06-15"
   },
   {
    "source": "cik-0001807794",
@@ -7351,7 +9216,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -7365,7 +9230,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7379,6 +9244,45 @@
    "kind": "money",
    "confirmed": true,
    "latest_date": "2025-10-21"
+  },
+  {
+   "source": "cik-0001823945",
+   "target": "name-nscale",
+   "deals": [
+    {
+     "id": "owl-nscale-invest",
+     "relationship": "invests_in",
+     "what": "Funds managed by Blue Owl joined Nscale's $1.1 billion Series B round",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "The financing was led by Aker ASA, with continued support from existing shareholders, including Sandton Capital, and participation from Blue Owl Managed Funds, Dell, Fidelity Management & Research Company, G Squared, Nokia, NVIDIA, Point72 and T.Capital.",
+       "url": "https://nscale.com/press-releases/nscale-series-b",
+       "publisher": "Nscale",
+       "type": "company",
+       "date": "2025-09-25",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001823945--name-nscale",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-09-25"
   },
   {
    "source": "cik-0001835632",
@@ -7409,7 +9313,7 @@
       },
       {
        "quote": "This agreement covers a broad range of data center semiconductors from Marvell, including the supply of custom AI products, optical digital signal processors (DSPs), active electrical cable (AEC) DSPs, PCIe retimers",
-       "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
+       "url": "https://jp.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
        "publisher": "Marvell",
        "type": "company",
        "date": "2024-12-02",
@@ -7417,8 +9321,8 @@
        "note": null,
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
-        "status": "unreachable",
-        "checked": "2026-11-19"
+        "status": "found",
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7432,6 +9336,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2024-12-02"
+  },
+  {
+   "source": "cik-0001835632",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "mrvl-nvda-nvlink",
+     "relationship": "partners_with",
+     "what": "Marvell's custom chips and networking connect to NVIDIA systems through NVLink Fusion",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "NVIDIA and Marvell Technology, Inc. (NASDAQ: MRVL) today announced a strategic partnership to connect Marvell to the NVIDIA AI factory and AI-RAN ecosystem through NVIDIA NVLink Fusion™",
+       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-AI-Ecosystem-Expands-as-Marvell-Joins-Forces-Through-NVLink-Fusion/",
+       "publisher": "NVIDIA",
+       "type": "company",
+       "date": "2026-03-31",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001835632--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2026-03-31"
   },
   {
    "source": "cik-0001839341",
@@ -7457,7 +9400,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7471,6 +9414,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-02-26"
+  },
+  {
+   "source": "cik-0001849056",
+   "target": "cik-0001101239",
+   "deals": [
+    {
+     "id": "oklo-eqix",
+     "relationship": "supplies",
+     "what": "A 2024 agreement with Oklo, a small modular reactor company, for future power",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Oklo: In 2024, Equinix became the first data center operator to sign an agreement with a small modular reactor (SMR) company.",
+       "url": "https://investor.equinix.com/news-events/press-releases/detail/1079/equinix-collaborates-with-leading-alternative-energy",
+       "publisher": "Equinix",
+       "type": "company",
+       "date": "2025-08-14",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001849056--cik-0001101239",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2025-08-14"
   },
   {
    "source": "cik-0001859392",
@@ -7495,8 +9477,8 @@
        "note": null,
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
-        "status": "not_found",
-        "checked": "2026-11-19"
+        "status": "found",
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7535,7 +9517,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -7549,7 +9531,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7589,7 +9571,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7628,7 +9610,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -7642,6 +9624,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-11-03"
+  },
+  {
+   "source": "cik-0001996810",
+   "target": "cik-0000753308",
+   "deals": [
+    {
+     "id": "gev-nee",
+     "relationship": "partners_with",
+     "what": "Developing gas-fired power projects, mainly for AI data centers",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "The world's largest renewable power company, NextEra Energy, is partnering with GE Vernova to develop natural gas-fired power generation projects across the United States that will mainly feed AI data centers and other large electricity users, NextEra said on Friday.",
+       "url": "https://pgjonline.com/news/2025/january/us-renewable-leader-nextera-energy-to-develop-gas-fired-power-for-ai",
+       "publisher": "Reuters (via Pipeline & Gas Journal)",
+       "type": "press",
+       "date": "2025-01-24",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001996810--cik-0000753308",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-01-24"
   },
   {
    "source": "name-ablecom-technology",
@@ -7991,7 +10012,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -8194,7 +10215,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -8208,7 +10229,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -8385,6 +10406,45 @@
    "latest_date": "2025-12-18"
   },
   {
+   "source": "name-hon-hai-precision-industry",
+   "target": "name-openai",
+   "deals": [
+    {
+     "id": "foxconn-openai",
+     "relationship": "partners_with",
+     "what": "Co-designing AI data center racks and preparing to manufacture them in the U.S.",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "By combining OpenAI’s insight into the needs of today’s and future models with Foxconn’s manufacturing expertise, the companies will work together to strengthen domestic supply chains across the U.S.",
+       "url": "https://openai.com/index/openai-and-foxconn-collaborate",
+       "publisher": "OpenAI",
+       "type": "company",
+       "date": "2025-11-20",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-hon-hai-precision-industry--name-openai",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-11-20"
+  },
+  {
    "source": "name-kairos-power",
    "target": "cik-0001652044",
    "deals": [
@@ -8408,7 +10468,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       },
       {
@@ -8422,7 +10482,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -8548,7 +10608,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -8587,7 +10647,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -8850,7 +10910,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -9050,7 +11110,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -9064,6 +11124,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-10-01"
+  },
+  {
+   "source": "name-softbank-group",
+   "target": "cik-0000050863",
+   "deals": [
+    {
+     "id": "softbank-intc",
+     "relationship": "invests_in",
+     "what": "$2 billion of Intel common stock",
+     "what_is_label": false,
+     "amount": "$2 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "today announced their signing of a definitive securities purchase agreement, under which SoftBank will make a $2 billion investment in Intel common stock.",
+       "url": "https://newsroom.intel.com/corporate/softbank-group-and-intel-corporation-sign-2b-investment-agreement",
+       "publisher": "Intel",
+       "type": "company",
+       "date": "2025-08-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-11-19"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-softbank-group--cik-0000050863",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2025-08-18"
   },
   {
    "source": "name-softbank-group",
@@ -9089,7 +11188,7 @@
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
         "status": "found",
-        "checked": "2026-11-19"
+        "checked": "2026-12-02"
        }
       }
      ]
@@ -9543,6 +11642,22 @@
      "from_id": "cik-0001046179",
      "to_id": "cik-0001326801",
      "edge": "cik-0001046179--cik-0001326801"
+    },
+    {
+     "from": "AVGO",
+     "to": "GOOGL",
+     "text": "Broadcom signed a long-term agreement to develop and supply future generations of Google's custom AI chips and rack components, through 2031.",
+     "from_id": "cik-0001730168",
+     "to_id": "cik-0001652044",
+     "edge": "cik-0001730168--cik-0001652044"
+    },
+    {
+     "from": "AVGO",
+     "to": "META",
+     "text": "Broadcom also supplies technology for Meta's MTIA chips, under a partnership extended through 2029.",
+     "from_id": "cik-0001730168",
+     "to_id": "cik-0001326801",
+     "edge": "cik-0001730168--cik-0001326801"
     },
     {
      "from": "MRVL",

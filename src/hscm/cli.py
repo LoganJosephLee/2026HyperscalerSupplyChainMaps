@@ -1024,14 +1024,14 @@ def cmd_verify_web(args: argparse.Namespace) -> int:
     """Fetch every non-SEC citation and check its quote is still on the page."""
     import requests
 
-    from .learn import verify_web
+    from .learn import decode_page, verify_web
 
     headers = {"User-Agent": "Mozilla/5.0 (compatible; hscm citation checker)"}
 
     def fetch(url: str) -> str:
         response = requests.get(url, headers=headers, timeout=30)
         response.raise_for_status()
-        return response.text
+        return decode_page(response.content, response.headers.get("Content-Type", ""))
 
     checks = verify_web(fetch)
     bad = [c for c in checks.values() if c["status"] != "found"]

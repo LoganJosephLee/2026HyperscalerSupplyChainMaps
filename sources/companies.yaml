@@ -842,7 +842,7 @@ companies:
   id: cik-0000753308
   name: NextEra Energy
   layer: power
-  summary: A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant.
+  summary: A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant, and it has about 2.5 GW of clean energy contracts with Meta.
   cik: 753308
   about: FROM_CLAIMS
 - ref: TLN
@@ -1095,20 +1095,20 @@ companies:
   id: name-nscale
   name: Nscale
   layer: neocloud
-  summary: An AI cloud company with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.
+  summary: An AI cloud company backed by NVIDIA, Dell and Nokia, with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.
   about: FROM_CLAIMS
 - ref: OKLO
   id: cik-0001849056
   name: Oklo
   layer: power
-  summary: An energy company Vertiv is working with to explore power for future data centers.
+  summary: Develops small modular nuclear reactors. Meta has committed funding for its early development work, and Equinix and Vertiv also work with it.
   cik: 1849056
   about: FROM_CLAIMS
 - ref: SoftBank
   id: name-softbank-group
   name: SoftBank Group
   layer: other
-  summary: A Japanese investment group. It has put $30 billion into OpenAI through its Vision Fund 2.
+  summary: A Japanese investment group. It has put $30 billion into OpenAI and $2 billion into Intel.
   about: FROM_CLAIMS
 - ref: VST
   id: cik-0001692819

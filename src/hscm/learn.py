@@ -531,6 +531,31 @@ def web_citations() -> list[dict]:
     return out
 
 
+_CHARSET = re.compile(r"charset=[\"']?([A-Za-z0-9_\-]+)", re.I)
+
+
+def decode_page(body: bytes, content_type: str = "") -> str:
+    """Decode a fetched page. Servers often send text/html without a charset;
+    HTTP's old default (Latin-1) then turns UTF-8 punctuation into mojibake
+    (a curly quote becomes three characters) and a real quote looks missing.
+    Order: the header's charset, the page's own <meta charset>, UTF-8, then
+    Windows-1252."""
+    names = []
+    m = _CHARSET.search(content_type or "")
+    if m:
+        names.append(m.group(1))
+    m = _CHARSET.search(body[:4096].decode("ascii", "ignore"))
+    if m:
+        names.append(m.group(1))
+    names += ["utf-8", "cp1252"]
+    for name in names:
+        try:
+            return body.decode(name)
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return body.decode("utf-8", "replace")
+
+
 def page_text(html: str) -> str:
     """The words a reader sees on the page."""
     from bs4 import BeautifulSoup

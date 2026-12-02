@@ -5,7 +5,7 @@
     "quote": "Nvidia said it will spend $5 billion to buy Intel common stock at $23.28 a share.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "f81636dbb5dcad44",
@@ -13,7 +13,7 @@
     "quote": "For data centers, Intel will make custom chips that Nvidia will use in its AI infrastructure platforms.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "2639bdef230025b0",
@@ -21,7 +21,7 @@
     "quote": "On October 21, 2025, Meta and funds managed by Blue Owl Capital entered into a joint venture agreement which will develop and own the Hyperion data center campus.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "3f50d3f05029bce1",
@@ -29,7 +29,15 @@
     "quote": "The parties have committed to fund their respective pro rata share of the approximately $27 billion in total development costs for the buildings and long-lived power, cooling, and connectivity infrastructure at the campus.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "493d178e62b486c3",
+    "url": "https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/",
+    "quote": "Meta’s funding commitment in support of early procurement and development activity is a major step in moving advanced nuclear forward",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "87e70de49bbd076e",
@@ -37,7 +45,7 @@
     "quote": "The accelerator is fabricated in TSMC 7nm process and runs at 800 MHz, providing 102.4 TOPS at INT8 precision and 51.2 TFLOPS at FP16 precision.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "731711b74e0a7634",
@@ -45,7 +53,7 @@
     "quote": "Louisiana regulators approved Entergy Corp.’s plan to build three natural gas plants to power Meta Platform Inc.’s biggest data center.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "8105fe17e0e2ec41",
@@ -53,7 +61,7 @@
     "quote": "Meta Chief Executive Officer Mark Zuckerberg has said the facility, dubbed Hyperion, will near the size of Manhattan.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "b4600a32a8fff8cc",
@@ -61,7 +69,7 @@
     "quote": "To accelerate innovation across emerging generative AI developments such as reasoning models and agentic AI systems, we’re excited to announce general availability of P6e-GB200 UltraServers, accelerated by NVIDIA Grace Blackwell Superchips.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "d95c1bb4d1f460a7",
@@ -69,7 +77,7 @@
     "quote": "Maia 100 is one of the largest processors made on 5nm node using advanced packaging technology from TSMC.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "3103c68cb1cac82c",
@@ -77,7 +85,15 @@
     "quote": "Microsoft delivers the first at-scale production cluster with more than 4,600 NVIDIA GB300 NVL72, featuring NVIDIA Blackwell Ultra GPUs connected through the next-generation NVIDIA InfiniBand network.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "40eb790935fa3018",
+    "url": "https://azure.microsoft.com/ja-jp/blog/meta-selects-azure-as-strategic-cloud-provider-to-advance-ai-innovation-and-deepen-pytorch-collaboration/",
+    "quote": "Now, the Meta AI team is expanding their usage and bringing more cutting-edge machine learning training workloads to Azure to help further advance their leading AI research.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "18f4d91c611e1969",
@@ -88,7 +104,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreadable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -97,7 +113,7 @@
     "quote": "Overall, this deal will enable up to 500 MW of new 24/7 carbon-free power to U.S. electricity grids and help more communities benefit from clean and affordable nuclear power.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "f7d43eac17708cd9",
@@ -105,7 +121,7 @@
     "quote": "Today, we’re building on these efforts by signing the world’s first corporate agreement to purchase nuclear energy from multiple small modular reactors (SMRs) to be developed by Kairos Power.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "0a31287a09f72ad2",
@@ -113,7 +129,7 @@
     "quote": "we will offtake 200 megawatts (MW) of carbon free energy from their first commercial plant, to be developed in Chesterfield, Virginia.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "b933d93aafca21d5",
@@ -121,7 +137,7 @@
     "quote": "We're also making our second capital investment in CFS to help them build on promising scientific and engineering breakthroughs and continue moving their technology toward commercialization.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "6e0489f341b72be8",
@@ -129,7 +145,7 @@
     "quote": "OpenAI has contracted to purchase an incremental $250B of Azure services, and Microsoft will no longer have a right of first refusal to be OpenAI’s compute provider.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "6fcb7dcddf3fdff1",
@@ -137,7 +153,7 @@
     "quote": "Following the recapitalization, Microsoft holds an investment in OpenAI Group PBC valued at approximately $135 billion, representing roughly 27 percent on an as-converted diluted basis, inclusive of all owners – employees, investors, and the OpenAI Foundation.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "2391bda1b6786cda",
@@ -145,7 +161,7 @@
     "quote": "For the first time, NVIDIA and Anthropic are establishing a deep technology partnership to support Anthropic’s future growth.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "bc76b2546f43f71f",
@@ -153,7 +169,7 @@
     "quote": "Anthropic has committed to purchase $30 billion of Azure compute capacity and to contract additional compute capacity up to one gigawatt.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "134d7f97e859410d",
@@ -161,7 +177,23 @@
     "quote": "OpenAI is running large‑scale inference on NVIDIA GB300 (A4X Max VMs) and GB200 NVL72 systems",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "e54783301025efd1",
+    "url": "https://ciena.com/about/newsroom/press-releases/lumen-selects-ciena-optical-tech-to-support-ai-workloads",
+    "quote": "Lumen Technologies (NYSE:LUMN), the trusted network for AI, is enhancing its network with Ciena’s (NYSE:CIEN) coherent optical innovations.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d0b233f73595816e",
+    "url": "https://cloud.google.com/blog/products/compute/c4d-vms-unparalleled-performance-for-business-workloads",
+    "quote": "Powered by 5th Gen AMD EPYC processors (Turin) paired with Google Titanium's latest advancements",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "f7a69be3a122a032",
@@ -169,7 +201,47 @@
     "quote": "Today, we're excited to announce the preview of A4X VMs, powered by NVIDIA GB200 NVL72, a system consisting of 72 NVIDIA Blackwell GPUs and 36 Arm-based NVIDIA Grace CPUs connected via fifth-generation NVIDIA NVLink.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "9951d48db4b0c071",
+    "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+    "quote": "To accelerate adoption, NVIDIA is collaborating with key industry partners across the data center electrical ecosystem, including:",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "db0859c45bf0aca9",
+    "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+    "quote": "Data center power systems: Eaton, Schneider Electric, Vertiv",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "13d9683a34892934",
+    "url": "https://download-software.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
+    "quote": "Intel Foundry has received and assembled the industry’s first High Numerical Aperture (High NA) Extreme Ultraviolet (EUV) lithography system.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "206f51ea9f96c08c",
+    "url": "https://download-software.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
+    "quote": "High NA EUV is the next-generation lithography system developed by ASML following decades of collaboration with Intel.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "d317a58fd7df7fba",
@@ -177,7 +249,7 @@
     "quote": "While we’ve had a long history of building AI infrastructure, we first shared details on our AI Research SuperCluster (RSC), featuring 16,000 NVIDIA A100 GPUs, in 2022.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "d52bbb50c8a31537",
@@ -185,7 +257,23 @@
     "quote": "Today, we’re sharing details on two versions of our 24,576-GPU data center scale cluster at Meta.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "df78bfa98872a5b6",
+    "url": "https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/",
+    "quote": "based on the Arista 7800 with Wedge400 and Minipack2 OCP rack switches",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "44811ff9ae81f6a6",
+    "url": "https://finance.yahoo.com/news/intel-google-cloud-launch-chip-121343898.html",
+    "quote": "Intel Corp and Alphabet Inc's Google Cloud on Tuesday said they have launched a co-designed chip that can make data centers more secure and efficient.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "e44c202399ebae7e",
@@ -193,7 +281,63 @@
     "quote": "The Company completed the first closing in April 2025, investing $7.5 billion through SoftBank Vision Fund 2 (“SVF2”), and has now completed an additional investment of $22.5 billion at the second closing, also through SVF2.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "276b9007cfeb921b",
+    "url": "https://gurufocus.com/news/2583634",
+    "quote": "Lumen Private Connectivity Fabric℠ will expand Google's network to support demand growth for Google Cloud's products and AI innovations",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "e107bf9d5f560b5f",
+    "url": "https://hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+    "quote": "HPE and NVIDIA announce new NVIDIA AI Computing by HPE, a portfolio of co-developed AI solutions and joint go-to-market integration",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "b34a9dd1c98c5052",
+    "url": "https://investor.cisco.com/news/news-details/2025/Cisco-Expands-Partnership-with-NVIDIA-to-Accelerate-AI-Adoption-in-the-Enterprise/default.aspx",
+    "quote": "NVIDIA will enable Cisco Silicon One coupled with NVIDIA SuperNICs to become part of the NVIDIA Spectrum-X Ethernet networking platform.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "1acd513bf0124207",
+    "url": "https://investor.equinix.com/news-events/press-releases/detail/1079/equinix-collaborates-with-leading-alternative-energy",
+    "quote": "Oklo: In 2024, Equinix became the first data center operator to sign an agreement with a small modular reactor (SMR) company.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "67a303d138508747",
+    "url": "https://investor.equinix.com/news-events/press-releases/detail/1079/equinix-collaborates-with-leading-alternative-energy",
+    "quote": "Bloom Energy: Equinix has an agreement to expand its deployment of solid-oxide fuel cells to more than 100MW at over 19 data centers in six states to provide onsite power generation.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "4e3c83a4494c86c6",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-AI-Ecosystem-Expands-as-Marvell-Joins-Forces-Through-NVLink-Fusion/",
+    "quote": "NVIDIA and Marvell Technology, Inc. (NASDAQ: MRVL) today announced a strategic partnership to connect Marvell to the NVIDIA AI factory and AI-RAN ecosystem through NVIDIA NVLink Fusion™",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "b85376cc22321585",
@@ -201,7 +345,7 @@
     "quote": "today announced it has entered into 20-year PPAs to provide more than 2,600 megawatts of zero-carbon energy from a combination of three different Vistra nuclear plants",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "4497eb07cba448fa",
@@ -209,7 +353,23 @@
     "quote": "The agreement increases CoreWeave’s total contracted HPC infrastructure with Core Scientific to approximately 590 MW across six sites.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "6fcb7e82e3de9b33",
+    "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-078084/0001104659-25-078084.pdf",
+    "quote": "Fluidstack and Google LLC (“Google”), pursuant to which Google has agreed to backstop (the “Google BackStop”) certain obligations of Fluidstack under the Fluidstack Leases.",
+    "status": "unreadable",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c336132116b15fa2",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1035/amd-epyc-processor-offerings-continue-to-grow-at-aws-with-new-instances-for-general-purpose-compute",
+    "quote": "AMD (NASDAQ: AMD) announced Amazon Web Services, Inc. (AWS) has expanded its AMD EPYC™ processor-based offerings with the general availability of general-purpose Amazon EC2 M6a instances.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "dcb0d0119cdcb78f",
@@ -217,7 +377,7 @@
     "quote": "Meta detailed how AMD EPYC CPUs and AMD Instinct accelerators power its compute infrastructure across AI deployments and services, with MI300X serving all live traffic on Llama 405B.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "a8295bef074633e0",
@@ -225,7 +385,15 @@
     "quote": "high-performance computing (HPC) initiatives of its hyperscale tenant at Polaris Forge 1, CoreWeave.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "735a11b70a060bba",
+    "url": "https://ir.lumen.com/news/news-details/2024/Microsoft-and-Lumen-Technologies-partner-to-power-the-future-of-AI-and-enable-digital-transformation-to-benefit-hundreds-of-millions-of-customers/default.aspx",
+    "quote": "Lumen's Private Connectivity Fabric℠ expands Microsoft's network capacity and capability to support rising demand on datacenters.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "7f27f97d81bbd81b",
@@ -233,7 +401,7 @@
     "quote": "Under the agreement, IREN will provide Microsoft with access to NVIDIA GB300 GPUs over a five-year term, with a total contract value of approximately $9.7 billion, including a 20% prepayment.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "a4791323c74f0c7c",
@@ -241,7 +409,7 @@
     "quote": "IREN is a leading AI Cloud Service Provider, delivering large-scale GPU clusters for AI training and inference.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "a4af02178ce87dc0",
@@ -249,7 +417,15 @@
     "quote": "IREN has also entered into an agreement with Dell Technologies to purchase the GPUs and ancillary equipment for approximately $5.8 billion.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "ace7c4d6e881e174",
+    "url": "https://jp.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
+    "quote": "This agreement covers a broad range of data center semiconductors from Marvell, including the supply of custom AI products, optical digital signal processors (DSPs), active electrical cable (AEC) DSPs, PCIe retimers",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "72feacfab60c9a40",
@@ -257,7 +433,19 @@
     "quote": "Lambda, the Superintelligence Cloud, today announced a multibillion-dollar agreement with Microsoft to deploy AI infrastructure powered by tens of thousands of NVIDIA GPUs, including NVIDIA GB300 NVL72 systems.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "3b31c0e1ae004051",
+    "url": "https://marketchameleon.com/PressReleases/i/2242324/JCI/johnson-controls-launches-series-of-thermal-management",
+    "quote": "By supporting the NVIDIA DSX reference architecture and improving water and energy efficiency in the cooling process",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreadable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "8a35d850ac1a32b6",
@@ -265,7 +453,7 @@
     "quote": "Nebius is a technology company building full-stack infrastructure to service the high-growth global AI industry.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "b5241b2d68fb7f1c",
@@ -273,7 +461,31 @@
     "quote": "Under this multi-year agreement, Nebius will deliver dedicated capacity to Microsoft from its new data center",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "eb55325cdcc708d4",
+    "url": "https://nebius.com/newsroom/nebius-announces-oversubscribed-strategic-equity-financing-of-usd-700-million-to-accelerate-roll-out-of-full-stack-ai-infrastructure",
+    "quote": "today announced that it has entered into definitive agreements for a USD 700 million private placement financing from a select group of institutional and accredited investors, including participation from Accel, NVIDIA, and certain accounts managed by Orbis Investments.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "8bdf0bd515c0ae37",
+    "url": "https://news.microsoft.com/2020/05/18/fedex-and-microsoft-join-forces-to-transform-commerce/",
+    "quote": "Together, FedEx and Microsoft aim to create opportunities for their customers through multiple joint offerings powered by Azure and Dynamics 365",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "e1c7320a38fd13a4",
+    "url": "https://news.synopsys.com/2025-12-01-NVIDIA-and-Synopsys-Announce-Strategic-Partnership-to-Revolutionize-Engineering-and-Design",
+    "quote": "NVIDIA invested $2 billion in Synopsys common stock.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "37679db60c0219b6",
@@ -281,15 +493,55 @@
     "quote": "Microsoft announced AMD Instinct MI300X is now powering both proprietary and open-source models in production on Azure.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
-    "key": "a9d0677eeb475432",
-    "url": "https://newsroom.intel.com/intel-foundry/foundry-news-roadmaps-updates",
-    "quote": "Microsoft CEO Satya Nadella shares that Microsoft has chosen a chip design it plans to produce on the Intel 18A process.",
-    "status": "unreachable",
+    "key": "2e2e3a9162d85615",
+    "url": "https://newsroom.ibm.com/2024-11-18-ibm-expands-its-ai-accelerator-offerings-announces-collaboration-with-amd",
+    "quote": "IBM (NYSE: IBM) and AMD have announced a collaboration to deploy AMD Instinct MI300X accelerators as a service on IBM Cloud.",
+    "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c477e021a17bf10d",
+    "url": "https://newsroom.intel.cn/?p=2757",
+    "quote": "Microsoft CEO Satya Nadella shares that Microsoft has chosen a chip design it plans to produce on the Intel 18A process.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "67ee5cd65501b504",
+    "url": "https://newsroom.intel.com/corporate/softbank-group-and-intel-corporation-sign-2b-investment-agreement",
+    "quote": "today announced their signing of a definitive securities purchase agreement, under which SoftBank will make a $2 billion investment in Intel common stock.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "b82558fd6e7aa378",
+    "url": "https://nscale.com/press-releases/nscale-series-b",
+    "quote": "The financing was led by Aker ASA, with continued support from existing shareholders, including Sandton Capital, and participation from Blue Owl Managed Funds, Dell, Fidelity Management & Research Company, G Squared, Nokia, NVIDIA, Point72 and T.Capital.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c956b346ae1ce1c4",
+    "url": "https://nscale.com/press-releases/nscale-series-b",
+    "quote": "Nscale will expand its relationship with Dell Technologies, using Dell AI infrastructure",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "79aa731cfe02d6d3",
@@ -297,7 +549,7 @@
     "quote": "OpenAI and NVIDIA today announced a letter of intent for a landmark strategic partnership to deploy at least 10 gigawatts of NVIDIA systems for OpenAI’s next-generation AI infrastructure",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "52c3bd5eb91aaf1f",
@@ -305,7 +557,7 @@
     "quote": "To support this deployment including datacenter and power capacity, NVIDIA intends to invest up to $100 billion in OpenAI as the new NVIDIA systems are deployed.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "f5b64dcecc389b2e",
@@ -313,7 +565,7 @@
     "quote": "Today, Amazon Web Services (AWS) and OpenAI announced a multi-year, strategic partnership that provides AWS’s world-class infrastructure to run and scale OpenAI’s core artificial intelligence (AI) workloads starting immediately.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "836bfe024ec5312a",
@@ -321,7 +573,7 @@
     "quote": "OpenAI will design the accelerators and systems, which will be developed and deployed in partnership with Broadcom.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "d13b42a1594298eb",
@@ -329,7 +581,15 @@
     "quote": "OpenAI and Broadcom today announced a collaboration for 10 gigawatts of custom AI accelerators.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "a660db147786d749",
+    "url": "https://openai.com/index/openai-and-foxconn-collaborate",
+    "quote": "By combining OpenAI’s insight into the needs of today’s and future models with Foxconn’s manufacturing expertise, the companies will work together to strengthen domestic supply chains across the U.S.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "0d9d9ef612eaad98",
@@ -337,7 +597,23 @@
     "quote": "Oracle and OpenAI have entered an agreement to develop 4.5 gigawatts of additional Stargate data center capacity in the U.S.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "48f1a0cf41d53066",
+    "url": "https://pgjonline.com/news/2025/january/us-renewable-leader-nextera-energy-to-develop-gas-fired-power-for-ai",
+    "quote": "The world's largest renewable power company, NextEra Energy, is partnering with GE Vernova to develop natural gas-fired power generation projects across the United States that will mainly feed AI data centers and other large electricity users, NextEra said on Friday.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "3bf6f73770aca8e7",
+    "url": "https://press.aboutamazon.com/2021/12/meta-selects-aws-as-key-long-term-strategic-cloud-provider",
+    "quote": "announced that Meta (NASDAQ: FB) has deepened its relationship with AWS as a strategic cloud provider.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "5555d090d70d0383",
@@ -348,7 +624,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -360,7 +636,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -372,7 +648,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -381,7 +657,7 @@
     "quote": "Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising demand from its Stargate project.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "cf72f0c94dcd7cf7",
@@ -389,7 +665,7 @@
     "quote": "Anthropic is actively using Project Rainier to build and deploy its industry-leading AI model, Claude, now on more than 1 million Trainium2 chips.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "2aa2f80a1008137b",
@@ -397,7 +673,7 @@
     "quote": "We selected Fluidstack as our partner for its ability to move with exceptional agility, enabling rapid delivery of gigawatts of power.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "b28a00b64ee9abc3",
@@ -405,7 +681,7 @@
     "quote": "Today, we are announcing a $50 billion investment in American computing infrastructure, building data centers with Fluidstack in Texas and New York, with more sites to come.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "ad51b5921dfbd4a0",
@@ -413,7 +689,23 @@
     "quote": "Today, we are announcing that we plan to expand our use of Google Cloud technologies, including up to one million TPUs, dramatically increasing our compute resources as we continue to push the boundaries of AI research and product development.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "7f9d3fc7c5718023",
+    "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+    "quote": "We have signed a new agreement with Google and Broadcom for multiple gigawatts of next-generation TPU capacity that we expect to come online starting in 2027.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "2a1fb89db89202ec",
+    "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+    "quote": "As part of the partnership, NVIDIA and Microsoft are committing to invest up to $10 billion and up to $5 billion respectively in Anthropic.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "79de7ed0e8817466",
@@ -424,7 +716,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreadable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -436,7 +728,19 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreadable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "822e1941d933daf0",
+    "url": "https://www.benzinga.com/node/51820149",
+    "quote": "Building on their existing partnership, Broadcom will deliver technology supporting Meta Training and Inference Accelerator (MTIA) chips, with plans to extend through 2029.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
     }
   },
   {
@@ -445,7 +749,7 @@
     "quote": "OpenAI and Amazon have signed a US$38 billion deal that enables the ChatGPT maker to run its artificial intelligence systems on Amazon’s cloud computing services.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "508828952bfed1f9",
@@ -456,16 +760,8 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
-  },
-  {
-    "key": "300433d88486e395",
-    "url": "https://www.businesswire.com/news/home/20241003738370/en",
-    "quote": "Under the agreement, TSMC will contract turnkey advanced packaging and test services from Amkor in their planned facility in Peoria, Arizona.",
-    "status": "unreachable",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
   },
   {
     "key": "d6ae37ab6a18f82a",
@@ -476,7 +772,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -488,7 +784,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -500,7 +796,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -512,7 +808,19 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "bafab89768ea7eae",
+    "url": "https://www.businesswire.com/news/home/20251028272299/en",
+    "quote": "Trane Technologies (NYSE:TT), a global climate innovator, today announced the launch of the industry’s first comprehensive thermal management system reference design, specifically engineered for the NVIDIA Omniverse DSX Blueprint for gigawatt-scale AI data centers.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
     }
   },
   {
@@ -521,7 +829,7 @@
     "quote": "Constellation signs its largest-ever power purchase agreement with Microsoft, a deal that will restore TMI Unit 1 to service and keep it online for decades",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "6d058100f9630b98",
@@ -529,7 +837,7 @@
     "quote": "Constellation Energy Corporation (Nasdaq: CEG), a Fortune 200 company headquartered in Baltimore, is the largest private-sector power producer in the world and the nation's largest producer of clean and reliable energy.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "7f49f5c70960e576",
@@ -537,7 +845,7 @@
     "quote": "Meta is purchasing the plant’s clean energy attributes as part of its commitment to match 100% of its electricity use with clean and renewable energy.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "92d42f037a61cc10",
@@ -545,7 +853,7 @@
     "quote": "CoreWeave’s adoption of Dell Integrated Racks with NVIDIA GB300 NVL72 pushes the boundaries of scalability for cloud services.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "983bb7baa6f114a9",
@@ -553,7 +861,7 @@
     "quote": "Today we reached another milestone in advancing enterprise AI by becoming the first to ship NVIDIA GB300 NVL72.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "0d60507f60dfa621",
@@ -564,16 +872,16 @@
     "checked": "2026-11-17",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
     "key": "6461bf5467df215f",
     "url": "https://www.galaxy.com/newsroom/galaxy-completes-phase-i-of-its-helios-data-center-campus",
     "quote": "Galaxy today announced that it has completed delivery of the first phase of power at its Helios data center campus (“Helios”) in West Texas, delivering approximately 200 megawatts (“MW”) of gross power — 133 MW of critical IT load — to CoreWeave under the Company’s 15-year lease agreement.",
-    "status": "not_found",
+    "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "3686866eacf3d665",
@@ -584,7 +892,7 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
   },
   {
@@ -596,24 +904,8 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
-  },
-  {
-    "key": "12c3eeb2a8c333bd",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
-    "quote": "Intel Foundry has received and assembled the industry’s first High Numerical Aperture (High NA) Extreme Ultraviolet (EUV) lithography system.",
-    "status": "unreachable",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
-  },
-  {
-    "key": "7390eb67a18c7eb3",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/resources/intel-high-na-euv.html",
-    "quote": "High NA EUV is the next-generation lithography system developed by ASML following decades of collaboration with Intel.",
-    "status": "unreachable",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
   },
   {
     "key": "c21816e9030e41e1",
@@ -621,7 +913,7 @@
     "quote": "The power purchase agreement with Google enables the investment to restart the plant",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "da17aae4947e11d5",
@@ -629,7 +921,15 @@
     "quote": "Google's 25-year agreement to purchase carbon-free nuclear energy from the Duane Arnold plant",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "4891d3e06d5e0599",
+    "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2025/12-08-2025-123107665",
+    "quote": "(Meta), one of the world's leading technology companies, have reached approximately 2.5 gigawatts (GW) of clean energy contracts.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "d0379c09263bb150",
@@ -637,15 +937,7 @@
     "quote": "Google has struck a six-year cloud computing deal with Meta Platforms worth more than $10 billion, a source familiar with the matter told Reuters on Thursday",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
-  },
-  {
-    "key": "1d2041a909bbfdba",
-    "url": "https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html",
-    "quote": "This agreement covers a broad range of data center semiconductors from Marvell, including the supply of custom AI products, optical digital signal processors (DSPs), active electrical cable (AEC) DSPs, PCIe retimers",
-    "status": "unreachable",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "4c2ad8b140609355",
@@ -656,8 +948,28 @@
     "checked": "2026-11-19",
     "last_attempt": {
       "status": "unreachable",
-      "date": "2026-11-19"
+      "date": "2026-12-02"
     }
+  },
+  {
+    "key": "4bfe84e8d59cdd69",
+    "url": "https://www.marvell.com/company/newsroom/nvidia-ai-ecosystem-expands-marvell-joins-forces-through-nvlink-fusion.html",
+    "quote": "In addition, NVIDIA has invested $2 billion in Marvell.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "5864b3f2eb94aa35",
+    "url": "https://www.nasdaq.com/press-release/lumen-and-aws-partner-unlock-power-generative-ai-through-enhanced-network-operations",
+    "quote": "Through its Private Connectivity FabricSM solution, Lumen will provide dedicated infrastructure with private fiber connections between AWS Regions and Local Zones.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "b36be9f869681cb9",
@@ -665,7 +977,15 @@
     "quote": "Micron HBM3E 36GB 12-high solution brings industry-leading memory technology to AMD Instinct™ MI350 Series GPU platforms, providing outstanding bandwidth and lower power consumption.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "0e57863e0f64981c",
+    "url": "https://www.nokia.com/about-us/news/releases/2025/10/28/nvidia-and-nokia-to-pioneer-the-ai-platform-for-6g-powering-americas-return-to-telecommunications-leadership/",
+    "quote": "NVIDIA will also invest $1 billion in Nokia at a subscription price of $6.01 per share.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "32f69722eda14f73",
@@ -673,7 +993,7 @@
     "quote": "Nscale today announced it has signed an expanded deal with Microsoft to approximately 200,000 NVIDIA GB300 GPUs of hyperscale NVIDIA AI infrastructure across Europe and the U.S.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "4d9335c2d2e8c709",
@@ -681,7 +1001,7 @@
     "quote": "Beginning in calendar Q3 2026, Oracle will be the first hyperscaler to offer a publicly available AI supercluster powered by 50,000 AMD Instinct MI450 Series GPUs",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "9a1504c956e3a77b",
@@ -689,7 +1009,23 @@
     "quote": "OCI Zettascale10 connects hundreds of thousands of NVIDIA GPUs across multiple data centers to form multi-gigawatt clusters that deliver up to an unprecedented 16 zettaFLOPS of peak performance.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d14481d4c39441ad",
+    "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+    "quote": "Oracle Database@AWS, Oracle Database@Azure, and Oracle Database@Google Cloud give customers direct access to Oracle Database services running on Oracle Cloud Infrastructure (OCI) and deployed in AWS, Google Cloud, and Microsoft Azure data centers, respectively.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "ecb43b92f0186f90",
+    "url": "https://www.oracle.com/news/announcement/ocw24-oracle-expands-multicloud-capabilities-with-aws-google-cloud-and-microsoft-azure-2024-09-11/",
+    "quote": "Oracle is collaborating with AWS, Google Cloud, and Microsoft Azure to help customers accelerate their application migrations and modernizations.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "40d1e5c28f2ca5a8",
@@ -697,7 +1033,7 @@
     "quote": "new agreement to deliver AI infrastructure to Meta valued at approximately $3 billion over 5 years.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "f205517c79d2b9c0",
@@ -705,7 +1041,7 @@
     "quote": "On September 9, 2025, CoreWeave, Inc. (the “Company”) and NVIDIA Corporation (“NVIDIA”) entered into a new order form (the “Order Form”) under the existing Master Services Agreement (“MSA”) dated as of April 10, 2023",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
   },
   {
     "key": "28d3167cf4e6cef4",
@@ -713,7 +1049,15 @@
     "quote": "announced today the signing of a 20-year power purchase agreement with Microsoft that will pave the way for the launch of the Crane Clean Energy Center (CCEC)",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "7f38107b560b6e9b",
+    "url": "https://www.silicon.co.uk/press-release/amkor-and-tsmc-to-expand-partnership-and-collaborate-on-advanced-packaging-in-arizona",
+    "quote": "Under the agreement, TSMC will contract turnkey advanced packaging and test services from Amkor in their planned facility in Peoria, Arizona.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "5da313b76bb62e4c",
@@ -721,7 +1065,27 @@
     "quote": "The latest order, which requires Nvidia to purchase any unsold capacity through April 13, 2032, builds on an April 2023 agreement.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "e5d957f20397b87a",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/04/07/broadcom-signs-long-term-deal-to-develop-googles-custom-ai-chips",
+    "quote": "Broadcom said on Monday it has signed a long-term agreement with Google to develop and supply future generations of custom artificial intelligence chips and other components for the company's next-generation AI racks through 2031.",
+    "status": "not_found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c5db27a149c845ef",
+    "url": "https://www.umc.com/en/News/press_release/Content/corporate/20240125",
+    "quote": "and United Microelectronics Corporation (NYSE: UMC; TWSE: 2303) (“UMC”), a leading global semiconductor foundry, today announced that they will collaborate on the development of a 12-nanometer semiconductor process platform",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "92d40649b6b7323f",
@@ -729,6 +1093,18 @@
     "quote": "Talen Energy has entered into a 1,920-MW power purchase agreement with Amazon Web Services to supply data centers in Pennsylvania from the independent power producer’s majority-owned Susquehanna nuclear power plant, the company said Wednesday.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19"
+    "checked": "2026-11-19",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "6c1689d69d0bd639",
+    "url": "https://www.vktr.com/the-wire/lumen-and-meta-partner-to-drive-ai-network-expansion",
+    "quote": "Lumen Technologies (NYSE: LUMN) and Meta are partnering to significantly increase Meta's network capacity and help drive its bold AI ambitions.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   }
 ]

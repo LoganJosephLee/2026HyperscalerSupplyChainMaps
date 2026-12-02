@@ -211,6 +211,12 @@ tours:
   - from: TSM
     to: META
     text: Meta's first in-house AI chip, MTIA v1, is made on TSMC's 7nm process.
+  - from: AVGO
+    to: GOOGL
+    text: Broadcom signed a long-term agreement to develop and supply future generations of Google's custom AI chips and rack components, through 2031.
+  - from: AVGO
+    to: META
+    text: Broadcom also supplies technology for Meta's MTIA chips, under a partnership extended through 2029.
   - from: MRVL
     to: AMZN
     text: Marvell signed a five-year agreement with AWS that includes supplying custom AI products, along with optical and connectivity chips.

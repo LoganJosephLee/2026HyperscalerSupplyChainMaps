@@ -139,3 +139,11 @@ def test_checks_for_quotes_no_longer_cited_are_dropped(tmp_path, monkeypatch):
                               debug_dir=tmp_path / "debug")
     assert stale not in checks
     assert [c["status"] for c in checks.values()] == ["found"]
+
+
+def test_decode_page_uses_utf8_when_the_server_names_no_charset():
+    from hscm.learn import decode_page
+    body = "the campus (“Helios”) — 133 MW".encode("utf-8")
+    assert decode_page(body, "text/html") == "the campus (“Helios”) — 133 MW"
+    assert decode_page(body, "text/html; charset=utf-8") == "the campus (“Helios”) — 133 MW"
+    assert decode_page("café".encode("cp1252"), "text/html") == "café"
