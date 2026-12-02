@@ -84,8 +84,12 @@ def normalize_quote_text(text: str) -> str:
     Pages and filings disagree about typography — curly or straight quotes,
     non-breaking spaces, the HTML's line breaks — and none of that changes what
     a sentence says. Wording, numbers and letter case all still have to match.
+    Invisible format characters (zero-width spaces and joiners, word joiners,
+    soft hyphens) are dropped: some news sites sprinkle them between words.
     """
-    text = unicodedata.normalize("NFKC", text or "").translate(_QUOTES)
+    text = unicodedata.normalize("NFKC", text or "")
+    text = "".join(ch for ch in text if unicodedata.category(ch) != "Cf")
+    text = text.translate(_QUOTES)
     return _WS.sub(" ", text).strip()
 
 
@@ -98,8 +102,12 @@ def match_form(text: str) -> str:
     Pulling text out of HTML puts a space wherever a tag ends, so a link or a
     tagged company name followed by punctuation comes out as "Kairos Power ."
     or "Google 's" although the page reads "Kairos Power." and "Google's".
+    Invisible format characters (zero-width spaces, word joiners, soft
+    hyphens) are dropped first: some news sites scatter them through article
+    text, which would otherwise hide a quote that is really on the page.
     Used only for matching; citation keys still use normalize_quote_text.
     """
+    text = "".join(ch for ch in text if unicodedata.category(ch) != "Cf")
     return _SPACE_BEFORE_PUNCT.sub(r"\1", normalize_quote_text(text))
 
 

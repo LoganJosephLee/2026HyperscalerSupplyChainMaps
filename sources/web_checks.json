@@ -276,6 +276,14 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "782ab502426c95c8",
+    "url": "https://finviz.com/news/140424/terawulf-signs-200-mw-10-year-ai-hosting-agreements-with-fluidstack",
+    "quote": "To support the buildout, Google will backstop $1.8 billion of Fluidstack’s lease obligations to support project-related debt financing",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "e44c202399ebae7e",
     "url": "https://group.softbank/en/news/press/20251231",
     "quote": "The Company completed the first closing in April 2025, investing $7.5 billion through SoftBank Vision Fund 2 (“SVF2”), and has now completed an additional investment of $22.5 billion at the second closing, also through SVF2.",
@@ -352,14 +360,6 @@
     "url": "https://investors.corescientific.com/news-events/press-releases/detail/110/core-scientific-and-coreweave-expand-partnership-with-new-70-mw-contract",
     "quote": "The agreement increases CoreWeave’s total contracted HPC infrastructure with Core Scientific to approximately 590 MW across six sites.",
     "status": "found",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-12-02"
-  },
-  {
-    "key": "6fcb7e82e3de9b33",
-    "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-078084/0001104659-25-078084.pdf",
-    "quote": "Fluidstack and Google LLC (“Google”), pursuant to which Google has agreed to backstop (the “Google BackStop”) certain obligations of Fluidstack under the Fluidstack Leases.",
-    "status": "unreadable",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
   },
@@ -732,6 +732,14 @@
     }
   },
   {
+    "key": "6b2900cad3b0a4e1",
+    "url": "https://www.barchart.com/story/news/35725892/terawulf-expands-strategic-partnership-with-fluidstack-through-new-168-mw-ai-compute-joint-venture",
+    "quote": "The joint venture will be project-financed, with Google backing approximately $1.3 billion of Fluidstack’s long-term lease obligations to support project-related debt financing, materially enhancing credit quality for project debt.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "822e1941d933daf0",
     "url": "https://www.benzinga.com/node/51820149",
     "quote": "Building on their existing partnership, Broadcom will deliver technology supporting Meta Training and Inference Accelerator (MTIA) chips, with plans to extend through 2029.",
@@ -1071,7 +1079,7 @@
     "key": "e5d957f20397b87a",
     "url": "https://www.thestar.com.my/tech/tech-news/2026/04/07/broadcom-signs-long-term-deal-to-develop-googles-custom-ai-chips",
     "quote": "Broadcom said on Monday it has signed a long-term agreement with Google to develop and supply future generations of custom artificial intelligence chips and other components for the company's next-generation AI racks through 2031.",
-    "status": "not_found",
+    "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
   },

@@ -147,3 +147,15 @@ def test_decode_page_uses_utf8_when_the_server_names_no_charset():
     assert decode_page(body, "text/html") == "the campus (“Helios”) — 133 MW"
     assert decode_page(body, "text/html; charset=utf-8") == "the campus (“Helios”) — 133 MW"
     assert decode_page("café".encode("cp1252"), "text/html") == "café"
+
+
+def test_match_form_ignores_invisible_characters():
+    from hscm.learn import match_form
+    page = "Broadcom said ⁠on Monday it has signed a deal for custom ‌artificial intelligence chips"
+    assert match_form("Broadcom said on Monday it has signed a deal for custom artificial intelligence chips") in match_form(page)
+
+
+def test_invisible_characters_do_not_break_a_match():
+    from hscm.learn import normalize_quote_text
+    page = "Broadcom said ⁠on Monday it signed with ⁠Google to supply custom ‌AI chips"
+    assert normalize_quote_text(page) == "Broadcom said on Monday it signed with Google to supply custom AI chips"

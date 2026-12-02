@@ -27,7 +27,7 @@
    "acquires": "agreed to buy",
    "unclear": "has a relationship with"
   },
-  "unverified_web_quotes": 2
+  "unverified_web_quotes": 0
  },
  "layers": [
   {
@@ -8177,23 +8177,23 @@
     {
      "id": "googl-fluidstack-backstop",
      "relationship": "finances",
-     "what": "A backstop of some of Fluidstack's lease obligations to TeraWulf",
+     "what": "A $1.8 billion backstop of Fluidstack's lease obligations to TeraWulf, supporting the project's debt",
      "what_is_label": false,
-     "amount": null,
+     "amount": "$1.8 billion",
      "confirmed": true,
      "origin": "curated",
      "evidence": [
       {
-       "quote": "Fluidstack and Google LLC (“Google”), pursuant to which Google has agreed to backstop (the “Google BackStop”) certain obligations of Fluidstack under the Fluidstack Leases.",
-       "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-078084/0001104659-25-078084.pdf",
-       "publisher": "TeraWulf 8-K (copy on TeraWulf investor site)",
+       "quote": "To support the buildout, Google will backstop $1.8 billion of Fluidstack’s lease obligations to support project-related debt financing",
+       "url": "https://finviz.com/news/140424/terawulf-signs-200-mw-10-year-ai-hosting-agreements-with-fluidstack",
+       "publisher": "TeraWulf (press release via Finviz)",
        "type": "company",
        "date": "2025-08-14",
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and matched the quote word for word",
-        "status": "unreadable",
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
         "checked": "2026-12-02"
        }
       }
@@ -8714,7 +8714,7 @@
        "note": null,
        "verified": {
         "method": "Fetched the page and matched the quote word for word",
-        "status": "not_found",
+        "status": "found",
         "checked": "2026-12-02"
        }
       }

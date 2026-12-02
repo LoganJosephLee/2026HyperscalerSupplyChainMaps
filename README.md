@@ -18,9 +18,8 @@ source it came from:
 
 **Status (November 2026):** 93 companies, 193 connections and 295 quoted sources
 (165 from SEC filings, 116 from company announcements, 14 from news reports). Every
-SEC quote is matched against a cached copy of its filing at each build; 135 of the 137
-web quotes were found on their pages when last checked, and the 2 newest are
-waiting for `hscm verify-web`. See
+SEC quote is matched against a cached copy of its filing at each build; all 137
+web quotes were found on their pages when last checked. See
 [Current status](#current-status).
 
 ## Setup

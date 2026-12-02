@@ -1344,12 +1344,13 @@ claims:
   supplier: GOOGL
   buyer: Fluidstack
   relationship: finances
-  what: A backstop of some of Fluidstack's lease obligations to TeraWulf
+  what: A $1.8 billion backstop of Fluidstack's lease obligations to TeraWulf, supporting the project's debt
+  amount: $1.8 billion
   evidence:
-  - quote: Fluidstack and Google LLC (“Google”), pursuant to which Google has agreed to backstop (the “Google BackStop”)
-      certain obligations of Fluidstack under the Fluidstack Leases.
-    url: https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001104659-25-078084/0001104659-25-078084.pdf
-    publisher: TeraWulf 8-K (copy on TeraWulf investor site)
+  - quote: To support the buildout, Google will backstop $1.8 billion of Fluidstack’s lease obligations to support
+      project-related debt financing
+    url: https://finviz.com/news/140424/terawulf-signs-200-mw-10-year-ai-hosting-agreements-with-fluidstack
+    publisher: TeraWulf (press release via Finviz)
     type: company
     date: '2025-08-14'
 - id: nvda-nok-invest
