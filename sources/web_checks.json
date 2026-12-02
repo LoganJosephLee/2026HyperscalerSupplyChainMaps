@@ -117,7 +117,11 @@
     "quote": "Azure NetApp Files represents the culmination of a deep partnership between Microsoft and NetApp, combining NetApp’s proven and industry-leading ONTAP technology with the scale, reach, and enterprise capabilities of Azure.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "40eb790935fa3018",
@@ -560,6 +564,22 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "78e7172c5380b1ac",
+    "url": "https://investors.dominionenergy.com/news/press-release-details/2024/Dominion-Energy-and-Amazon-to-explore-advancement-of-Small-Modular-Reactor-SMR-nuclear-development-in-Virginia/",
+    "quote": "Dominion Energy Virginia and Amazon have entered into a Memorandum of Understanding (MOU) to explore innovative new development structures that would help advance potential Small Modular Reactor (SMR) nuclear development",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "2d0262b2fbc96bca",
+    "url": "https://io-fund.com/premium/amphenol-reports-134-growth-in-datacom-it-segment",
+    "quote": "Amphenol plays an important role in Nvidia’s NVL72 racks that are shipping now, as the company supplies high-speed copper cables and interconnects.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "c336132116b15fa2",
     "url": "https://ir.amd.com/news-events/press-releases/detail/1035/amd-epyc-processor-offerings-continue-to-grow-at-aws-with-new-instances-for-general-purpose-compute",
     "quote": "AMD (NASDAQ: AMD) announced Amazon Web Services, Inc. (AWS) has expanded its AMD EPYC™ processor-based offerings with the general availability of general-purpose Amazon EC2 M6a instances.",
@@ -792,6 +812,22 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "fe27d2b6badde6aa",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
+    "quote": "NVIDIA has also invested $3.5 billion in convertible bonds issued by MediaTek.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "1f9ef857d4852933",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem",
+    "quote": "AI chipmaking partners creating custom AI compute deployable with NVIDIA NVLink Fusion include MediaTek, Marvell, Alchip, Astera Labs, Synopsys and Cadence.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "f50bef698e0efec9",
     "url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories/?ncid=so-face-206583",
     "quote": "Joint Inventions and Collaborations With TSMC, Coherent, Corning Incorporated, Foxconn, Lumentum and SENKO to Create Integrated Silicon, Optics Process and Supply Chain",
@@ -959,6 +995,14 @@
     "key": "0086108539dd0d73",
     "url": "https://siliconangle.com/2026/01/14/openai-commits-buying-10b-worth-ai-compute-capacity-cerebras-systems/",
     "quote": "Cerebras has raised $1.8 billion in funding to date, with its most prominent investors including G42, Benchmark, Fidelity Management & Research Co. and Atreides Management.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "f030e72261196e37",
+    "url": "https://simplywall.st/stocks/us/tech/nyse-aph/amphenol/news/how-investors-may-respond-to-amphenol-aph-ai-driven-design-w",
+    "quote": "Amphenol Corporation reported strong second-quarter results earlier this year and delivered an optimistic outlook for the third quarter, crediting AI-driven product design wins and growing contributions to NVIDIA’s Blackwell NVL platform.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -1348,6 +1392,14 @@
     }
   },
   {
+    "key": "18c4d3bfb658e5bb",
+    "url": "https://www.bloomenergy.com/news/bloom-energy-announces-gigawatt-fuel-cell-procurement-agreement-with-aep/",
+    "quote": "Bloom Energy (NYSE:BE), the world leader in stationary fuel cell power generation, announced that it has signed a supply agreement with American Electric Power (AEP) for up to 1 gigawatt (GW) of its products",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "8399290a62d4ba9b",
     "url": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/",
     "quote": "Bloom Energy (NYSE: BE), a global leader in power solutions, and Brookfield today announced a $5 billion strategic partnership to implement a reimagined future for AI infrastructure.",
@@ -1568,7 +1620,7 @@
     "url": "https://www.dawn.com/news/1970823",
     "quote": "Elon Musk said on Monday that SpaceX has acquired his artificial-intelligence startup xAI",
     "status": "found",
-    "method": "Fetched the page and found the quote",
+    "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
   },
   {
@@ -1620,6 +1672,18 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "7036f6b4943c1829",
+    "url": "https://www.fierce-network.com/cloud/arista-rides-ai-past-cisco-now-nvidia-looms",
+    "quote": "Two customers, Microsoft and Meta, each account for at least 10% of revenue, the threshold that forces public disclosure.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "6461bf5467df215f",
     "url": "https://www.galaxy.com/newsroom/galaxy-completes-phase-i-of-its-helios-data-center-campus",
     "quote": "Galaxy today announced that it has completed delivery of the first phase of power at its Helios data center campus (“Helios”) in West Texas, delivering approximately 200 megawatts (“MW”) of gross power — 133 MW of critical IT load — to CoreWeave under the Company’s 15-year lease agreement.",
@@ -1649,7 +1713,11 @@
     "quote": "VAST Data today announced it has signed a commercial agreement valued at $1.17 billion with CoreWeave, the essential cloud for AI.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "9d0d6ed1169b5321",
@@ -1828,6 +1896,14 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "0cfc72c2b068475d",
+    "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
+    "quote": "MediaTek collaborated with NVIDIA on the GB10 Grace Blackwell Superchip that powers NVIDIA DGX Spark",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "5864b3f2eb94aa35",
     "url": "https://www.nasdaq.com/press-release/lumen-and-aws-partner-unlock-power-generative-ai-through-enhanced-network-operations",
     "quote": "Through its Private Connectivity FabricSM solution, Lumen will provide dedicated infrastructure with private fiber connections between AWS Regions and Local Zones.",
@@ -1839,6 +1915,14 @@
     "key": "b36be9f869681cb9",
     "url": "https://www.nasdaq.com/press-release/micron-hbm-designed-leading-amd-ai-platform-2025-06-12",
     "quote": "Micron HBM3E 36GB 12-high solution brings industry-leading memory technology to AMD Instinct™ MI350 Series GPU platforms, providing outstanding bandwidth and lower power consumption.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "34afec800dc53523",
+    "url": "https://www.nbcnews.com/business/energy/amazon-goes-nuclear-plans-invest-500-million-develop-small-modular-rea-rcna175673",
+    "quote": "AWS announced it has signed an agreement with Dominion Energy, Virginia’s utility company, to explore the development of a small modular nuclear reactor, or SMR, near Dominion’s existing North Anna nuclear power station.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -1924,6 +2008,30 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "4b4f4b00f61fc725",
+    "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+    "quote": "AEP owns and controls about 92% of the company, and funds advised by Basalt Infrastructure Partners own nearly 8%.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "63d16b67b1948f08",
+    "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+    "quote": "Google will buy the Wyoming plant’s output under a 20-year power purchase agreement (PPA) from Cheyenne Fuel Cell LLC.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d806b3040716c702",
+    "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+    "quote": "AEP’s Ohio utility signed contracts in 2025 for about 98 MW of fuel cell service to supply two Central Ohio data centers that Amazon Web Services and Cologix operate, as AEP said in June 2025.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "bee63c756396a6e8",
     "url": "https://www.publicpower.org/periodical/article/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership",
     "quote": "At the center of the new partnership, Brookfield will invest up to $5 billion to deploy Bloom’s advanced fuel cell technology.",
@@ -1991,6 +2099,14 @@
     "key": "28d3167cf4e6cef4",
     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000058/ceg-202409208kexh991.htm",
     "quote": "announced today the signing of a 20-year power purchase agreement with Microsoft that will pave the way for the launch of the Crane Clean Energy Center (CCEC)",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "93d722c285f36508",
+    "url": "https://www.siemens-energy.com/us/en/home/press-releases/eaton-and-siemens-energy-join-forces-to-provide-power-and-techno.html",
+    "quote": "Intelligent power management company Eaton, and Siemens Energy, one of the world’s leading energy technology companies, have announced a fast-track approach to building data centers with integrated onsite power.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -2165,7 +2281,11 @@
     "quote": "Talen Energy has entered into a 1,920-MW power purchase agreement with Amazon Web Services to supply data centers in Pennsylvania from the independent power producer’s majority-owned Susquehanna nuclear power plant, the company said Wednesday.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "6c1689d69d0bd639",

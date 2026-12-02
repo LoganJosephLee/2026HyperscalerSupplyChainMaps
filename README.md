@@ -16,10 +16,10 @@ source it came from:
 - **News report**: a major news organisation. Deals the companies have not
   confirmed themselves are marked as reported, not confirmed.
 
-**Status (December 2026):** 152 companies, 321 connections and 452 quoted sources
-(165 from SEC filings, 187 from company announcements, 96 from news reports, 4 from
+**Status (December 2026):** 157 companies, 330 connections and 465 quoted sources
+(165 from SEC filings, 193 from company announcements, 103 from news reports, 4 from
 shipping records). Every SEC quote is matched against a cached copy of its filing at
-each build; all 294 web quotes were found on their pages when last checked. See
+each build; all 307 web quotes were found on their pages when last checked. See
 [Current status](#current-status).
 
 ## Setup
@@ -99,7 +99,7 @@ make test
 | Part | State |
 |---|---|
 | SEC pipeline (M1–M5, M7) | **Done.** 43 filings cached; full extraction run, 194 records; 186 of 187 checked sentences matched their filings (0.5% failure). Entity review queue cleared in November 2026: 0 names left |
-| Curated sources | **Growing.** 262 relationships from company announcements, news and trade press, shipping records and SEC filings the pipeline does not read, in `sources/claims.yaml` |
+| Curated sources | **Complete for the big players.** 271 relationships from company announcements, news and trade press, shipping records and SEC filings the pipeline does not read, in `sources/claims.yaml` |
 | Learning map site | **Done and browser-checked.** Layered stack (now with investors and storage rows), company panels with every quote, eleven guided tours, glossary, sourcing page. `site/index.html` |
 | Raw SEC network | Kept at `site/network.html` |
 | Neo4j (M6) | Statements and queries written; never started |

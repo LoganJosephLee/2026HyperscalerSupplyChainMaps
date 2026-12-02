@@ -3581,3 +3581,144 @@ claims:
     publisher: Microsoft
     type: company
     date: '2020-07-14'
+
+# --- Final big players (Amphenol, Siemens Energy, Dominion, AEP, MediaTek) and Arista-Microsoft ---
+- id: aph-nvda
+  supplier: APH
+  buyer: NVDA
+  relationship: supplies
+  what: High-speed copper cables and connectors inside NVIDIA's NVL72 rack-scale systems
+  confirmed: false
+  evidence:
+  - quote: Amphenol plays an important role in Nvidia’s NVL72 racks that are shipping now, as the company supplies
+      high-speed copper cables and interconnects.
+    url: https://io-fund.com/premium/amphenol-reports-134-growth-in-datacom-it-segment
+    publisher: I/O Fund
+    type: press
+  - quote: Amphenol Corporation reported strong second-quarter results earlier this year and delivered an optimistic
+      outlook for the third quarter, crediting AI-driven product design wins and growing contributions to NVIDIA’s
+      Blackwell NVL platform.
+    url: https://simplywall.st/stocks/us/tech/nyse-aph/amphenol/news/how-investors-may-respond-to-amphenol-aph-ai-driven-design-w
+    publisher: Simply Wall St
+    type: press
+- id: siemensenergy-etn
+  supplier: Siemens Energy
+  buyer: ETN
+  relationship: partners_with
+  what: A joint offer of 500-megawatt on-site gas power plants (Siemens Energy turbines) plus Eaton's electrical
+    systems, so data centers can be built without waiting for the grid
+  evidence:
+  - quote: Intelligent power management company Eaton, and Siemens Energy, one of the world’s leading energy technology
+      companies, have announced a fast-track approach to building data centers with integrated onsite power.
+    url: https://www.siemens-energy.com/us/en/home/press-releases/eaton-and-siemens-energy-join-forces-to-provide-power-and-techno.html
+    publisher: Siemens Energy
+    type: company
+    date: '2025-06-03'
+- id: d-amzn-smr
+  supplier: D
+  buyer: AMZN
+  relationship: partners_with
+  what: An agreement to explore building a small modular nuclear reactor at Dominion's North Anna plant in Virginia,
+    with Amazon helping to fund development
+  evidence:
+  - quote: Dominion Energy Virginia and Amazon have entered into a Memorandum of Understanding (MOU) to explore
+      innovative new development structures that would help advance potential Small Modular Reactor (SMR) nuclear
+      development
+    url: https://investors.dominionenergy.com/news/press-release-details/2024/Dominion-Energy-and-Amazon-to-explore-advancement-of-Small-Modular-Reactor-SMR-nuclear-development-in-Virginia/
+    publisher: Dominion Energy
+    type: company
+    date: '2024-10-16'
+  - quote: AWS announced it has signed an agreement with Dominion Energy, Virginia’s utility company, to explore
+      the development of a small modular nuclear reactor, or SMR, near Dominion’s existing North Anna nuclear power
+      station.
+    url: https://www.nbcnews.com/business/energy/amazon-goes-nuclear-plans-invest-500-million-develop-small-modular-rea-rcna175673
+    publisher: CNBC (via NBC News)
+    type: press
+    date: '2024-10-16'
+- id: be-aep
+  supplier: BE
+  buyer: AEP
+  relationship: supplies
+  what: Up to 1 gigawatt of fuel cells that AEP places at data centers and other big customers while the grid catches
+    up
+  evidence:
+  - quote: Bloom Energy (NYSE:BE), the world leader in stationary fuel cell power generation, announced that it
+      has signed a supply agreement with American Electric Power (AEP) for up to 1 gigawatt (GW) of its products
+    url: https://www.bloomenergy.com/news/bloom-energy-announces-gigawatt-fuel-cell-procurement-agreement-with-aep/
+    publisher: Bloom Energy
+    type: company
+    date: '2024-11-14'
+- id: aep-amzn-fuelcells
+  supplier: AEP
+  buyer: AMZN
+  relationship: supplies
+  what: Fuel cell power for an AWS data center in central Ohio
+  evidence:
+  - quote: AEP’s Ohio utility signed contracts in 2025 for about 98 MW of fuel cell service to supply two Central
+      Ohio data centers that Amazon Web Services and Cologix operate, as AEP said in June 2025.
+    url: https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/
+    publisher: POWER Magazine
+    type: press
+    date: '2026-01-15'
+- id: aep-googl-wyoming
+  supplier: AEP
+  buyer: GOOGL
+  relationship: supplies
+  what: The output of a fuel cell power plant in Cheyenne, Wyoming, under a 20-year power purchase agreement; AEP
+    owns about 92% of the plant company
+  evidence:
+  - quote: Google will buy the Wyoming plant’s output under a 20-year power purchase agreement (PPA) from Cheyenne
+      Fuel Cell LLC.
+    url: https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/
+    publisher: POWER Magazine
+    type: press
+    date: '2026-01-15'
+  - quote: AEP owns and controls about 92% of the company, and funds advised by Basalt Infrastructure Partners own
+      nearly 8%.
+    url: https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/
+    publisher: POWER Magazine
+    type: press
+    date: '2026-01-15'
+- id: anet-msft
+  supplier: ANET
+  buyer: MSFT
+  relationship: supplies
+  what: Data center network switches; Microsoft and Meta are the two customers that each make up at least 10% of
+    Arista's revenue
+  evidence:
+  - quote: Two customers, Microsoft and Meta, each account for at least 10% of revenue, the threshold that forces
+      public disclosure.
+    url: https://www.fierce-network.com/cloud/arista-rides-ai-past-cisco-now-nvidia-looms
+    publisher: Fierce Network
+    type: press
+    date: '2026-05-06'
+- id: nvda-mediatek-invest
+  supplier: NVDA
+  buyer: MediaTek
+  relationship: invests_in
+  what: Bought $3.5 billion of MediaTek's convertible bonds as part of a wider partnership
+  amount: $3.5 billion
+  evidence:
+  - quote: NVIDIA has also invested $3.5 billion in convertible bonds issued by MediaTek.
+    url: https://nvidianews.nvidia.com/news/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms
+    publisher: NVIDIA
+    type: company
+    date: '2026-08-31'
+- id: mediatek-nvda
+  supplier: MediaTek
+  buyer: NVDA
+  relationship: partners_with
+  what: Co-designed NVIDIA's GB10 Grace Blackwell chip and builds custom AI chips that plug into NVIDIA's NVLink
+    Fusion racks
+  evidence:
+  - quote: MediaTek collaborated with NVIDIA on the GB10 Grace Blackwell Superchip that powers NVIDIA DGX Spark
+    url: https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms
+    publisher: MediaTek
+    type: company
+    date: '2026-08-31'
+  - quote: AI chipmaking partners creating custom AI compute deployable with NVIDIA NVLink Fusion include MediaTek,
+      Marvell, Alchip, Astera Labs, Synopsys and Cadence.
+    url: https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem
+    publisher: NVIDIA
+    type: company
+    date: '2025-05-18'

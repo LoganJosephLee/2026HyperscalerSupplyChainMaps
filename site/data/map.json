@@ -3,13 +3,13 @@
   "built": "2026-12-02",
   "newest_source_date": "2026-09-30",
   "sec_data_as_of": "2026-08-18",
-  "company_count": 152,
-  "relationship_count": 321,
-  "citation_count": 452,
+  "company_count": 157,
+  "relationship_count": 330,
+  "citation_count": 465,
   "citations_by_type": {
    "sec_filing": 165,
-   "company": 187,
-   "press": 96,
+   "company": 193,
+   "press": 103,
    "records": 4
   },
   "source_types": {
@@ -238,7 +238,7 @@
     }
    },
    "is_seed": true,
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "cik-0001018724",
@@ -264,7 +264,7 @@
     }
    },
    "is_seed": true,
-   "degree": 26
+   "degree": 28
   },
   {
    "id": "cik-0000002488",
@@ -291,6 +291,20 @@
    },
    "is_seed": false,
    "degree": 24
+  },
+  {
+   "id": "name-american-electric-power-aep",
+   "ref": "AEP",
+   "name": "American Electric Power (AEP)",
+   "legal_name": null,
+   "ticker": null,
+   "cik": null,
+   "files_with_sec": false,
+   "layer": "power",
+   "summary": "One of the largest U.S. utilities. It buys Bloom fuel cells to power data centers quickly, including for AWS in Ohio and a Google-contracted plant in Wyoming.",
+   "about": null,
+   "is_seed": false,
+   "degree": 3
   },
   {
    "id": "cik-0001047127",
@@ -328,6 +342,20 @@
    "files_with_sec": false,
    "layer": "chips",
    "summary": "Designs Arm-based server processors for cloud data centers. SoftBank bought it for $6.5 billion in 2025.",
+   "about": null,
+   "is_seed": false,
+   "degree": 1
+  },
+  {
+   "id": "cik-0000820313",
+   "ref": "APH",
+   "name": "Amphenol",
+   "legal_name": null,
+   "ticker": "APH",
+   "cik": 820313,
+   "files_with_sec": true,
+   "layer": "networking",
+   "summary": "One of the world's biggest makers of connectors and cables. Its high-speed copper cables and connectors carry signals and power inside NVIDIA's rack-scale AI systems.",
    "about": null,
    "is_seed": false,
    "degree": 1
@@ -462,7 +490,7 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "name-arm",
@@ -624,7 +652,7 @@
    "summary": "Makes fuel cells that generate power on site; it is deploying them at some Oracle Cloud data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "cik-0001823945",
@@ -1190,6 +1218,20 @@
    "degree": 2
   },
   {
+   "id": "cik-0000715957",
+   "ref": "D",
+   "name": "Dominion Energy",
+   "legal_name": null,
+   "ticker": "D",
+   "cik": 715957,
+   "files_with_sec": true,
+   "layer": "power",
+   "summary": "Virginia's main electric utility, whose territory includes Northern Virginia's 'Data Center Alley'. It is exploring a small modular nuclear reactor with Amazon.",
+   "about": null,
+   "is_seed": false,
+   "degree": 1
+  },
+  {
    "id": "cik-0001551182",
    "ref": "ETN",
    "name": "Eaton",
@@ -1213,7 +1255,7 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "name-energy-capital-partners",
@@ -2054,6 +2096,20 @@
    "degree": 3
   },
   {
+   "id": "name-mediatek",
+   "ref": "MediaTek",
+   "name": "MediaTek",
+   "legal_name": null,
+   "ticker": null,
+   "cik": null,
+   "files_with_sec": false,
+   "layer": "chips",
+   "summary": "A Taiwanese chip designer best known for phone chips that also designs custom chips for cloud companies. It co-designed NVIDIA's GB10 chip, and NVIDIA invested $3.5 billion in its bonds in 2026.",
+   "about": null,
+   "is_seed": false,
+   "degree": 2
+  },
+  {
    "id": "cik-0001326801",
    "ref": "META",
    "name": "Meta",
@@ -2143,7 +2199,7 @@
     }
    },
    "is_seed": true,
-   "degree": 31
+   "degree": 32
   },
   {
    "id": "name-mistral-ai",
@@ -2278,7 +2334,7 @@
     }
    },
    "is_seed": false,
-   "degree": 62
+   "degree": 65
   },
   {
    "id": "cik-0001849056",
@@ -2589,6 +2645,20 @@
    "about": null,
    "is_seed": false,
    "degree": 2
+  },
+  {
+   "id": "name-siemens-energy",
+   "ref": "Siemens Energy",
+   "name": "Siemens Energy",
+   "legal_name": null,
+   "ticker": null,
+   "cik": null,
+   "files_with_sec": false,
+   "layer": "power",
+   "summary": "A German maker of gas turbines and grid equipment. With Eaton it sells 500-megawatt on-site gas power plants built for data centers.",
+   "about": null,
+   "is_seed": false,
+   "degree": 1
   },
   {
    "id": "name-sigurd-microelectronics",
@@ -4470,6 +4540,60 @@
    "latest_date": "2026-08-07"
   },
   {
+   "source": "cik-0000715957",
+   "target": "cik-0001018724",
+   "deals": [
+    {
+     "id": "d-amzn-smr",
+     "relationship": "partners_with",
+     "what": "An agreement to explore building a small modular nuclear reactor at Dominion's North Anna plant in Virginia, with Amazon helping to fund development",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Dominion Energy Virginia and Amazon have entered into a Memorandum of Understanding (MOU) to explore innovative new development structures that would help advance potential Small Modular Reactor (SMR) nuclear development",
+       "url": "https://investors.dominionenergy.com/news/press-release-details/2024/Dominion-Energy-and-Amazon-to-explore-advancement-of-Small-Modular-Reactor-SMR-nuclear-development-in-Virginia/",
+       "publisher": "Dominion Energy",
+       "type": "company",
+       "date": "2024-10-16",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "AWS announced it has signed an agreement with Dominion Energy, Virginia’s utility company, to explore the development of a small modular nuclear reactor, or SMR, near Dominion’s existing North Anna nuclear power station.",
+       "url": "https://www.nbcnews.com/business/energy/amazon-goes-nuclear-plans-invest-500-million-develop-small-modular-rea-rcna175673",
+       "publisher": "CNBC (via NBC News)",
+       "type": "press",
+       "date": "2024-10-16",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000715957--cik-0001018724",
+   "source_types": [
+    "company",
+    "press"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2024-10-16"
+  },
+  {
    "source": "cik-0000723125",
    "target": "cik-0000002488",
    "deals": [
@@ -5100,6 +5224,59 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2026-01-30"
+  },
+  {
+   "source": "cik-0000820313",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "aph-nvda",
+     "relationship": "supplies",
+     "what": "High-speed copper cables and connectors inside NVIDIA's NVL72 rack-scale systems",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": false,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Amphenol plays an important role in Nvidia’s NVL72 racks that are shipping now, as the company supplies high-speed copper cables and interconnects.",
+       "url": "https://io-fund.com/premium/amphenol-reports-134-growth-in-datacom-it-segment",
+       "publisher": "I/O Fund",
+       "type": "press",
+       "date": "",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "Amphenol Corporation reported strong second-quarter results earlier this year and delivered an optimistic outlook for the third quarter, crediting AI-driven product design wins and growing contributions to NVIDIA’s Blackwell NVL platform.",
+       "url": "https://simplywall.st/stocks/us/tech/nyse-aph/amphenol/news/how-investors-may-respond-to-amphenol-aph-ai-driven-design-w",
+       "publisher": "Simply Wall St",
+       "type": "press",
+       "date": "",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0000820313--cik-0001045810",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": false,
+   "latest_date": ""
   },
   {
    "source": "cik-0000820318",
@@ -7747,6 +7924,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-11-03"
+  },
+  {
+   "source": "cik-0001045810",
+   "target": "name-mediatek",
+   "deals": [
+    {
+     "id": "nvda-mediatek-invest",
+     "relationship": "invests_in",
+     "what": "Bought $3.5 billion of MediaTek's convertible bonds as part of a wider partnership",
+     "what_is_label": false,
+     "amount": "$3.5 billion",
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "NVIDIA has also invested $3.5 billion in convertible bonds issued by MediaTek.",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
+       "publisher": "NVIDIA",
+       "type": "company",
+       "date": "2026-08-31",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001045810--name-mediatek",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "money",
+   "confirmed": true,
+   "latest_date": "2026-08-31"
   },
   {
    "source": "cik-0001045810",
@@ -10732,6 +10948,45 @@
   },
   {
    "source": "cik-0001596532",
+   "target": "cik-0000789019",
+   "deals": [
+    {
+     "id": "anet-msft",
+     "relationship": "supplies",
+     "what": "Data center network switches; Microsoft and Meta are the two customers that each make up at least 10% of Arista's revenue",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Two customers, Microsoft and Meta, each account for at least 10% of revenue, the threshold that forces public disclosure.",
+       "url": "https://www.fierce-network.com/cloud/arista-rides-ai-past-cisco-now-nvidia-looms",
+       "publisher": "Fierce Network",
+       "type": "press",
+       "date": "2026-05-06",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Found word for word in the page text returned by web search",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001596532--cik-0000789019",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-05-06"
+  },
+  {
+   "source": "cik-0001596532",
    "target": "cik-0001326801",
    "deals": [
     {
@@ -11338,6 +11593,45 @@
    "kind": "supply",
    "confirmed": true,
    "latest_date": "2025-07-24"
+  },
+  {
+   "source": "cik-0001664703",
+   "target": "name-american-electric-power-aep",
+   "deals": [
+    {
+     "id": "be-aep",
+     "relationship": "supplies",
+     "what": "Up to 1 gigawatt of fuel cells that AEP places at data centers and other big customers while the grid catches up",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Bloom Energy (NYSE:BE), the world leader in stationary fuel cell power generation, announced that it has signed a supply agreement with American Electric Power (AEP) for up to 1 gigawatt (GW) of its products",
+       "url": "https://www.bloomenergy.com/news/bloom-energy-announces-gigawatt-fuel-cell-procurement-agreement-with-aep/",
+       "publisher": "Bloom Energy",
+       "type": "company",
+       "date": "2024-11-14",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "cik-0001664703--name-american-electric-power-aep",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2024-11-14"
   },
   {
    "source": "cik-0001674101",
@@ -13577,6 +13871,98 @@
    "latest_date": "2026-05-01"
   },
   {
+   "source": "name-american-electric-power-aep",
+   "target": "cik-0001018724",
+   "deals": [
+    {
+     "id": "aep-amzn-fuelcells",
+     "relationship": "supplies",
+     "what": "Fuel cell power for an AWS data center in central Ohio",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "AEP’s Ohio utility signed contracts in 2025 for about 98 MW of fuel cell service to supply two Central Ohio data centers that Amazon Web Services and Cologix operate, as AEP said in June 2025.",
+       "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+       "publisher": "POWER Magazine",
+       "type": "press",
+       "date": "2026-01-15",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-american-electric-power-aep--cik-0001018724",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-01-15"
+  },
+  {
+   "source": "name-american-electric-power-aep",
+   "target": "cik-0001652044",
+   "deals": [
+    {
+     "id": "aep-googl-wyoming",
+     "relationship": "supplies",
+     "what": "The output of a fuel cell power plant in Cheyenne, Wyoming, under a 20-year power purchase agreement; AEP owns about 92% of the plant company",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Google will buy the Wyoming plant’s output under a 20-year power purchase agreement (PPA) from Cheyenne Fuel Cell LLC.",
+       "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+       "publisher": "POWER Magazine",
+       "type": "press",
+       "date": "2026-01-15",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "AEP owns and controls about 92% of the company, and funds advised by Basalt Infrastructure Partners own nearly 8%.",
+       "url": "https://www.powermag.com/aep-plans-4-billion-fuel-cell-power-plant-for-google/",
+       "publisher": "POWER Magazine",
+       "type": "press",
+       "date": "2026-01-15",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-american-electric-power-aep--cik-0001652044",
+   "source_types": [
+    "press"
+   ],
+   "strongest_source": "press",
+   "kind": "supply",
+   "confirmed": true,
+   "latest_date": "2026-01-15"
+  },
+  {
    "source": "name-arm",
    "target": "cik-0000789019",
    "deals": [
@@ -15504,6 +15890,59 @@
    "latest_date": "2025-11-03"
   },
   {
+   "source": "name-mediatek",
+   "target": "cik-0001045810",
+   "deals": [
+    {
+     "id": "mediatek-nvda",
+     "relationship": "partners_with",
+     "what": "Co-designed NVIDIA's GB10 Grace Blackwell chip and builds custom AI chips that plug into NVIDIA's NVLink Fusion racks",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "MediaTek collaborated with NVIDIA on the GB10 Grace Blackwell Superchip that powers NVIDIA DGX Spark",
+       "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
+       "publisher": "MediaTek",
+       "type": "company",
+       "date": "2026-08-31",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      },
+      {
+       "quote": "AI chipmaking partners creating custom AI compute deployable with NVIDIA NVLink Fusion include MediaTek, Marvell, Alchip, Astera Labs, Synopsys and Cadence.",
+       "url": "https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem",
+       "publisher": "NVIDIA",
+       "type": "company",
+       "date": "2025-05-18",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-mediatek--cik-0001045810",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2026-08-31"
+  },
+  {
    "source": "name-mgx",
    "target": "cik-0002012383",
    "deals": [
@@ -16367,6 +16806,45 @@
    "latest_date": ""
   },
   {
+   "source": "name-siemens-energy",
+   "target": "cik-0001551182",
+   "deals": [
+    {
+     "id": "siemensenergy-etn",
+     "relationship": "partners_with",
+     "what": "A joint offer of 500-megawatt on-site gas power plants (Siemens Energy turbines) plus Eaton's electrical systems, so data centers can be built without waiting for the grid",
+     "what_is_label": false,
+     "amount": null,
+     "confirmed": true,
+     "origin": "curated",
+     "evidence": [
+      {
+       "quote": "Intelligent power management company Eaton, and Siemens Energy, one of the world’s leading energy technology companies, have announced a fast-track approach to building data centers with integrated onsite power.",
+       "url": "https://www.siemens-energy.com/us/en/home/press-releases/eaton-and-siemens-energy-join-forces-to-provide-power-and-techno.html",
+       "publisher": "Siemens Energy",
+       "type": "company",
+       "date": "2025-06-03",
+       "context": null,
+       "note": null,
+       "verified": {
+        "method": "Fetched the page and matched the quote word for word",
+        "status": "found",
+        "checked": "2026-12-02"
+       }
+      }
+     ]
+    }
+   ],
+   "id": "name-siemens-energy--cik-0001551182",
+   "source_types": [
+    "company"
+   ],
+   "strongest_source": "company",
+   "kind": "undirected",
+   "confirmed": true,
+   "latest_date": "2025-06-03"
+  },
+  {
    "source": "name-sigurd-microelectronics",
    "target": "cik-0001807794",
    "deals": [
@@ -16929,7 +17407,7 @@
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and found the quote",
+        "method": "Fetched the page and matched the quote word for word",
         "status": "found",
         "checked": "2026-12-02"
        }

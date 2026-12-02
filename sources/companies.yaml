@@ -1556,6 +1556,44 @@ companies:
     to eight Natrium plants with up to 2.8 GW of power.
   about: FROM_CLAIMS
 
+- ref: APH
+  id: cik-0000820313
+  name: Amphenol
+  layer: networking
+  summary: One of the world's biggest makers of connectors and cables. Its high-speed copper cables and connectors
+    carry signals and power inside NVIDIA's rack-scale AI systems.
+  cik: 820313
+  about: FROM_CLAIMS
+- ref: Siemens Energy
+  id: name-siemens-energy
+  name: Siemens Energy
+  layer: power
+  summary: A German maker of gas turbines and grid equipment. With Eaton it sells 500-megawatt on-site gas power
+    plants built for data centers.
+  about: FROM_CLAIMS
+- ref: D
+  id: cik-0000715957
+  name: Dominion Energy
+  layer: power
+  summary: Virginia's main electric utility, whose territory includes Northern Virginia's 'Data Center Alley'. It
+    is exploring a small modular nuclear reactor with Amazon.
+  cik: 715957
+  about: FROM_CLAIMS
+- ref: AEP
+  id: name-american-electric-power-aep
+  name: American Electric Power (AEP)
+  layer: power
+  summary: One of the largest U.S. utilities. It buys Bloom fuel cells to power data centers quickly, including
+    for AWS in Ohio and a Google-contracted plant in Wyoming.
+  about: FROM_CLAIMS
+- ref: MediaTek
+  id: name-mediatek
+  name: MediaTek
+  layer: chips
+  summary: A Taiwanese chip designer best known for phone chips that also designs custom chips for cloud companies.
+    It co-designed NVIDIA's GB10 chip, and NVIDIA invested $3.5 billion in its bonds in 2026.
+  about: FROM_CLAIMS
+
 hidden:
   GE: Licenses its name to GE Vernova; not a supply relationship.
   HTHIY: Nuclear joint venture partner of GE Vernova; outside the AI data center chain.
