@@ -16,10 +16,10 @@ source it came from:
 - **News report**: a major news organisation. Deals the companies have not
   confirmed themselves are marked as reported, not confirmed.
 
-**Status (November 2026):** 93 companies, 193 connections and 295 quoted sources
-(165 from SEC filings, 116 from company announcements, 14 from news reports). Every
-SEC quote is matched against a cached copy of its filing at each build; all 137
-web quotes were found on their pages when last checked. See
+**Status (December 2026):** 152 companies, 321 connections and 452 quoted sources
+(165 from SEC filings, 187 from company announcements, 96 from news reports, 4 from
+shipping records). Every SEC quote is matched against a cached copy of its filing at
+each build; all 294 web quotes were found on their pages when last checked. See
 [Current status](#current-status).
 
 ## Setup
@@ -99,8 +99,8 @@ make test
 | Part | State |
 |---|---|
 | SEC pipeline (M1–M5, M7) | **Done.** 43 filings cached; full extraction run, 194 records; 186 of 187 checked sentences matched their filings (0.5% failure). Entity review queue cleared in November 2026: 0 names left |
-| Curated sources | **Growing.** 129 relationships from company announcements, news reports and SEC filings the pipeline does not read, in `sources/claims.yaml` |
-| Learning map site | **Done and browser-checked.** Layered stack, company panels with every quote, eight guided tours, glossary, sourcing page. `site/index.html` |
+| Curated sources | **Growing.** 262 relationships from company announcements, news and trade press, shipping records and SEC filings the pipeline does not read, in `sources/claims.yaml` |
+| Learning map site | **Done and browser-checked.** Layered stack (now with investors and storage rows), company panels with every quote, eleven guided tours, glossary, sourcing page. `site/index.html` |
 | Raw SEC network | Kept at `site/network.html` |
 | Neo4j (M6) | Statements and queries written; never started |
 | Hosting | GitHub Pages not yet enabled |
@@ -174,6 +174,13 @@ catches that. Four things no automated check would have found:
   the hyperscalers' biggest deals off the map, because buyers rarely name
   suppliers in filings. Company announcements and major news reports are now
   allowed, quoted exactly and labelled so a reader can see how strong each one is.
+- **Common industry knowledge belongs on the map (December 2026).** A connection
+  that is widely known and not disputed is included even when the companies never
+  announced it, as long as some source states it in words that can be quoted:
+  trade press, an industry data page, or public shipping records. Those connections
+  carry a "Reported, not confirmed by the companies" label. Nothing is added
+  without a quote, and a company that never names its customers (hard-drive makers,
+  most gas suppliers) stays unconnected rather than guessed at.
 
 ## Sources
 

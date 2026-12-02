@@ -941,7 +941,7 @@ companies:
 - ref: OWL
   id: cik-0001823945
   name: Blue Owl Capital
-  layer: buildings
+  layer: investors
   summary: An investment firm whose funds co-own Meta's Hyperion data center campus.
   cik: 1823945
   about: FROM_CLAIMS
@@ -1107,7 +1107,7 @@ companies:
 - ref: SoftBank
   id: name-softbank-group
   name: SoftBank Group
-  layer: other
+  layer: investors
   summary: A Japanese investment group. It has put $30 billion into OpenAI and $2 billion into Intel.
   about: FROM_CLAIMS
 - ref: VST
@@ -1130,6 +1130,430 @@ companies:
   name: X-energy
   layer: power
   summary: Develops small modular nuclear reactors. Amazon invested in it.
+  about: FROM_CLAIMS
+
+- ref: InnoLight
+  id: name-innolight
+  name: InnoLight
+  layer: networking
+  summary: A Chinese maker of the plug-in optical transceivers that turn electrical signals into light inside AI
+    data centers. NVIDIA names it among the leading suppliers of these modules.
+  about: FROM_CLAIMS
+- ref: Eoptolink
+  id: name-eoptolink
+  name: Eoptolink
+  layer: networking
+  summary: A Chinese maker of high-speed optical transceivers for AI data centers, one of the plug-in module suppliers
+    NVIDIA names for its networking platforms.
+  about: FROM_CLAIMS
+- ref: Tokyo Electron
+  id: name-tokyo-electron
+  name: Tokyo Electron
+  layer: tools
+  summary: Japan's biggest maker of chipmaking tools. Its machines coat, etch, lay down films on and clean silicon
+    wafers in the fabs of TSMC, Samsung, Intel and SK hynix.
+  about: FROM_CLAIMS
+- ref: GLW
+  id: cik-0000024741
+  name: Corning
+  layer: networking
+  summary: The glass company that invented low-loss optical fiber. It supplies the fiber and cable that wire AI
+    data centers together, including a deal worth up to $6 billion with Meta.
+  cik: 24741
+  about: FROM_CLAIMS
+- ref: Cerebras
+  id: name-cerebras
+  name: Cerebras
+  layer: chips
+  summary: Makes dinner-plate-sized 'wafer-scale' AI chips and rents them out through its own cloud. OpenAI signed
+    up for 750 megawatts of Cerebras computing through 2028.
+  about: FROM_CLAIMS
+- ref: Schneider Electric
+  id: name-schneider-electric
+  name: Schneider Electric
+  layer: power
+  summary: A French maker of the electrical and cooling gear inside data centers, from switchgear to backup power. It co-designs power and cooling layouts for data centers full of NVIDIA AI systems.
+  about: FROM_CLAIMS
+- ref: TSLA
+  id: cik-0001318605
+  name: Tesla
+  layer: chips
+  summary: The electric car and robot maker designs its own AI chips. Samsung will make the next one, AI6, in Texas
+    under a $16.5 billion contract. Tesla also bought a $2 billion stake in xAI in January 2026.
+  cik: 1318605
+  about: FROM_CLAIMS
+- ref: Crusoe
+  id: name-crusoe
+  name: Crusoe
+  layer: buildings
+  summary: Builds AI data center campuses and runs its own GPU cloud. It built the 1.2-gigawatt Stargate campus
+    in Abilene, Texas, that Oracle runs for OpenAI, and is building a 900-megawatt campus next door for Microsoft.
+  about: FROM_CLAIMS
+- ref: Quanta Computer
+  id: name-quanta-computer
+  name: Quanta Computer
+  layer: servers
+  summary: A Taiwanese manufacturer that builds AI servers powered by NVIDIA chips. It names Amazon, Alphabet, Microsoft
+    and Meta as its four big U.S. cloud customers. Not the same company as Quanta Services.
+  about: FROM_CLAIMS
+- ref: ARM
+  id: name-arm
+  name: Arm
+  layer: chips
+  summary: Designs the CPU blueprints that other companies license. NVIDIA's Grace, Amazon's Graviton, Google's
+    Axion and Microsoft's Cobalt processors are all built on Arm designs.
+  about: FROM_CLAIMS
+- ref: Cohere
+  id: name-cohere
+  name: Cohere
+  layer: ailab
+  summary: A Canadian AI lab that builds models for businesses and governments rather than consumers. Oracle, NVIDIA,
+    AMD and Cisco are among its investors.
+  about: FROM_CLAIMS
+- ref: Character.AI
+  id: name-character-ai
+  name: Character.AI
+  layer: ailab
+  summary: A chatbot app where people talk with AI characters. In 2024 Google licensed its technology and rehired
+    its founders in a deal reported at $2.7 billion.
+  about: FROM_CLAIMS
+- ref: Perplexity
+  id: name-perplexity
+  name: Perplexity
+  layer: ailab
+  summary: An AI answer engine that runs models from OpenAI, Anthropic, xAI and others. AWS is its main cloud, and
+    it signed a $750 million deal for Microsoft Azure in 2026.
+  about: FROM_CLAIMS
+- ref: G42
+  id: name-g42
+  name: G42
+  layer: neocloud
+  summary: Abu Dhabi's state-backed AI company. It runs data centers and builds AI models, is building Stargate
+    UAE with OpenAI and Oracle, and has Microsoft as a $1.5 billion investor.
+  about: FROM_CLAIMS
+- ref: Humain
+  id: name-humain
+  name: Humain
+  layer: neocloud
+  summary: Saudi Arabia's state-backed AI company. It is building AI data centers filled with NVIDIA and AMD chips, and an 'AI Zone' with Amazon.
+  about: FROM_CLAIMS
+- ref: Scale AI
+  id: name-scale-ai
+  name: Scale AI
+  layer: ailab
+  summary: Labels and creates the training data that AI labs use to build their models. Meta paid $14.3 billion
+    for 49% of it in 2025 and hired its founder to lead Meta's superintelligence lab.
+  about: FROM_CLAIMS
+- ref: SSI
+  id: name-safe-superintelligence-ssi
+  name: Safe Superintelligence (SSI)
+  layer: ailab
+  summary: The AI lab founded by OpenAI co-founder Ilya Sutskever. It trains mostly on Google's TPU chips and signed
+    a long-term deal for NVIDIA's Vera Rubin systems in 2026.
+  about: FROM_CLAIMS
+- ref: Thinking Machines Lab
+  id: name-thinking-machines-lab
+  name: Thinking Machines Lab
+  layer: ailab
+  summary: The AI lab founded by former OpenAI technology chief Mira Murati. NVIDIA has invested in it, and it rents
+    NVIDIA-powered computing from Google Cloud.
+  about: FROM_CLAIMS
+- ref: Mistral AI
+  id: name-mistral-ai
+  name: Mistral AI
+  layer: ailab
+  summary: France's leading AI lab, maker of the Mistral models. Chip-tool maker ASML is its largest shareholder,
+    and it runs its own NVIDIA-powered cloud in France.
+  about: FROM_CLAIMS
+- ref: xAI
+  id: name-xai
+  name: xAI
+  layer: ailab
+  summary: Elon Musk's AI lab, maker of the Grok models, which it trains on its Colossus supercomputers in Memphis.
+    SpaceX bought xAI in February 2026.
+  about: FROM_CLAIMS
+- ref: SpaceX
+  id: name-spacex
+  name: SpaceX
+  layer: ailab
+  summary: The rocket and Starlink satellite company. It bought xAI in February 2026, so the Grok models and the
+    Colossus supercomputers now belong to SpaceX.
+  about: FROM_CLAIMS
+- ref: MGX
+  id: name-mgx
+  name: MGX
+  layer: investors
+  summary: An Abu Dhabi state-backed AI investment fund. It invested in xAI, is building a Paris AI campus with Mistral and NVIDIA, and co-founded the AI Infrastructure Partnership with BlackRock, Microsoft and NVIDIA.
+  about: FROM_CLAIMS
+- ref: PIMCO
+  id: name-pimco
+  name: PIMCO
+  layer: investors
+  summary: One of the world's biggest bond investors. Its funds bought the largest share of the $27 billion of bonds
+    that pay for Meta's Hyperion data center campus in Louisiana.
+  about: FROM_CLAIMS
+- ref: Silver Lake
+  id: name-silver-lake
+  name: Silver Lake
+  layer: investors
+  summary: A technology-focused private equity firm. It founded Vantage Data Centers in 2010, still co-owns it with
+    DigitalBridge, and holds a stake in G42.
+  about: FROM_CLAIMS
+- ref: Vantage Data Centers
+  id: name-vantage-data-centers
+  name: Vantage Data Centers
+  layer: buildings
+  summary: A developer of hyperscale data center campuses in North America, Europe and Asia, founded by Silver Lake
+    and now led by DigitalBridge and Silver Lake as investors.
+  about: FROM_CLAIMS
+- ref: KKR
+  id: cik-0001404912
+  name: KKR
+  layer: investors
+  summary: A global investment firm. With Energy Capital Partners it set up a $50 billion partnership to build data
+    center campuses together with the power plants they need.
+  cik: 1404912
+  about: FROM_CLAIMS
+- ref: Energy Capital Partners
+  id: name-energy-capital-partners
+  name: Energy Capital Partners
+  layer: investors
+  summary: The largest private owner of power plants and renewables in the U.S. It teamed up with KKR on a $50 billion
+    data center and power partnership.
+  about: FROM_CLAIMS
+- ref: DBRG
+  id: cik-0001679688
+  name: DigitalBridge
+  layer: investors
+  summary: 'An investment firm that owns digital infrastructure: data centers, cell towers and fiber. SoftBank bought
+    it for about $3.1 billion in 2026.'
+  cik: 1679688
+  about: FROM_CLAIMS
+- ref: Ampere Computing
+  id: name-ampere-computing
+  name: Ampere Computing
+  layer: chips
+  summary: Designs Arm-based server processors for cloud data centers. SoftBank bought it for $6.5 billion in 2025.
+  about: FROM_CLAIMS
+- ref: BAM
+  id: cik-0001937926
+  name: Brookfield Asset Management
+  layer: investors
+  summary: A Canadian investment manager and one of the biggest owners of power and digital infrastructure. It runs
+    a $100 billion AI infrastructure program with NVIDIA and committed up to $5 billion to Bloom Energy fuel cells.
+  cik: 1937926
+  about: FROM_CLAIMS
+- ref: APO
+  id: cik-0001858681
+  name: Apollo
+  layer: investors
+  summary: A private-credit and private-equity firm. It paid $11 billion for 49% of Intel's Ireland chip-factory
+    venture in 2024; Intel agreed to buy the stake back for $14.2 billion in 2026.
+  cik: 1858681
+  about: FROM_CLAIMS
+- ref: BLK
+  id: cik-0002012383
+  name: BlackRock
+  layer: investors
+  summary: The world's largest asset manager. With Microsoft, NVIDIA and MGX it founded the AI Infrastructure Partnership,
+    whose group agreed to buy Aligned Data Centers for about $40 billion.
+  cik: 2012383
+  about: FROM_CLAIMS
+- ref: BX
+  id: cik-0001393818
+  name: Blackstone
+  layer: investors
+  summary: The biggest private-markets investor and a major data center owner through QTS. Its funds have lent billions
+    to AI clouds such as CoreWeave.
+  cik: 1393818
+  about: FROM_CLAIMS
+- ref: Aligned Data Centers
+  id: name-aligned-data-centers
+  name: Aligned Data Centers
+  layer: buildings
+  summary: A U.S. developer that builds and runs data center campuses for hyperscalers and AI clouds, with about
+    5 gigawatts built or planned. A BlackRock-led group agreed to buy it for about $40 billion.
+  about: FROM_CLAIMS
+- ref: QTS
+  id: name-qts-data-centers
+  name: QTS Data Centers
+  layer: buildings
+  summary: One of the largest U.S. data center developers, owned by Blackstone since 2021. It builds large campuses
+    that it leases to cloud companies.
+  about: FROM_CLAIMS
+- ref: NTAP
+  id: cik-0001002047
+  name: NetApp
+  layer: storage
+  summary: A long-time maker of enterprise storage. Its ONTAP software runs inside storage services that AWS, Microsoft
+    Azure and Google Cloud sell under their own names.
+  cik: 1002047
+  about: FROM_CLAIMS
+- ref: DDN
+  id: name-ddn
+  name: DDN
+  layer: storage
+  summary: Makes high-speed storage for supercomputers and AI clusters, used by xAI, NVIDIA and Lambda. Blackstone
+    invested $300 million in it in 2025.
+  about: FROM_CLAIMS
+- ref: SNDK
+  id: cik-0002023554
+  name: Sandisk
+  layer: storage
+  summary: Makes NAND flash memory and SSDs, spun out of Western Digital in 2025. It co-owns flash memory fabs in
+    Japan with Kioxia.
+  cik: 2023554
+  about: FROM_CLAIMS
+- ref: Kioxia
+  id: name-kioxia
+  name: Kioxia
+  layer: storage
+  summary: A Japanese maker of NAND flash memory, formerly Toshiba's memory business. It runs the world's largest
+    flash fabs jointly with Sandisk.
+  about: FROM_CLAIMS
+- ref: PSTG
+  id: name-pure-storage
+  name: Pure Storage
+  layer: storage
+  summary: Makes all-flash storage systems. Meta licenses its DirectFlash technology to replace hard disks with
+    flash across its data centers.
+  about: FROM_CLAIMS
+- ref: VAST Data
+  id: name-vast-data
+  name: VAST Data
+  layer: storage
+  summary: Makes storage software for AI and is the main data platform under CoreWeave's cloud. Its customers also
+    include AWS, Nebius and xAI.
+  about: FROM_CLAIMS
+- ref: Shin-Etsu Chemical
+  id: name-shin-etsu-chemical
+  name: Shin-Etsu Chemical
+  layer: materials
+  summary: Japan's largest chemical company and the world's biggest maker of silicon wafers, the ultra-pure discs
+    that chips are built on.
+  about: FROM_CLAIMS
+- ref: GlobalWafers
+  id: name-globalwafers
+  name: GlobalWafers
+  layer: materials
+  summary: The world's third-largest maker of silicon wafers, the blank discs that chips are built on. It runs the
+    first new advanced 300 mm wafer plant in the U.S. in decades, in Sherman, Texas.
+  about: FROM_CLAIMS
+- ref: Air Liquide
+  id: name-air-liquide
+  name: Air Liquide
+  layer: materials
+  summary: A French industrial gas company. It supplies the ultra-pure nitrogen and other gases that chip fabs use
+    up, including from a $250 million plant built for Micron's new Idaho fab.
+  about: FROM_CLAIMS
+- ref: Ajinomoto
+  id: name-ajinomoto
+  name: Ajinomoto
+  layer: materials
+  summary: Best known for MSG seasoning, it also makes Ajinomoto Build-up Film (ABF), the insulating film inside
+    the substrates under nearly every high-end AI chip.
+  about: FROM_CLAIMS
+- ref: Unimicron
+  id: name-unimicron
+  name: Unimicron
+  layer: packaging
+  summary: A Taiwanese maker of ABF package substrates, among the largest in the world and a challenger to Ibiden
+    for AI chip substrates.
+  about: FROM_CLAIMS
+- ref: Hanmi Semiconductor
+  id: name-hanmi-semiconductor
+  name: Hanmi Semiconductor
+  layer: tools
+  summary: A Korean maker of thermo-compression bonders, the machines that stack memory chips into HBM. It is the
+    main bonder supplier for SK hynix and Micron.
+  about: FROM_CLAIMS
+- ref: Ibiden
+  id: name-ibiden
+  name: Ibiden
+  layer: packaging
+  summary: A Japanese maker of the substrates that chips are mounted on. It is the main substrate supplier for NVIDIA's
+    AI chips and also serves Intel and AMD.
+  about: FROM_CLAIMS
+- ref: Advantest
+  id: name-advantest
+  name: Advantest
+  layer: tools
+  summary: The world's largest maker of chip testers. NVIDIA and AMD rely on its machines to catch defective chips
+    before they ship.
+  about: FROM_CLAIMS
+- ref: BESI
+  id: name-besi-be-semiconductor-industries
+  name: Besi (BE Semiconductor Industries)
+  layer: tools
+  summary: A Dutch maker of chip assembly machines and the leader in hybrid bonding, which joins stacked chips copper-to-copper.
+    Applied Materials owns 9% of it.
+  about: FROM_CLAIMS
+- ref: Wiwynn
+  id: name-wiwynn
+  name: Wiwynn
+  layer: servers
+  summary: 'A Taiwanese server maker from the Wistron group that designs and builds racks for the big clouds: Google,
+    AWS, Meta and Microsoft.'
+  about: FROM_CLAIMS
+- ref: ALAB
+  id: cik-0001736297
+  name: Astera Labs
+  layer: networking
+  summary: Makes the connectivity chips that link GPUs, CPUs and memory inside AI servers. Amazon holds a warrant
+    tied to up to $6.5 billion of purchases.
+  cik: 1736297
+  about: FROM_CLAIMS
+- ref: Infineon
+  id: cik-0001107457
+  name: Infineon
+  layer: power
+  summary: A German maker of power semiconductors, the chips that convert and control electricity inside server
+    power supplies. It works with NVIDIA on 800-volt power for future AI racks.
+  cik: 1107457
+  about: FROM_CLAIMS
+- ref: Delta Electronics
+  id: name-delta-electronics
+  name: Delta Electronics
+  layer: power
+  summary: A Taiwanese maker of power supplies and cooling gear for servers and data centers, and one of NVIDIA's
+    partners for 800-volt rack power.
+  about: FROM_CLAIMS
+- ref: WMB
+  id: cik-0000107263
+  name: Williams
+  layer: power
+  summary: A natural gas pipeline company that now builds gas power plants right beside data centers. Its Socrates
+    plants in Ohio power a Meta campus.
+  cik: 107263
+  about: FROM_CLAIMS
+- ref: Calpine
+  id: name-calpine
+  name: Calpine
+  layer: power
+  summary: The largest U.S. generator of electricity from natural gas and geothermal. Constellation bought it from
+    Energy Capital Partners in January 2026.
+  about: FROM_CLAIMS
+- ref: CAT
+  id: cik-0000018230
+  name: Caterpillar
+  layer: power
+  summary: The heavy-equipment maker. Through its Solar Turbines unit and its engine business it sells gas turbines
+    and generators that power data centers on site, including xAI's Colossus campuses.
+  cik: 18230
+  about: FROM_CLAIMS
+- ref: Helion
+  id: name-helion
+  name: Helion
+  layer: power
+  summary: A fusion-power startup backed by Sam Altman. Microsoft signed the first-ever fusion power purchase agreement
+    with it, for electricity starting in 2028.
+  about: FROM_CLAIMS
+- ref: TerraPower
+  id: name-terrapower
+  name: TerraPower
+  layer: power
+  summary: A Bill Gates-backed nuclear company building the sodium-cooled Natrium reactor. Meta agreed to help fund up
+    to eight Natrium plants with up to 2.8 GW of power.
   about: FROM_CLAIMS
 
 hidden:

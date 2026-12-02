@@ -47,6 +47,7 @@ SOURCE_TYPES = {
     "sec_filing": "SEC filing",
     "company": "Company announcement",
     "press": "News report",
+    "records": "Shipping record",
 }
 RELATIONSHIPS = {
     "supplies": "supplies",
@@ -432,7 +433,7 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
             )
 
     # Summarise edges ---------------------------------------------------------
-    strength = {"sec_filing": 3, "company": 2, "press": 1}
+    strength = {"sec_filing": 3, "company": 2, "press": 1, "records": 0}
     out_edges = []
     for (supplier, buyer), e in edges.items():
         types = sorted({c["type"] for d in e["deals"] for c in d["evidence"]}, key=lambda t: -strength[t])

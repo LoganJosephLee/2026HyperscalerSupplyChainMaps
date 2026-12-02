@@ -1763,3 +1763,1822 @@ claims:
     publisher: Ciena
     type: company
     date: '2025-02-25'
+
+# --- Big names a reader would expect (Arm, Quanta, Tesla, Crusoe, Cerebras, Schneider, Tokyo Electron, Corning) ---
+- id: arm-nvda-grace
+  supplier: ARM
+  buyer: NVDA
+  relationship: licenses_to
+  what: The Arm CPU designs inside NVIDIA's Grace and Vera processors
+  evidence:
+  - quote: The NVIDIA Grace Blackwell platform and next-generation Vera Rubin CPUs are built on Arm-based CPU innovation.
+    url: https://www.arm.com/solutions/5g
+    publisher: Arm
+    type: company
+- id: arm-amzn-graviton
+  supplier: ARM
+  buyer: AMZN
+  relationship: licenses_to
+  what: The Arm designs behind AWS's own Graviton CPUs
+  evidence:
+  - quote: In this design, Arm-powered AWS Graviton and AWS Nitro perform host CPU and high-performance networking
+      functions respectively for AWS Trainium3 UltraServers.
+    url: https://newsroom.arm.com/blog/arm-converged-ai-data-center-aws-graviton5
+    publisher: Arm
+    type: company
+    date: '2025-12-02'
+- id: arm-msft-cobalt
+  supplier: ARM
+  buyer: MSFT
+  relationship: licenses_to
+  what: The Arm Neoverse designs behind Microsoft's own Cobalt CPUs
+  evidence:
+  - quote: Microsoft Cobalt 100 and Cobalt 200 processors, built on Arm Neoverse, expand Arm-based compute in Azure
+      to support enterprise, cloud-native, and AI-driven workloads with improved efficiency and performance.
+    url: https://arm.com/solutions/infrastructure
+    publisher: Arm
+    type: company
+- id: arm-googl-axion
+  supplier: ARM
+  buyer: GOOGL
+  relationship: licenses_to
+  what: The Arm designs behind Google Cloud's own Axion CPU
+  evidence:
+  - quote: Explore how Axion, the first Google Cloud custom Arm-based CPU, is advancing performance and efficiency
+      for AI and cloud workloads.
+    url: https://www.arm.com/markets/computing-infrastructure/datacenter-ai
+    publisher: Arm
+    type: company
+- id: arm-meta
+  supplier: ARM
+  buyer: META
+  relationship: partners_with
+  what: A multi-year partnership; Meta's ranking and recommendation systems move to Arm-based data center platforms
+  evidence:
+  - quote: Arm and Meta have announced a strategic partnership to scale AI efficiency across every layer of compute
+      – spanning AI software and data center infrastructure – to enable richer user experiences to billions of people
+      worldwide.
+    url: https://newsroom.arm.com/news/arm-meta-strategic-partnership
+    publisher: Arm
+    type: company
+    date: '2025-10-15'
+- id: quanta-amzn
+  supplier: Quanta Computer
+  buyer: AMZN
+  relationship: supplies
+  what: AI servers built by Quanta; Amazon is one of its four big U.S. cloud customers
+  evidence:
+  - quote: Lam said that demand from the four leading US cloud service providers (CSPs) — Amazon.com Inc, Alphabet
+      Inc, Microsoft Corp and Meta Platforms Inc — remains steady, with orders unchanged.
+    url: https://www.taipeitimes.com/News/biz/archives/2025/04/30/2003836042
+    publisher: Taipei Times
+    type: press
+    date: '2025-04-30'
+- id: quanta-googl
+  supplier: Quanta Computer
+  buyer: GOOGL
+  relationship: supplies
+  what: AI servers built by Quanta; Alphabet is one of its four big U.S. cloud customers
+  evidence:
+  - quote: Lam said that demand from the four leading US cloud service providers (CSPs) — Amazon.com Inc, Alphabet
+      Inc, Microsoft Corp and Meta Platforms Inc — remains steady, with orders unchanged.
+    url: https://www.taipeitimes.com/News/biz/archives/2025/04/30/2003836042
+    publisher: Taipei Times
+    type: press
+    date: '2025-04-30'
+- id: quanta-msft
+  supplier: Quanta Computer
+  buyer: MSFT
+  relationship: supplies
+  what: AI servers built by Quanta; Microsoft is one of its four big U.S. cloud customers
+  evidence:
+  - quote: Lam said that demand from the four leading US cloud service providers (CSPs) — Amazon.com Inc, Alphabet
+      Inc, Microsoft Corp and Meta Platforms Inc — remains steady, with orders unchanged.
+    url: https://www.taipeitimes.com/News/biz/archives/2025/04/30/2003836042
+    publisher: Taipei Times
+    type: press
+    date: '2025-04-30'
+- id: quanta-meta
+  supplier: Quanta Computer
+  buyer: META
+  relationship: supplies
+  what: AI servers built by Quanta; Meta is one of its four big U.S. cloud customers
+  evidence:
+  - quote: Lam said that demand from the four leading US cloud service providers (CSPs) — Amazon.com Inc, Alphabet
+      Inc, Microsoft Corp and Meta Platforms Inc — remains steady, with orders unchanged.
+    url: https://www.taipeitimes.com/News/biz/archives/2025/04/30/2003836042
+    publisher: Taipei Times
+    type: press
+    date: '2025-04-30'
+- id: nvda-quanta
+  supplier: NVDA
+  buyer: Quanta Computer
+  relationship: supplies
+  what: NVIDIA chips and systems, which Quanta builds into AI servers (including GB300 racks)
+  evidence:
+  - quote: Quanta Computer Inc (廣達), which supplies artificial intelligence (AI) servers powered by Nvidia Corp
+      technology, on Wednesday kept unchanged its AI-related business revenue growth forecast, adding that it expected
+      it to grow significantly next year.
+    url: https://www.taipeitimes.com/News/biz/archives/2025/11/14/2003847162
+    publisher: Taipei Times
+    type: press
+    date: '2025-11-14'
+- id: samsung-tsla-ai6
+  supplier: Samsung Electronics
+  buyer: TSLA
+  relationship: manufactures_for
+  what: Will make Tesla's next-generation AI6 chip at Samsung's new fab in Taylor, Texas, under a contract that
+    runs through 2033
+  amount: $16.5 billion
+  evidence:
+  - quote: Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric
+      car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.
+    url: https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-07-28'
+- id: tsm-tsla-ai5
+  supplier: TSM
+  buyer: TSLA
+  relationship: manufactures_for
+  what: Will make Tesla's AI5 chip at TSMC's fab in Arizona, according to Elon Musk
+  evidence:
+  - quote: Samsung is also the manufacturer of Tesla’s AI4 chip, although production of the AI5 will be undertaken
+      by TSMC at its fab in Arizona, Musk said.
+    url: https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-07-28'
+- id: owl-crusoe-abilene
+  supplier: OWL
+  buyer: Crusoe
+  relationship: finances
+  what: Funds the 1.2-gigawatt Abilene, Texas campus through a $15 billion joint venture with Crusoe and Primary
+    Digital Infrastructure
+  amount: $15 billion (the whole joint venture)
+  evidence:
+  - quote: Crusoe, a vertically-integrated AI infrastructure company, Blue Owl Capital Inc. (“Blue Owl”), a leading
+      alternative asset manager, and Primary Digital Infrastructure, an advisory and data center investment platform,
+      announced today the second phase of a $15 billion joint-venture to fund the 1.2 gigawatt AI data center in
+      Abilene, Texas.
+    url: https://www.crusoe.ai/resources/newsroom/crusoe-blue-owl-capital-and-primary-digital-infrastructure-enter-joint-venture
+    publisher: Crusoe
+    type: company
+    date: '2025-05-21'
+- id: crusoe-orcl-abilene
+  supplier: Crusoe
+  buyer: ORCL
+  relationship: leases_capacity_to
+  what: The Abilene, Texas Stargate campus, which Oracle runs to supply computing to OpenAI
+  evidence:
+  - quote: The new campus will be located alongside the 1.2 gigawatt facility Crusoe is building for Oracle and
+      OpenAI as part of its $500 billion Stargate initiative, announced early last year.
+    url: https://theregister.com/on-prem/2026/03/27/microsoft-lays-claim-to-crusoes-new-900-mw-dc-campus/5222886
+    publisher: The Register
+    type: press
+    date: '2026-03-27'
+- id: crusoe-msft-abilene
+  supplier: Crusoe
+  buyer: MSFT
+  relationship: leases_capacity_to
+  what: Two new AI data center buildings and an on-site power plant in Abilene, Texas, next to the Stargate campus
+  evidence:
+  - quote: Data center developer Crusoe said Friday it is working with Microsoft to build two new "AI factory" buildings
+      and an on-site power plant in Abilene, Texas, right next to where Crusoe has been building an even larger
+      computing campus for OpenAI and Oracle.
+    url: https://finance.yahoo.com/sectors/technology/articles/microsoft-takes-over-texas-ai-181641200.html
+    publisher: Associated Press (via Yahoo Finance)
+    type: press
+    date: '2026-03-27'
+- id: cerebras-openai
+  supplier: Cerebras
+  buyer: OpenAI
+  relationship: leases_capacity_to
+  what: 750 megawatts of computing on Cerebras wafer-scale systems, hosted by Cerebras and delivered in stages through
+    2028
+  amount: more than $10 billion (reported)
+  evidence:
+  - quote: OpenAI and Cerebras have signed a multi-year agreement to deploy 750 megawatts of Cerebras wafer-scale
+      systems to serve OpenAI customers.
+    url: https://cerebras.ai/blog/openai-partners-with-cerebras-to-bring-high-speed-inference-to-the-mainstream
+    publisher: Cerebras
+    type: company
+    date: '2026-01-14'
+  - quote: The deal is worth over $10 billion, a source familiar with the details told TechCrunch.
+    url: https://techcrunch.com/2026/01/14/openai-signs-deal-reportedly-worth-10-billion-for-compute-from-cerebras/
+    publisher: TechCrunch
+    type: press
+    date: '2026-01-14'
+- id: schneider-nvda
+  supplier: Schneider Electric
+  buyer: NVDA
+  relationship: partners_with
+  what: Co-develops reference designs for powering and cooling data centers full of NVIDIA AI systems
+  evidence:
+  - quote: Schneider Electric will leverage its expertise in data center infrastructure and NVIDIA’s advanced AI
+      technologies to introduce the first publicly available AI data center reference designs.
+    url: https://se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f801c8595e3ff8cd0a80c8
+    publisher: Schneider Electric
+    type: company
+    date: '2024-03-18'
+- id: tel-tsm
+  supplier: Tokyo Electron
+  buyer: TSM
+  relationship: supplies
+  what: Coating, etching, deposition and cleaning tools for TSMC's chip factories
+  evidence:
+  - quote: Tokyo Electron is an important link in the chipmaking supply chain, providing the machinery that Taiwan
+      Semiconductor Manufacturing Co (TSMC, 台積電), Samsung Electronics Co and Intel Corp rely on for their advanced
+      silicon products.
+    url: https://taipeitimes.com/News/biz/archives/2023/08/12/2003804599
+    publisher: Bloomberg (via Taipei Times)
+    type: press
+    date: '2023-08-12'
+- id: tel-samsung
+  supplier: Tokyo Electron
+  buyer: Samsung Electronics
+  relationship: supplies
+  what: Coating, etching, deposition and cleaning tools for Samsung's chip factories
+  evidence:
+  - quote: Tokyo Electron is an important link in the chipmaking supply chain, providing the machinery that Taiwan
+      Semiconductor Manufacturing Co (TSMC, 台積電), Samsung Electronics Co and Intel Corp rely on for their advanced
+      silicon products.
+    url: https://taipeitimes.com/News/biz/archives/2023/08/12/2003804599
+    publisher: Bloomberg (via Taipei Times)
+    type: press
+    date: '2023-08-12'
+- id: tel-intc
+  supplier: Tokyo Electron
+  buyer: INTC
+  relationship: supplies
+  what: Coating, etching, deposition and cleaning tools for Intel's chip factories
+  evidence:
+  - quote: Tokyo Electron is an important link in the chipmaking supply chain, providing the machinery that Taiwan
+      Semiconductor Manufacturing Co (TSMC, 台積電), Samsung Electronics Co and Intel Corp rely on for their advanced
+      silicon products.
+    url: https://taipeitimes.com/News/biz/archives/2023/08/12/2003804599
+    publisher: Bloomberg (via Taipei Times)
+    type: press
+    date: '2023-08-12'
+- id: tel-skhynix
+  supplier: Tokyo Electron
+  buyer: SK Hynix
+  relationship: supplies
+  what: Wafer-processing tools for SK hynix's memory factories
+  evidence:
+  - quote: Tokyo Electron’s move to expand capacity with a plant in Miyagi Prefecture reflects demand from customers
+      such as TSMC, Samsung and SK Hynix Inc
+    url: https://www.taipeitimes.com/News/biz/archives/2025/02/07/2003831449
+    publisher: Bloomberg (via Taipei Times)
+    type: press
+    date: '2025-02-07'
+- id: glw-lumn
+  supplier: GLW
+  buyer: LUMN
+  relationship: supplies
+  what: Next-generation fiber-optic cable; Lumen reserved 10% of Corning's global fiber capacity for two years to
+    link AI data centers
+  evidence:
+  - quote: With this agreement, Lumen reserves 10% of Corning’s global fiber capacity for each of the next two years.
+    url: https://investor.corning.com/news-and-events/news/news-details/2024/Corning-and-Lumen-Reach-Supply-Agreement-on-Next-Generation-Fiber-Optic-Cable-to-Support-Data-Center-AI-Demands/default.aspx
+    publisher: Corning
+    type: company
+    date: '2024-08-01'
+- id: glw-meta-fiber
+  supplier: GLW
+  buyer: META
+  relationship: supplies
+  what: Optical fiber, cable and connectivity products for Meta's AI data centers; Meta is the anchor customer for
+    an expanded cable plant in Hickory, North Carolina
+  amount: up to $6 billion
+  evidence:
+  - quote: 'Corning Incorporated (NYSE: GLW) and Meta Platforms, Inc . (Nasdaq: META) today announced a multiyear,
+      up to $6 billion agreement to accelerate the buildout of the most advanced data centers in the United States
+      to support Meta’s apps, technologies, and AI ambitions.'
+    url: https://www.barchart.com/story/news/37248007/corning-and-meta-announce-multiyear-up-to-6-billion-agreement-to-accelerate-us-data-center-buildout
+    publisher: Corning (press release via Barchart)
+    type: company
+    date: '2026-01-27'
+- id: glw-nvda-photonics
+  supplier: GLW
+  buyer: NVDA
+  relationship: partners_with
+  what: Fiber and optical connections for NVIDIA's co-packaged optics switches (Spectrum-X and Quantum-X Photonics)
+  evidence:
+  - quote: Joint Inventions and Collaborations With TSMC, Coherent, Corning Incorporated, Foxconn, Lumentum and
+      SENKO to Create Integrated Silicon, Optics Process and Supply Chain
+    url: https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories/?ncid=so-face-206583
+    publisher: NVIDIA
+    type: company
+    date: '2025-03-18'
+- id: innolight-nvda
+  supplier: InnoLight
+  buyer: NVDA
+  relationship: partners_with
+  what: Plug-in optical transceivers that NVIDIA names as part of its AI networking ecosystem
+  evidence:
+  - quote: NVIDIA photonics will drive massive growth for a new wave of state-of-the-art AI factories, alongside
+      pluggable optical transceiver technologies supported by industry leaders including Coherent, Eoptolink, Fabrinet
+      and Innolight.
+    url: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
+    publisher: NVIDIA
+    type: company
+    date: '2025-03-18'
+- id: eoptolink-nvda
+  supplier: Eoptolink
+  buyer: NVDA
+  relationship: partners_with
+  what: Plug-in optical transceivers that NVIDIA names as part of its AI networking ecosystem
+  evidence:
+  - quote: NVIDIA photonics will drive massive growth for a new wave of state-of-the-art AI factories, alongside
+      pluggable optical transceiver technologies supported by industry leaders including Coherent, Eoptolink, Fabrinet
+      and Innolight.
+    url: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx
+    publisher: NVIDIA
+    type: company
+    date: '2025-03-18'
+- id: spil-nvda-cpo
+  supplier: Siliconware Precision Industries Co., Ltd.
+  buyer: NVDA
+  relationship: manufactures_for
+  what: Packaging and testing for the chips inside NVIDIA's co-packaged optics switches
+  evidence:
+  - quote: 'See NVIDIA Spectrum-X™ Ethernet Photonics in full production built with world-class manufacturing partners
+      across the full supply chain: TSMC, SPIL, Lumentum, and Foxconn.'
+    url: https://www.nvidia.com/silicon-photonics/
+    publisher: NVIDIA
+    type: company
+- id: lite-nvda-cpo
+  supplier: LITE
+  buyer: NVDA
+  relationship: supplies
+  what: Laser chips for NVIDIA's co-packaged optics switches
+  evidence:
+  - quote: 'See NVIDIA Spectrum-X™ Ethernet Photonics in full production built with world-class manufacturing partners
+      across the full supply chain: TSMC, SPIL, Lumentum, and Foxconn.'
+    url: https://www.nvidia.com/silicon-photonics/
+    publisher: NVIDIA
+    type: company
+
+# --- AI labs beyond OpenAI and Anthropic (xAI, Mistral, SSI, Thinking Machines, Scale AI, G42, Humain and more) ---
+- id: spacex-xai
+  supplier: SpaceX
+  buyer: xAI
+  relationship: acquires
+  what: Bought xAI in an all-stock deal that valued xAI at about $250 billion
+  amount: about $250 billion
+  evidence:
+  - quote: Elon Musk’s SpaceX has acquired xAI, in a deal that encompasses the billionaire’s increasingly costly
+      ambitions to dominate artificial intelligence and space exploration.
+    url: https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo
+    publisher: Bloomberg
+    type: press
+    date: '2026-02-02'
+  - quote: The transaction values SpaceX at $1 trillion, and xAI at $250 billion, according to a person familiar
+      with the matter.
+    url: https://www.dawn.com/news/1970823
+    publisher: Reuters (via Dawn)
+    type: press
+    date: '2026-02-03'
+- id: nvda-xai
+  supplier: NVDA
+  buyer: xAI
+  relationship: supplies
+  what: Hopper GPUs and Spectrum-X networking for the Colossus supercomputer in Memphis
+  evidence:
+  - quote: NVIDIA’s Hopper GPUs and Spectrum-X allow us to push the boundaries of training AI models at a massive-scale
+    url: https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus
+    publisher: NVIDIA
+    type: company
+    date: '2024-10-28'
+- id: nvda-xai-invest
+  supplier: NVDA
+  buyer: xAI
+  relationship: invests_in
+  what: A strategic investor in xAI's $20 billion Series E round
+  evidence:
+  - quote: Strategic investors in the round include NVIDIA and Cisco Investments, who continue to support xAI in
+      rapidly scaling our compute infrastructure and buildout of the largest GPU clusters in the world.
+    url: https://x.ai/blog/series-e
+    publisher: xAI
+    type: company
+    date: '2026-01-06'
+- id: csco-xai-invest
+  supplier: CSCO
+  buyer: xAI
+  relationship: invests_in
+  what: A strategic investor (through Cisco Investments) in xAI's $20 billion Series E round
+  evidence:
+  - quote: Strategic investors in the round include NVIDIA and Cisco Investments, who continue to support xAI in
+      rapidly scaling our compute infrastructure and buildout of the largest GPU clusters in the world.
+    url: https://x.ai/blog/series-e
+    publisher: xAI
+    type: company
+    date: '2026-01-06'
+- id: mgx-xai-invest
+  supplier: MGX
+  buyer: xAI
+  relationship: invests_in
+  what: An investor in xAI's $20 billion Series E round
+  evidence:
+  - quote: Investors participating in the round include Valor Equity Partners, Stepstone Group, Fidelity Management
+      & Research Company, Qatar Investment Authority, MGX and Baron Capital Group, amongst other key partners.
+    url: https://x.ai/news/series-e?stream=top
+    publisher: xAI
+    type: company
+    date: '2026-01-06'
+- id: tsla-xai-invest
+  supplier: TSLA
+  buyer: xAI
+  relationship: invests_in
+  what: About $2 billion of xAI's Series E preferred stock, disclosed in Tesla's Q4 2025 shareholder update
+  amount: about $2 billion
+  evidence:
+  - quote: Tesla has agreed to invest around $2 billion into xAI.
+    url: https://www.datacenterdynamics.com/en/news/elon-musks-tesla-to-invest-2bn-in-musks-xai-as-it-considers-merging-with-musks-spacex-ahead-of-ipo/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2026-01-29'
+- id: dell-xai
+  supplier: DELL
+  buyer: xAI
+  relationship: supplies
+  what: About half of the server racks for the first Colossus supercomputer (Supermicro built the rest)
+  evidence:
+  - quote: Dell Technologies and Supermicro have been confirmed as the computer makers building an Nvidia-powered
+      AI supercomputer for Elon Musk's xAI startup.
+    url: https://www.theregister.com/2024/06/20/musk_dell_supermicro_grok/
+    publisher: The Register
+    type: press
+    date: '2024-06-20'
+- id: smci-xai
+  supplier: SMCI
+  buyer: xAI
+  relationship: supplies
+  what: Liquid-cooled GPU server racks for the Colossus supercomputer
+  evidence:
+  - quote: Dell Technologies and Supermicro have been confirmed as the computer makers building an Nvidia-powered
+      AI supercomputer for Elon Musk's xAI startup.
+    url: https://www.theregister.com/2024/06/20/musk_dell_supermicro_grok/
+    publisher: The Register
+    type: press
+    date: '2024-06-20'
+  - quote: The xAI Colossus Data Center Supermicro 4U Universal GPU Liquid-Cooled Servers are the most dense and
+      advanced AI servers available today, with a sophisticated liquid cooling system and the ability to be serviced
+      without removing the systems from the rack.
+    url: https://venturebeat.com/infrastructure/building-colossus-supermicros-groundbreaking-ai-supercomputer-built-for-elon-musks-xai
+    publisher: VentureBeat (presented by Supermicro)
+    type: company
+- id: asml-mistral-invest
+  supplier: ASML
+  buyer: Mistral AI
+  relationship: invests_in
+  what: Led Mistral's Series C round, taking about 11% and becoming its largest shareholder, alongside a partnership
+    to use AI in ASML's products and research
+  amount: €1.3 billion
+  evidence:
+  - quote: In addition, ASML is investing 1.3 billion EUR in Mistral AI’s Series C funding round as lead investor,
+      in order to support its development and reinforce the long-term partnership benefits.
+    url: https://www.asml.com/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership
+    publisher: ASML
+    type: company
+    date: '2025-09-09'
+- id: nvda-mistral
+  supplier: NVDA
+  buyer: Mistral AI
+  relationship: supplies
+  what: Grace Blackwell systems (18,000 GPUs in the first phase) for Mistral's own cloud platform, Mistral Compute
+  evidence:
+  - quote: Mistral AI’s new compute platform will feature the latest-generation NVIDIA Grace Blackwell systems,
+      with 18,000 Blackwell and Blackwell Ultra GPUs planned for deployment in the initial phase and additional
+      plans to expand across multiple sites in 2026.
+    url: https://blogs.nvidia.com/blog/france-sovereign-ai-infrastructure
+    publisher: NVIDIA
+    type: company
+    date: '2025-06-11'
+- id: nvda-mistral-invest
+  supplier: NVDA
+  buyer: Mistral AI
+  relationship: invests_in
+  what: An investor in Mistral
+  evidence:
+  - quote: Mistral, backed by Nvidia, was valued at more than $6 billion after its Series B funding round last year
+    url: https://www.aol.com/news/exclusive-asml-becomes-mistral-ai-155415870.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2025-09-07'
+- id: mgx-mistral-campus
+  supplier: MGX
+  buyer: Mistral AI
+  relationship: partners_with
+  what: A joint venture with Bpifrance and NVIDIA to build a planned 1.4-gigawatt AI campus near Paris
+  evidence:
+  - quote: Bpifrance, the French national investment bank, and MGX, the UAE investment fund focused on artificial
+      intelligence and advanced technology, together with generative AI leader Mistral AI, and world leader in AI
+      computing infrastructure NVIDIA, announced the formation of a joint venture to establish Europe’s largest
+      AI Campus
+    url: https://polytechnique.edu/en/press-room/press-releases/mgx-bpifrance-mistral-ai-and-nvidia-launch-joint-venture-build-europes-largest-ai-campus-france
+    publisher: MGX, Bpifrance, Mistral AI and NVIDIA (joint press release)
+    type: company
+    date: '2025-05-19'
+- id: meta-scale-invest
+  supplier: META
+  buyer: Scale AI
+  relationship: invests_in
+  what: A 49% non-voting stake, with Scale's founder Alexandr Wang joining Meta to lead its superintelligence work
+  amount: $14.3 billion
+  evidence:
+  - quote: Meta announced what it called a “strategic partnership and investment” with Scale late Thursday. Scale
+      said the $14.3 billion investment puts its market value at over $29 billion.
+    url: https://www.aol.com/meta-invests-ai-firm-scale-014012442.html
+    publisher: Associated Press (via AOL)
+    type: press
+    date: '2025-06-13'
+- id: googl-ssi-tpu
+  supplier: GOOGL
+  buyer: SSI
+  relationship: leases_capacity_to
+  what: Google Cloud TPU chips that power SSI's research
+  evidence:
+  - quote: AI startup Safe Superintelligence (SSI) has said it will be using Google Cloud's TPUs to power its research.
+    url: https://www.datacenterdynamics.com/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-04-09'
+- id: googl-ssi-invest
+  supplier: GOOGL
+  buyer: SSI
+  relationship: invests_in
+  what: An investor in SSI, according to a Reuters source
+  confirmed: false
+  evidence:
+  - quote: SAN FRANCISCO (Reuters) - Alphabet and Nvidia ( NVDA ) have joined prominent venture capital investors
+      to back Safe Superintelligence (SSI), a startup co-founded by OpenAI's former chief scientist Ilya Sutskever
+    url: https://fidelity.com/news/article/top-news/202504112129RTRSNEWSCOMBINED_KCN3GK01H-OUSBS_1
+    publisher: Reuters (via Fidelity)
+    type: press
+    date: '2025-04-11'
+- id: nvda-ssi-invest
+  supplier: NVDA
+  buyer: SSI
+  relationship: invests_in
+  what: An investor in SSI, according to a Reuters source
+  confirmed: false
+  evidence:
+  - quote: SAN FRANCISCO (Reuters) - Alphabet and Nvidia ( NVDA ) have joined prominent venture capital investors
+      to back Safe Superintelligence (SSI), a startup co-founded by OpenAI's former chief scientist Ilya Sutskever
+    url: https://fidelity.com/news/article/top-news/202504112129RTRSNEWSCOMBINED_KCN3GK01H-OUSBS_1
+    publisher: Reuters (via Fidelity)
+    type: press
+    date: '2025-04-11'
+- id: nvda-ssi
+  supplier: NVDA
+  buyer: SSI
+  relationship: supplies
+  what: A long-term partnership giving SSI access to NVIDIA's Vera Rubin systems
+  evidence:
+  - quote: Access to Nvidia's best-in-class Vera Rubin systems expands SSI's compute by an order of magnitude
+    url: https://www.storagenewsletter.com/2026/08/11/ilya-sutskevers-safe-superintelligence-and-nvidia-announce-long-term-strategic-partnership/
+    publisher: SSI and NVIDIA (press release via StorageNewsletter)
+    type: company
+    date: '2026-08-11'
+- id: googl-tml
+  supplier: GOOGL
+  buyer: Thinking Machines Lab
+  relationship: leases_capacity_to
+  what: A multibillion-dollar deal for Google Cloud computing, including NVIDIA GB300 systems
+  evidence:
+  - quote: Former OpenAI executive Mira Murati’s startup, Thinking Machines Lab, has signed a new multibillion-dollar
+      agreement to expand its use of Google Cloud’s AI infrastructure, including systems powered by Nvidia’s latest
+      GPUs, TechCrunch has exclusively learned.
+    url: https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/
+    publisher: TechCrunch
+    type: press
+    date: '2026-04-22'
+- id: nvda-tml-invest
+  supplier: NVDA
+  buyer: Thinking Machines Lab
+  relationship: invests_in
+  what: An investment that came with a partnership deal
+  evidence:
+  - quote: Earlier this year, Thinking Machines partnered with Nvidia in a deal that included an investment from
+      the chipmaker.
+    url: https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/
+    publisher: TechCrunch
+    type: press
+    date: '2026-04-22'
+- id: msft-g42-invest
+  supplier: MSFT
+  buyer: G42
+  relationship: invests_in
+  what: A minority stake and a board seat; G42 runs its AI work on Microsoft Azure
+  amount: $1.5 billion
+  evidence:
+  - quote: Microsoft will invest $1.5 billion in G42 for a minority stake in the company with Brad Smith, Microsoft
+      Vice Chair and President, joining G42’s board of directors — strengthening the long-standing collaboration
+      and mutual synergies between the two companies.
+    url: https://blogs.microsoft.com/blog/2024/04/15/microsoft-and-g42-partner-to-accelerate-ai-innovation-in-uae-and-beyond/
+    publisher: Microsoft
+    type: company
+    date: '2024-04-15'
+- id: g42-openai-stargate-uae
+  supplier: G42
+  buyer: OpenAI
+  relationship: partners_with
+  what: Stargate UAE, an AI computing cluster in Abu Dhabi that G42 is building with OpenAI, Oracle, NVIDIA, Cisco
+    and SoftBank
+  evidence:
+  - quote: G42, OpenAI, Oracle, NVIDIA, SoftBank Group and Cisco today announced their partnership to build Stargate
+      UAE.
+    url: https://www.koreaherald.com/article/10493730
+    publisher: G42 and partners (press release via The Korea Herald)
+    type: company
+    date: '2025-05-22'
+- id: g42-orcl-stargate-uae
+  supplier: G42
+  buyer: ORCL
+  relationship: partners_with
+  what: Stargate UAE, an AI computing cluster in Abu Dhabi
+  evidence:
+  - quote: G42, OpenAI, Oracle, NVIDIA, SoftBank Group and Cisco today announced their partnership to build Stargate
+      UAE.
+    url: https://www.koreaherald.com/article/10493730
+    publisher: G42 and partners (press release via The Korea Herald)
+    type: company
+    date: '2025-05-22'
+- id: nvda-g42-stargate-uae
+  supplier: NVDA
+  buyer: G42
+  relationship: partners_with
+  what: Stargate UAE, an AI computing cluster in Abu Dhabi built on NVIDIA systems
+  evidence:
+  - quote: G42, OpenAI, Oracle, NVIDIA, SoftBank Group and Cisco today announced their partnership to build Stargate
+      UAE.
+    url: https://www.koreaherald.com/article/10493730
+    publisher: G42 and partners (press release via The Korea Herald)
+    type: company
+    date: '2025-05-22'
+- id: g42-cerebras-invest
+  supplier: G42
+  buyer: Cerebras
+  relationship: invests_in
+  what: One of Cerebras's most prominent investors
+  evidence:
+  - quote: Cerebras has raised $1.8 billion in funding to date, with its most prominent investors including G42,
+      Benchmark, Fidelity Management & Research Co. and Atreides Management.
+    url: https://siliconangle.com/2026/01/14/openai-commits-buying-10b-worth-ai-compute-capacity-cerebras-systems/
+    publisher: SiliconANGLE
+    type: press
+    date: '2026-01-14'
+- id: nvda-humain
+  supplier: NVDA
+  buyer: Humain
+  relationship: supplies
+  what: Several hundred thousand GPUs over five years, starting with an 18,000-chip GB300 supercomputer
+  evidence:
+  - quote: The first phase of deployment will be an 18,000 NVIDIA GB300 Grace Blackwell AI supercomputer with NVIDIA
+      InfiniBand networking.
+    url: https://nvidianews.nvidia.com/news/humain-and-nvidia-announce-strategic-partnership-to-build-ai-factories-of-the-future-in-saudi-arabia
+    publisher: NVIDIA
+    type: company
+    date: '2025-05-13'
+- id: amd-humain
+  supplier: AMD
+  buyer: Humain
+  relationship: supplies
+  what: AMD chips for 500 megawatts of AI computing over five years, later widened into a 1-gigawatt joint venture
+    with Cisco
+  amount: up to $10 billion
+  evidence:
+  - quote: As part of HUMAIN’s agreement with AMD, the parties will invest up to $10 billion to deploy 500 megawatts
+      of AI compute capacity over the next five years.
+    url: https://insidehpc.com/2025/05/nvidia-in-partnership-to-build-ai-factories-in-saudi-arabia/
+    publisher: insideHPC
+    type: press
+    date: '2025-05-13'
+  - quote: AMD and Cisco have formed a joint venture (JV) with state-backed Saudi AI firm Humain to deliver 1GW
+      of AI infrastructure in the Kingdom over the next five years.
+    url: https://datacenterdynamics.com/en/news/amd-cisco-and-humain-set-up-jv-for-1gw-of-ai-infrastructure-in-saudi-arabia/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-11-19'
+- id: csco-humain
+  supplier: CSCO
+  buyer: Humain
+  relationship: partners_with
+  what: A joint venture with AMD and Humain to deliver 1 gigawatt of AI infrastructure in Saudi Arabia
+  evidence:
+  - quote: AMD and Cisco have formed a joint venture (JV) with state-backed Saudi AI firm Humain to deliver 1GW
+      of AI infrastructure in the Kingdom over the next five years.
+    url: https://datacenterdynamics.com/en/news/amd-cisco-and-humain-set-up-jv-for-1gw-of-ai-infrastructure-in-saudi-arabia/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-11-19'
+- id: amzn-humain
+  supplier: AMZN
+  buyer: Humain
+  relationship: partners_with
+  what: An 'AI Zone' in Saudi Arabia with up to 150,000 AI chips (NVIDIA GB300s and AWS Trainium); AWS is Humain's
+    preferred AI partner
+  evidence:
+  - quote: As part of the expanded partnership, AWS will become HUMAIN’s preferred AI partner globally, and the
+      two companies will collaborate to bring AI compute and services from Saudi Arabia to customers worldwide.
+    url: https://press.aboutamazon.com/2025/11/aws-and-humain-expand-partnership-with-nvidia-ai-infrastructure-and-aws-ai-chip-deal-to-drive-global-ai-innovation
+    publisher: Amazon
+    type: company
+    date: '2025-11-19'
+- id: groq-humain
+  supplier: Groq, Inc.
+  buyer: Humain
+  relationship: supplies
+  what: Groq chips that Humain uses to run AI models
+  evidence:
+  - quote: and deployed Groq chips for inference.
+    url: https://datacenterdynamics.com/en/news/amd-cisco-and-humain-set-up-jv-for-1gw-of-ai-infrastructure-in-saudi-arabia/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-11-19'
+- id: groq-nvda-license
+  supplier: Groq, Inc.
+  buyer: NVDA
+  relationship: licenses_to
+  what: A non-exclusive license to Groq's AI inference chip technology; Groq's founder and president joined NVIDIA
+    with part of the team
+  amount: about $20 billion (reported by CNBC; not disclosed by the companies)
+  evidence:
+  - quote: Today, Groq announced that it has entered into a non-exclusive licensing agreement with Nvidia for Groq’s
+      inference technology.
+    url: https://groq.com/blog/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale
+    publisher: Groq
+    type: company
+    date: '2025-12-24'
+  - quote: CNBC earlier reported that Nvidia had agreed to acquire Groq for US$20 billion in cash, but neither Nvidia
+      nor Groq commented on the report.
+    url: https://www.ctvnews.ca/business/article/nvidia-to-licence-groq-technology-hire-executives/
+    publisher: Reuters (via CTV News)
+    type: press
+    date: '2025-12-24'
+- id: msft-perplexity
+  supplier: MSFT
+  buyer: Perplexity
+  relationship: leases_capacity_to
+  what: A three-year Azure cloud deal, including access to models through Microsoft Foundry
+  amount: $750 million
+  evidence:
+  - quote: AI startup Perplexity has signed a $750 million agreement with Microsoft to use its Azure cloud service,
+      Bloomberg News reported on Thursday, citing people familiar with the matter.
+    url: https://www.aol.com/articles/perplexity-signs-750-million-ai-221731740.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2026-01-29'
+  - quote: A Perplexity spokesperson confirmed the deal, saying the company is excited to partner with Microsoft
+      to access frontier models from xAI, OpenAI, and Anthropic.
+    url: https://www.neowin.net/news/aws-case-study-perplexity-signs-750m-three-year-azure-deal-with-microsoft
+    publisher: Neowin
+    type: press
+    date: '2026-01-30'
+- id: amzn-perplexity
+  supplier: AMZN
+  buyer: Perplexity
+  relationship: leases_capacity_to
+  what: Perplexity's main and preferred cloud provider since its founding
+  evidence:
+  - quote: The Perplexity spokesperson said the company has not shifted spending from AWS, that AWS remains the
+      firm’s preferred cloud provider, and that “we’re excited to announce expansions of that partnership in the
+      coming weeks.”
+    url: https://www.pymnts.com/partnerships/2026/perplexity-adds-microsoft-azure-cloud-service-provider/
+    publisher: PYMNTS
+    type: press
+    date: '2026-01-30'
+- id: nvda-cohere-invest
+  supplier: NVDA
+  buyer: Cohere
+  relationship: invests_in
+  what: An investor in Cohere's 2024 and 2025 funding rounds
+  evidence:
+  - quote: Radical Ventures and Inovia Capital led the oversubscribed round, which included participation from AMD
+      Ventures, Nvidia, PSP Investments and Salesforce Ventures.
+    url: https://www.techtarget.com/news/AI-model-provider-Cohere-raises-500M-valuation-now-68B/834303/
+    publisher: TechTarget
+    type: press
+    date: '2025-08-14'
+- id: amd-cohere-invest
+  supplier: AMD
+  buyer: Cohere
+  relationship: invests_in
+  what: An investor (through AMD Ventures) in Cohere's 2024 and 2025 funding rounds
+  evidence:
+  - quote: Radical Ventures and Inovia Capital led the oversubscribed round, which included participation from AMD
+      Ventures, Nvidia, PSP Investments and Salesforce Ventures.
+    url: https://www.techtarget.com/news/AI-model-provider-Cohere-raises-500M-valuation-now-68B/834303/
+    publisher: TechTarget
+    type: press
+    date: '2025-08-14'
+- id: csco-cohere-invest
+  supplier: CSCO
+  buyer: Cohere
+  relationship: invests_in
+  what: An investor in Cohere's $500 million 2024 round
+  evidence:
+  - quote: Cohere, a generative AI startup co-founded by ex-Google researchers, has raised $500 million in new cash
+      from investors including Cisco, AMD and Fujitsu.
+    url: https://techcrunch.com/2024/07/22/cohere-raises-500m-to-beat-back-generative-ai-rivals
+    publisher: TechCrunch
+    type: press
+    date: '2024-07-22'
+- id: orcl-cohere-invest
+  supplier: ORCL
+  buyer: Cohere
+  relationship: invests_in
+  what: An early investor in Cohere, whose models Oracle offers to its cloud customers
+  evidence:
+  - quote: In 2023, Oracle invested in Cohere in a deal that mirrored Microsoft's investment in OpenAI and Google's
+      investment in Anthropic.
+    url: https://www.techtarget.com/ai/news/366629167/AI-model-provider-Cohere-raises-500M-valuation-now-68B
+    publisher: TechTarget
+    type: press
+    date: '2025-08-14'
+- id: characterai-googl-license
+  supplier: Character.AI
+  buyer: GOOGL
+  relationship: licenses_to
+  what: A non-exclusive license to Character.AI's language-model technology; its founders rejoined Google
+  amount: about $2.7 billion (reported by the Wall Street Journal)
+  evidence:
+  - quote: Startup Character.AI said on Friday it has signed an agreement with Alphabet's Google that grants the
+      search engine giant a non-exclusive license to the chatbot maker's large language model technology.
+    url: https://www.thestar.com.my/tech/tech-news/2024/08/03/google-inks-licensing-deal-with-characterai-hires-its-cofounders
+    publisher: Reuters (via The Star)
+    type: press
+    date: '2024-08-03'
+  - quote: The price tag of that deal was around $2.7 billion, the WSJ said, citing sources with knowledge of the
+      arrangement.
+    url: https://www.pymnts.com/artificial-intelligence-2/2024/google-reportedly-spent-2-7-billion-to-rehire-character-ai-founder/
+    publisher: PYMNTS
+    type: press
+    date: '2024-09-26'
+
+# --- Investors (BlackRock, Blackstone, Brookfield, Apollo, KKR, MGX, DigitalBridge, Silver Lake, PIMCO) ---
+- id: blk-aligned
+  supplier: BLK
+  buyer: Aligned Data Centers
+  relationship: acquires
+  what: Agreed to buy Aligned, through Global Infrastructure Partners and the AI Infrastructure Partnership, alongside
+    MGX
+  amount: about $40 billion (enterprise value)
+  evidence:
+  - quote: MGX, the Artificial Intelligence Infrastructure Partnership (AIP), and BlackRock’s Global Infrastructure
+      Partners (GIP) (collectively, the consortium), today announced they will acquire 100 per cent of the equity
+      in Aligned Data Centers from private infrastructure funds managed by Macquarie Asset Management and its co-invest
+      partners.
+    url: https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/
+    publisher: Abu Dhabi Media Office (consortium announcement)
+    type: company
+    date: '2025-10-15'
+- id: mgx-aligned
+  supplier: MGX
+  buyer: Aligned Data Centers
+  relationship: acquires
+  what: Agreed to buy Aligned together with BlackRock's Global Infrastructure Partners and the AI Infrastructure
+    Partnership
+  amount: about $40 billion (enterprise value, whole group)
+  evidence:
+  - quote: MGX, the Artificial Intelligence Infrastructure Partnership (AIP), and BlackRock’s Global Infrastructure
+      Partners (GIP) (collectively, the consortium), today announced they will acquire 100 per cent of the equity
+      in Aligned Data Centers from private infrastructure funds managed by Macquarie Asset Management and its co-invest
+      partners.
+    url: https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/
+    publisher: Abu Dhabi Media Office (consortium announcement)
+    type: company
+    date: '2025-10-15'
+- id: msft-blk-aip
+  supplier: MSFT
+  buyer: BLK
+  relationship: partners_with
+  what: Co-founded the AI Infrastructure Partnership, a fund for data centers and the power behind them
+  evidence:
+  - quote: AIP was founded by BlackRock, Global Infrastructure Partners (GIP), a part of BlackRock, MGX, Microsoft,
+      and NVIDIA to expand capacity of AI infrastructure and help shape the future of AI-driven economic growth.
+    url: https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/
+    publisher: Abu Dhabi Media Office (consortium announcement)
+    type: company
+    date: '2025-10-15'
+- id: nvda-blk-aip
+  supplier: NVDA
+  buyer: BLK
+  relationship: partners_with
+  what: Co-founded the AI Infrastructure Partnership, a fund for data centers and the power behind them
+  evidence:
+  - quote: AIP was founded by BlackRock, Global Infrastructure Partners (GIP), a part of BlackRock, MGX, Microsoft,
+      and NVIDIA to expand capacity of AI infrastructure and help shape the future of AI-driven economic growth.
+    url: https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/
+    publisher: Abu Dhabi Media Office (consortium announcement)
+    type: company
+    date: '2025-10-15'
+- id: mgx-blk-aip
+  supplier: MGX
+  buyer: BLK
+  relationship: partners_with
+  what: Co-founded the AI Infrastructure Partnership, a fund for data centers and the power behind them
+  evidence:
+  - quote: AIP was founded by BlackRock, Global Infrastructure Partners (GIP), a part of BlackRock, MGX, Microsoft,
+      and NVIDIA to expand capacity of AI infrastructure and help shape the future of AI-driven economic growth.
+    url: https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/
+    publisher: Abu Dhabi Media Office (consortium announcement)
+    type: company
+    date: '2025-10-15'
+- id: bx-qts
+  supplier: BX
+  buyer: QTS
+  relationship: acquires
+  what: Bought QTS in 2021; QTS has since grown to more than 70 data centers
+  amount: $10 billion
+  evidence:
+  - quote: Blackstone entered the data center industry when it acquired QTS Realty Trust in 2021 for $10 billion.
+    url: https://finance.yahoo.com/news/blackstone-continues-expand-data-center-161618151.html
+    publisher: Benzinga (via Yahoo Finance)
+    type: press
+    date: '2025-07-01'
+- id: bx-crwv-debt
+  supplier: BX
+  buyer: CRWV
+  relationship: finances
+  what: Led a $7.5 billion debt facility (with Magnetar) to fund CoreWeave's data center build-out
+  amount: $7.5 billion
+  evidence:
+  - quote: Specialized cloud services provider CoreWeave is raising $7.5 billion in debt from financiers led by
+      Blackstone and Magnetar Capital to scale up its infrastructure to meet rising artificial intelligence workloads,
+      it said on Friday.
+    url: https://www.aol.com/news/coreweave-raises-7-5-billion-120309106.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2024-05-17'
+- id: bam-be-fuelcells
+  supplier: BAM
+  buyer: BE
+  relationship: finances
+  what: Will invest up to $5 billion to put Bloom fuel cells in AI data centers; Bloom becomes the preferred on-site
+    power supplier for Brookfield's AI campuses
+  amount: up to $5 billion
+  evidence:
+  - quote: 'Bloom Energy (NYSE: BE), a global leader in power solutions, and Brookfield today announced a $5 billion
+      strategic partnership to implement a reimagined future for AI infrastructure.'
+    url: https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/
+    publisher: Bloom Energy
+    type: company
+    date: '2025-10-13'
+  - quote: At the center of the new partnership, Brookfield will invest up to $5 billion to deploy Bloom’s advanced
+      fuel cell technology.
+    url: https://www.publicpower.org/periodical/article/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership
+    publisher: American Public Power Association
+    type: press
+    date: '2025-10-14'
+- id: nvda-bam-aifund
+  supplier: NVDA
+  buyer: BAM
+  relationship: partners_with
+  what: A founding investor and partner in Brookfield's $100 billion AI infrastructure program, which builds AI
+    data centers on NVIDIA designs
+  evidence:
+  - quote: The fund has already secured $5 billion from investors including Brookfield, chipmaker Nvidia and KIA.
+    url: https://www.ctvnews.ca/business/article/brookfield-launches-us100-billion-ai-infrastructure-program-with-nvidia/
+    publisher: Reuters (via CTV News)
+    type: press
+    date: '2025-11-19'
+- id: apo-intc-fab34
+  supplier: APO
+  buyer: INTC
+  relationship: invests_in
+  what: Bought 49% of the joint venture that owns the output of Intel's Fab 34 in Ireland; Intel agreed to buy it
+    back in 2026
+  amount: $11 billion (bought back for $14.2 billion)
+  evidence:
+  - quote: 'Intel Corporation (Nasdaq: INTC) and Apollo (NYSE: APO) today announced a definitive agreement under
+      which Apollo-managed funds and affiliates will lead an investment of $11 billion to acquire from Intel a 49%
+      equity interest in a joint venture entity related to Intel’s Fab 34.'
+    url: https://www.intel.com/content/www/us/en/newsroom/news/co-invest-program-news-2024.html
+    publisher: Intel
+    type: company
+    date: '2024-06-04'
+  - quote: Intel will repurchase Apollo's 49% equity interest in the Ireland Fab 34 joint venture for $14.2 billion.
+    url: https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-repurchase-49-equity-interest-ireland-fab-joint-venture.html
+    publisher: Intel
+    type: company
+    date: '2026-04-01'
+- id: kkr-ecp
+  supplier: KKR
+  buyer: Energy Capital Partners
+  relationship: partners_with
+  what: A $50 billion partnership to develop data centers along with the power generation and transmission they
+    need
+  amount: $50 billion
+  evidence:
+  - quote: KKR, a leading global investment firm, and Energy Capital Partners (“ECP”), the largest private owner
+      of power generation and renewables in the U.S., today announced a $50 billion strategic partnership.
+    url: https://www.businesswire.com/news/home/20241030995843/en
+    publisher: KKR and ECP (press release via Business Wire)
+    type: company
+    date: '2024-10-30'
+- id: softbank-ampere
+  supplier: SoftBank
+  buyer: Ampere Computing
+  relationship: acquires
+  what: Bought Ampere outright in an all-cash deal completed in November 2025
+  amount: $6.5 billion
+  evidence:
+  - quote: SoftBank Group Corp. (“SBG”) today announced that on November 25, 2025 (U.S. time), it completed the
+      acquisition of all equity interests in Ampere Computing Holdings LLC (“Ampere”), a U.S.-based semiconductor
+      design company, through its subsidiary Silver Bands 6 (US) Corp. (the “Transaction”).
+    url: https://amperecomputing.com/press/completion-of-acquisition-of-ampere-computing
+    publisher: Ampere Computing
+    type: company
+    date: '2025-11-25'
+  - quote: The transaction, valued at $6.5 billion, was announced in March and has now been fully completed.
+    url: https://www.techzine.eu/news/infrastructure/136717/softbank-completes-acquisition-of-ampere-computing
+    publisher: Techzine
+    type: press
+    date: '2025-11-26'
+- id: softbank-dbrg
+  supplier: SoftBank
+  buyer: DBRG
+  relationship: acquires
+  what: Bought DigitalBridge, which keeps running as a separate platform under its CEO Marc Ganzi
+  amount: about $3.1 billion
+  evidence:
+  - quote: SoftBank Group Corp. (“SBG”) today announced that on September 30, 2026 (U.S. time), it completed the
+      acquisition of all the outstanding common stock of DigitalBridge Group, Inc. (“DigitalBridge”), a leading
+      global alternative asset manager dedicated to investing in digital infrastructure for approximately USD 3.1
+      billion.
+    url: https://group.softbank/en/news/press/20260930
+    publisher: SoftBank Group
+    type: company
+    date: '2026-09-30'
+- id: softbank-arm
+  supplier: SoftBank
+  buyer: ARM
+  relationship: invests_in
+  what: Owns almost 90% of Arm, which it bought for $32 billion in 2016 and listed on the stock market in 2023
+  evidence:
+  - quote: SoftBank owns almost 90% of Arm and has acquired chipmakers Ampere Computing LLC and Graphcore Ltd. in
+      recent years.
+    url: https://www.bloomberg.com/news/articles/2026-04-21/softbank-taps-arm-ceo-for-bigger-role-in-masa-s-pivot-to-chips
+    publisher: Bloomberg
+    type: press
+    date: '2026-04-21'
+  - quote: Despite Arm’s IPO last August, SoftBank still owns 90% of the chip-design legend.
+    url: https://fortune.com/2024/02/08/arm-softbank-shares-soar-ai-nvidia-apple-samsung-qualcomm/
+    publisher: Fortune
+    type: press
+    date: '2024-02-08'
+- id: dbrg-vantage
+  supplier: DBRG
+  buyer: Vantage Data Centers
+  relationship: invests_in
+  what: Co-led (with Silver Lake) an equity round that grew to $9.2 billion to fund Vantage's AI and cloud campuses
+  amount: $9.2 billion (whole round)
+  evidence:
+  - quote: Vantage Data Centers, a leading global provider of hyperscale data center campuses, today announced a
+      $6.4 billion equity investment led by investment vehicles managed by DigitalBridge Group, Inc.
+    url: https://venturebeat.com/business/vantage-data-centers-announces-6-4-billion-equity-investment-led-by-digitalbridge-and-silver-lake/
+    publisher: Vantage Data Centers (press release via VentureBeat)
+    type: company
+    date: '2024-01-09'
+  - quote: The capital raise was significantly oversubscribed and upsized by $2.8 billion with participation from
+      multiple global investors, bringing the completed investment to $9.2 billion.
+    url: https://www.silverlake.com/vantage-data-centers-completes-9-2-billion-equity-investment-led-by-digitalbridge-and-silver-lake/
+    publisher: Silver Lake
+    type: company
+    date: '2024-03-01'
+- id: silverlake-vantage
+  supplier: Silver Lake
+  buyer: Vantage Data Centers
+  relationship: invests_in
+  what: Founded Vantage in 2010 and co-led its $9.2 billion equity round with DigitalBridge
+  evidence:
+  - quote: Silver Lake launched Vantage in 2010 as a single data center campus in Santa Clara, California
+    url: https://venturebeat.com/business/vantage-data-centers-announces-6-4-billion-equity-investment-led-by-digitalbridge-and-silver-lake/
+    publisher: Vantage Data Centers (press release via VentureBeat)
+    type: company
+    date: '2024-01-09'
+- id: silverlake-g42
+  supplier: Silver Lake
+  buyer: G42
+  relationship: invests_in
+  what: Holds a stake in G42, alongside Abu Dhabi's Mubadala
+  evidence:
+  - quote: Abu Dhabi sovereign wealth fund Mubadala and American private equity firm Silver Lake hold stakes in
+      G42
+    url: https://www.aol.com/news/microsoft-invest-1-5-billion-043737473.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2024-04-16'
+- id: vantage-orcl-frontier
+  supplier: Vantage Data Centers
+  buyer: ORCL
+  relationship: leases_capacity_to
+  what: Frontier, a $25 billion, 1.4-gigawatt campus in Shackelford County, Texas, built for Oracle and OpenAI's
+    Stargate project
+  evidence:
+  - quote: Vantage Data Centers has officially broken ground on a massive data center campus in Texas that will
+      support Oracle and OpenAI’s rapidly expanding Stargate initiative, marking one of the largest single-site
+      data center developments announced in the U.S. to date.
+    url: https://www.constructionowners.com/ca/news/vantage-breaks-ground-on-1-4gw-texas-data-center-campus
+    publisher: Construction Owners
+    type: press
+    date: '2025-12-16'
+- id: pimco-meta-hyperion
+  supplier: PIMCO
+  buyer: META
+  relationship: finances
+  what: Bought the largest share of the $27 billion of bonds that fund Meta's Hyperion campus, owned 80/20 by Blue
+    Owl funds and Meta
+  evidence:
+  - quote: PIMCO is one of the world’s leading fixed-income investment managers, and PIMCO funds were the biggest
+      buyer of the Hyperion bonds.
+    url: https://www.gtlaw.com/ja/news/2025/10/press-releases/greenberg-traurig-represents-pimco-in-massive-debt-financing-deal-for-hyperion-data-center-project
+    publisher: Greenberg Traurig (PIMCO's law firm)
+    type: press
+    date: '2025-10-24'
+- id: blk-meta-hyperion
+  supplier: BLK
+  buyer: META
+  relationship: finances
+  what: Bought more than $3 billion of the bonds that fund Meta's Hyperion campus
+  amount: more than $3 billion
+  evidence:
+  - quote: BlackRock bought more than $3 billion of bonds that the joint venture (dubbed Beignet) issued last week
+      to finance the project, in a sale arranged by Morgan Stanley.
+    url: https://www.aol.com/finance/meta-27-billion-bet-turns-114548551.html
+    publisher: Fortune (via AOL)
+    type: press
+    date: '2025-10-31'
+
+# --- Storage (Pure Storage, VAST Data, NetApp, DDN, Sandisk, Kioxia) -------
+- id: pstg-meta-directflash
+  supplier: PSTG
+  buyer: META
+  relationship: licenses_to
+  what: Licenses its DirectFlash flash-storage technology to Meta, which is moving its data center storage from
+    hard disks to flash
+  evidence:
+  - quote: Meta, one of the world’s leading technology innovators, embraces Pure Storage DirectFlash® technology
+      to modernize its hyperscale storage.
+    url: https://purestorage.com/pure-advantage/platform/hyperscaler.html
+    publisher: Pure Storage
+    type: company
+  - quote: The commercial framework for this design win involves licensing our technology and delivering support
+      services.
+    url: https://www.blocksandfiles.com/block/2024/12/04/pure-storage-notches-up-hyperscaler-deal-revenue-uptick/1596200
+    publisher: Blocks & Files
+    type: press
+    date: '2024-12-04'
+- id: vast-crwv
+  supplier: VAST Data
+  buyer: CRWV
+  relationship: supplies
+  what: The main data platform for CoreWeave's AI cloud, under a multi-year commercial agreement
+  amount: $1.17 billion
+  evidence:
+  - quote: VAST Data today announced it has signed a commercial agreement valued at $1.17 billion with CoreWeave,
+      the essential cloud for AI.
+    url: https://www.hpcwire.com/bigdatawire/this-just-in/vast-data-secures-commercial-partnership-deal-with-coreweave-for-1-17b/
+    publisher: VAST Data (press release via HPCwire)
+    type: company
+    date: '2025-11-06'
+- id: vast-xai
+  supplier: VAST Data
+  buyer: xAI
+  relationship: supplies
+  what: Storage software for xAI's AI training clusters
+  evidence:
+  - quote: Those include leading cloud providers such as Amazon Web Services and other so-called “neocloud” firms
+      like Nebius, as well as AI labs such as Elon Musk's xAI
+    url: https://www.aol.com/articles/exclusive-nvidia-backed-vast-data-120456403.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2025-11-06'
+- id: vast-nbis
+  supplier: VAST Data
+  buyer: NBIS
+  relationship: supplies
+  what: Storage software for Nebius's AI cloud
+  evidence:
+  - quote: Those include leading cloud providers such as Amazon Web Services and other so-called “neocloud” firms
+      like Nebius, as well as AI labs such as Elon Musk's xAI
+    url: https://www.aol.com/articles/exclusive-nvidia-backed-vast-data-120456403.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2025-11-06'
+- id: vast-amzn
+  supplier: VAST Data
+  buyer: AMZN
+  relationship: supplies
+  what: Storage software offered to AWS customers
+  evidence:
+  - quote: Those include leading cloud providers such as Amazon Web Services and other so-called “neocloud” firms
+      like Nebius, as well as AI labs such as Elon Musk's xAI
+    url: https://www.aol.com/articles/exclusive-nvidia-backed-vast-data-120456403.html
+    publisher: Reuters (via AOL)
+    type: press
+    date: '2025-11-06'
+- id: kioxia-sndk-jv
+  supplier: Kioxia
+  buyer: SNDK
+  relationship: manufactures_for
+  what: Makes flash memory for Sandisk in their jointly owned Yokkaichi and Kitakami fabs in Japan, under a joint
+    venture extended through 2034
+  amount: $1.165 billion (Sandisk payments for manufacturing services, 2026-2029)
+  evidence:
+  - quote: As part of this renewed agreement, Sandisk will pay Kioxia USD 1.165 billion for manufacturing services
+      and continued availability of supply.
+    url: https://www.kioxia.com/en-jp/about/news/2026/20260130-1.html
+    publisher: Kioxia
+    type: company
+    date: '2026-01-30'
+- id: ntap-msft-anf
+  supplier: NTAP
+  buyer: MSFT
+  relationship: supplies
+  what: The ONTAP technology inside Azure NetApp Files, a storage service Microsoft sells as part of Azure
+  evidence:
+  - quote: Azure NetApp Files represents the culmination of a deep partnership between Microsoft and NetApp, combining
+      NetApp’s proven and industry-leading ONTAP technology with the scale, reach, and enterprise capabilities of
+      Azure.
+    url: https://azure.microsoft.com/ja-jp/blog/azure-netapp-files-is-now-generally-available/
+    publisher: Microsoft
+    type: company
+    date: '2019-05-02'
+- id: ntap-amzn-fsx
+  supplier: NTAP
+  buyer: AMZN
+  relationship: supplies
+  what: The ONTAP technology inside Amazon FSx for NetApp ONTAP, a storage service AWS sells as its own
+  evidence:
+  - quote: 'This is the first year that NetApp® technology is also available as a first-party offering in all three
+      major hyperscalers: AWS, Microsoft Azure, and Google Cloud.'
+    url: https://www.netapp.com/blog/netapp-hyperscalers-first-party-offerings-gigaom-radar/
+    publisher: NetApp
+    type: company
+    date: '2023-12-01'
+- id: ntap-googl-volumes
+  supplier: NTAP
+  buyer: GOOGL
+  relationship: supplies
+  what: The ONTAP technology inside Google Cloud NetApp Volumes, a storage service Google Cloud sells as its own
+  evidence:
+  - quote: 'This is the first year that NetApp® technology is also available as a first-party offering in all three
+      major hyperscalers: AWS, Microsoft Azure, and Google Cloud.'
+    url: https://www.netapp.com/blog/netapp-hyperscalers-first-party-offerings-gigaom-radar/
+    publisher: NetApp
+    type: company
+    date: '2023-12-01'
+- id: bx-ddn-invest
+  supplier: BX
+  buyer: DDN
+  relationship: invests_in
+  what: DDN's first outside investment, valuing it at $5 billion
+  amount: $300 million
+  evidence:
+  - quote: DDN, a global leader in AI and data intelligence solutions, today announced it has received a $300 million
+      investment from funds managed by Blackstone Tactical Opportunities (“Blackstone”) at a $5 billion valuation.
+    url: https://www.blackstone.com/news/press/blackstone-invests-300-million-at-a-5-billion-valuation-in-ddn-ai-and-data-intelligence-solutions-leader-to-fuel-further-rapid-growth/
+    publisher: Blackstone
+    type: company
+    date: '2025-01-09'
+- id: ddn-xai
+  supplier: DDN
+  buyer: xAI
+  relationship: supplies
+  what: Storage for xAI's AI clusters, including the Colossus supercomputer
+  evidence:
+  - quote: including over 500,000 NVIDIA GPUs for organizations ranging from top financial services, life sciences,
+      and Sovereign AI customers to AI hyperscalers and cloud providers such as xAI, NVIDIA and Lambda
+    url: https://www.hpcwire.com/off-the-wire/ddn-receives-300m-to-scale-ai-infrastructure-and-hpc-solutions/
+    publisher: DDN (press release via HPCwire)
+    type: company
+    date: '2025-01-09'
+- id: ddn-nvda
+  supplier: DDN
+  buyer: NVDA
+  relationship: supplies
+  what: Storage for NVIDIA's own AI clusters
+  evidence:
+  - quote: including over 500,000 NVIDIA GPUs for organizations ranging from top financial services, life sciences,
+      and Sovereign AI customers to AI hyperscalers and cloud providers such as xAI, NVIDIA and Lambda
+    url: https://www.hpcwire.com/off-the-wire/ddn-receives-300m-to-scale-ai-infrastructure-and-hpc-solutions/
+    publisher: DDN (press release via HPCwire)
+    type: company
+    date: '2025-01-09'
+- id: ddn-lambda
+  supplier: DDN
+  buyer: Lambda
+  relationship: supplies
+  what: Storage for Lambda's GPU cloud
+  evidence:
+  - quote: including over 500,000 NVIDIA GPUs for organizations ranging from top financial services, life sciences,
+      and Sovereign AI customers to AI hyperscalers and cloud providers such as xAI, NVIDIA and Lambda
+    url: https://www.hpcwire.com/off-the-wire/ddn-receives-300m-to-scale-ai-infrastructure-and-hpc-solutions/
+    publisher: DDN (press release via HPCwire)
+    type: company
+    date: '2025-01-09'
+
+# --- Materials, substrates and chipmaking tools (Ibiden, Ajinomoto, Advantest, Besi, Hanmi, wafers, gases) ---
+- id: ibiden-nvda
+  supplier: Ibiden
+  buyer: NVDA
+  relationship: supplies
+  what: Package substrates for NVIDIA's AI chips; Ibiden is the dominant supplier
+  evidence:
+  - quote: Ibiden, the dominant supplier of chip package substrates used in Nvidia's cutting-edge semiconductors,
+      may need to dial up the pace of production capacity increases to keep up with demand, according to its chief
+      executive officer.
+    url: https://www.japantimes.co.jp/business/2024/12/30/tech/nvidia-ibiden-expansion-ai-demand
+    publisher: Bloomberg (via The Japan Times)
+    type: press
+    date: '2024-12-30'
+  - quote: Ibiden’s clients include Intel Corp., Advanced Micro Devices Inc., Samsung Electronics Co. and Taiwan
+      Semiconductor Manufacturing Co., as well as Nvidia, according to data compiled by Bloomberg.
+    url: https://business-standard.com/technology/tech-news/nvidia-supplier-ibiden-weighs-faster-expansion-to-meet-ai-demand-says-ceo-124123000069_1.html
+    publisher: Bloomberg (via Business Standard)
+    type: press
+    date: '2024-12-30'
+- id: ibiden-intc
+  supplier: Ibiden
+  buyer: INTC
+  relationship: supplies
+  what: Package substrates for Intel processors; Intel was long Ibiden's biggest substrate customer
+  evidence:
+  - quote: Ibiden’s clients include Intel Corp., Advanced Micro Devices Inc., Samsung Electronics Co. and Taiwan
+      Semiconductor Manufacturing Co., as well as Nvidia, according to data compiled by Bloomberg.
+    url: https://business-standard.com/technology/tech-news/nvidia-supplier-ibiden-weighs-faster-expansion-to-meet-ai-demand-says-ceo-124123000069_1.html
+    publisher: Bloomberg (via Business Standard)
+    type: press
+    date: '2024-12-30'
+- id: ibiden-amd
+  supplier: Ibiden
+  buyer: AMD
+  relationship: supplies
+  what: Package substrates for AMD chips
+  evidence:
+  - quote: Ibiden’s clients include Intel Corp., Advanced Micro Devices Inc., Samsung Electronics Co. and Taiwan
+      Semiconductor Manufacturing Co., as well as Nvidia, according to data compiled by Bloomberg.
+    url: https://business-standard.com/technology/tech-news/nvidia-supplier-ibiden-weighs-faster-expansion-to-meet-ai-demand-says-ceo-124123000069_1.html
+    publisher: Bloomberg (via Business Standard)
+    type: press
+    date: '2024-12-30'
+- id: advantest-nvda
+  supplier: Advantest
+  buyer: NVDA
+  relationship: supplies
+  what: Chip testers that check NVIDIA's AI chips before they ship; NVIDIA also uses Advantest's AI-driven test
+    software for Blackwell
+  evidence:
+  - quote: Still, the AI surge is driving up orders from Nvidia and Advanced Micro Devices, two companies that provide
+      the key AI-training semiconductors and which rely on Advantest as their main testing tools supplier, according
+      to data compiled by Bloomberg.
+    url: https://japantimes.co.jp/news/2023/04/19/business/advantest-chip-testing-demand
+    publisher: Bloomberg (via The Japan Times)
+    type: press
+    date: '2023-04-19'
+  - quote: NVIDIA has selected ACS RTDI for high-volume production to power its latest AI-enabled applications for
+      Blackwell and next-generation devices —aiming to deliver breakthrough efficiency, reduced costs, and improved
+      yields.
+    url: https://www.advantest.com/cn/news/2025/2025100602.html
+    publisher: Advantest
+    type: company
+    date: '2025-10-06'
+- id: advantest-amd
+  supplier: Advantest
+  buyer: AMD
+  relationship: supplies
+  what: Chip testers; Advantest is AMD's main testing-tool supplier
+  evidence:
+  - quote: Still, the AI surge is driving up orders from Nvidia and Advanced Micro Devices, two companies that provide
+      the key AI-training semiconductors and which rely on Advantest as their main testing tools supplier, according
+      to data compiled by Bloomberg.
+    url: https://japantimes.co.jp/news/2023/04/19/business/advantest-chip-testing-demand
+    publisher: Bloomberg (via The Japan Times)
+    type: press
+    date: '2023-04-19'
+- id: amat-besi-invest
+  supplier: AMAT
+  buyer: BESI
+  relationship: invests_in
+  what: Bought 9% of Besi, becoming its largest shareholder, to deepen their joint work on hybrid bonding tools
+  evidence:
+  - quote: Applied Materials, Inc. today announced it has purchased 9 percent of the outstanding shares of the common
+      stock of BE Semiconductor Industries N.V.
+    url: https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-strategic-investment-be
+    publisher: Applied Materials
+    type: company
+    date: '2025-04-14'
+- id: ajinomoto-ibiden
+  supplier: Ajinomoto
+  buyer: Ibiden
+  relationship: supplies
+  what: Ajinomoto Build-up Film, the insulating layers inside Ibiden's AI chip substrates
+  evidence:
+  - quote: They are made by a small group of specialists, including Unimicron, Ibiden, Kinsus, Shinko Electric Industries,
+      Samsung Electromechanics, and Nan Ya PCB.
+    url: https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator
+    publisher: Tom's Hardware
+    type: press
+    date: '2026-05-01'
+  - quote: The one common denominator across ABF substrates, regardless of manufacturer, is the Ajinomoto build-up
+      film itself.
+    url: https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator
+    publisher: Tom's Hardware
+    type: press
+    date: '2026-05-01'
+- id: ajinomoto-unimicron
+  supplier: Ajinomoto
+  buyer: Unimicron
+  relationship: supplies
+  what: Ajinomoto Build-up Film, the insulating layers inside Unimicron's substrates
+  evidence:
+  - quote: They are made by a small group of specialists, including Unimicron, Ibiden, Kinsus, Shinko Electric Industries,
+      Samsung Electromechanics, and Nan Ya PCB.
+    url: https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator
+    publisher: Tom's Hardware
+    type: press
+    date: '2026-05-01'
+  - quote: The one common denominator across ABF substrates, regardless of manufacturer, is the Ajinomoto build-up
+      film itself.
+    url: https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator
+    publisher: Tom's Hardware
+    type: press
+    date: '2026-05-01'
+- id: hanmi-skhynix
+  supplier: Hanmi Semiconductor
+  buyer: SK Hynix
+  relationship: supplies
+  what: Thermo-compression bonders that stack DRAM chips into HBM, under repeated supply contracts
+  evidence:
+  - quote: Hanmi Semiconductor said in a regulatory filing it has won the deal to supply thermo-compression (TC)
+      bonders to SK hynix through early September.
+    url: https://www.koreatimes.co.kr/business/tech-science/20260608/sk-hynix-orders-new-equipment-worth-287-mil-for-next-gen-hbm4
+    publisher: The Korea Times
+    type: press
+    date: '2026-06-08'
+  - quote: Hanmi Semiconductor is the main supplier of TC bonders for HBM production for SK Hynix and US-based Micron
+      Technology
+    url: https://www.asiae.co.kr/en/article/2024111411380546771
+    publisher: The Asia Business Daily
+    type: press
+    date: '2024-11-14'
+- id: hanmi-mu
+  supplier: Hanmi Semiconductor
+  buyer: MU
+  relationship: supplies
+  what: Thermo-compression bonders for Micron's HBM production
+  evidence:
+  - quote: Hanmi Semiconductor is the main supplier of TC bonders for HBM production for SK Hynix and US-based Micron
+      Technology
+    url: https://www.asiae.co.kr/en/article/2024111411380546771
+    publisher: The Asia Business Daily
+    type: press
+    date: '2024-11-14'
+- id: gwa-aapl
+  supplier: GlobalWafers
+  buyer: AAPL
+  relationship: supplies
+  what: Advanced silicon wafers made in Sherman, Texas, for U.S. chip fabs making Apple's chips, under Apple's American
+    Manufacturing Program
+  evidence:
+  - quote: Apple is partnering with GlobalWafers America in Sherman, Texas, to produce advanced wafers for use in
+      U.S.-based semiconductor fabs for the first time.
+    url: https://www.engineering.com/?p=141954
+    publisher: Engineering.com
+    type: press
+    date: '2025-08-06'
+  - quote: The first AMP partners include Corning, Coherent, GlobalWafers America (GWA), Applied Materials, Texas
+      Instruments (TI), Samsung, GlobalFoundries, Amkor, and Broadcom.
+    url: https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program
+    publisher: Apple
+    type: company
+    date: '2025-08-06'
+- id: glw-aapl-glass
+  supplier: GLW
+  buyer: AAPL
+  relationship: supplies
+  what: Cover glass for every iPhone and Apple Watch, made in Harrodsburg, Kentucky
+  evidence:
+  - quote: The expansion means that soon, every iPhone and Apple Watch sold around the world will be built with
+      Kentucky-made cover glass.
+    url: https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program
+    publisher: Apple
+    type: company
+    date: '2025-08-06'
+- id: cohr-aapl-vcsel
+  supplier: COHR
+  buyer: AAPL
+  relationship: supplies
+  what: VCSEL lasers behind Face ID, under a new multiyear agreement
+  evidence:
+  - quote: Apple has also entered into a new multiyear agreement with Coherent, a long-standing partner that produces
+      the VCSEL lasers that enable multiple features — including Face ID — on iPhone and iPad devices shipped around
+      the world.
+    url: https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program
+    publisher: Apple
+    type: company
+    date: '2025-08-06'
+- id: airliquide-mu
+  supplier: Air Liquide
+  buyer: MU
+  relationship: supplies
+  what: Ultra-pure nitrogen and other gases for Micron's new memory fab in Idaho, from a plant Air Liquide built
+    for it
+  amount: over $250 million (Air Liquide's investment)
+  evidence:
+  - quote: 'Air Liquide will build, own and operate a new industrial gas production facility in Idaho which will
+      produce large volumes of ultra-pure nitrogen and other gases for Micron Technology, Inc. (Nasdaq: MU), as
+      well as for other customers of the area.'
+    url: https://electronics.airliquide.com/air-liquide-signed-major-contract-support-semiconductor-industry-us-investment-more-250-million
+    publisher: Air Liquide
+    type: company
+    date: '2024-06-05'
+- id: shinetsu-tsm
+  supplier: Shin-Etsu Chemical
+  buyer: TSM
+  relationship: supplies
+  what: Silicon wafers and other materials for TSMC's fabs
+  confirmed: false
+  evidence:
+  - quote: Intel, TSMC, and Texas Instruments use materials produced by Shin-Etsu to make chips for computers, consumer
+      electronics, and telecommunications devices.
+    url: https://www.dnb.com/business-directory/company-profiles.shin-etsu_handotai_co_ltd.107697d891048d1f468d62a6ffa5b6d5.html
+    publisher: Dun & Bradstreet (company profile)
+    type: press
+- id: shinetsu-intc
+  supplier: Shin-Etsu Chemical
+  buyer: INTC
+  relationship: supplies
+  what: Silicon wafers and other materials for Intel's fabs
+  confirmed: false
+  evidence:
+  - quote: Intel, TSMC, and Texas Instruments use materials produced by Shin-Etsu to make chips for computers, consumer
+      electronics, and telecommunications devices.
+    url: https://www.dnb.com/business-directory/company-profiles.shin-etsu_handotai_co_ltd.107697d891048d1f468d62a6ffa5b6d5.html
+    publisher: Dun & Bradstreet (company profile)
+    type: press
+
+# --- Servers, connectivity chips and rack power (Wiwynn, Astera Labs, Infineon, Delta) ---
+- id: infineon-nvda-800vdc
+  supplier: Infineon
+  buyer: NVDA
+  relationship: partners_with
+  what: One of the chip suppliers NVIDIA works with on its 800-volt DC power design for AI data centers
+  evidence:
+  - quote: 'To accelerate adoption, NVIDIA is collaborating with key industry partners across the data center electrical
+      ecosystem, including:'
+    url: https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories
+    publisher: NVIDIA Technical Blog
+    type: company
+    date: '2025-05-20'
+  - quote: 'Silicon providers: Analog Devices, Infineon, Innoscience, MPS, Navitas, OnSemi, Renesas, ROHM, STMicroelectronics'
+    url: https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories
+    publisher: NVIDIA Technical Blog
+    type: company
+    date: '2025-05-20'
+- id: delta-nvda-800vdc
+  supplier: Delta Electronics
+  buyer: NVDA
+  relationship: partners_with
+  what: One of the power-equipment makers NVIDIA works with on its 800-volt DC power design for AI data centers
+  evidence:
+  - quote: 'To accelerate adoption, NVIDIA is collaborating with key industry partners across the data center electrical
+      ecosystem, including:'
+    url: https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories
+    publisher: NVIDIA Technical Blog
+    type: company
+    date: '2025-05-20'
+  - quote: 'Power system components: Delta, Flex Power, Lead Wealth, LiteOn, Megmeet'
+    url: https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories
+    publisher: NVIDIA Technical Blog
+    type: company
+    date: '2025-05-20'
+- id: wiwynn-googl
+  supplier: Wiwynn
+  buyer: GOOGL
+  relationship: supplies
+  what: Cloud and AI server racks built for Google
+  evidence:
+  - quote: Wiwynn’s CSP clients include Google, Amazon Web Services, Meta Platforms Inc and Microsoft Corp.
+    url: https://www.taipeitimes.com/News/biz/archives/2026/02/10/2003852050
+    publisher: Taipei Times
+    type: press
+    date: '2026-02-10'
+- id: wiwynn-amzn
+  supplier: Wiwynn
+  buyer: AMZN
+  relationship: supplies
+  what: Cloud and AI server racks built for AWS
+  evidence:
+  - quote: Wiwynn’s CSP clients include Google, Amazon Web Services, Meta Platforms Inc and Microsoft Corp.
+    url: https://www.taipeitimes.com/News/biz/archives/2026/02/10/2003852050
+    publisher: Taipei Times
+    type: press
+    date: '2026-02-10'
+- id: wiwynn-meta
+  supplier: Wiwynn
+  buyer: META
+  relationship: supplies
+  what: Cloud and AI server racks built for Meta
+  evidence:
+  - quote: Wiwynn’s CSP clients include Google, Amazon Web Services, Meta Platforms Inc and Microsoft Corp.
+    url: https://www.taipeitimes.com/News/biz/archives/2026/02/10/2003852050
+    publisher: Taipei Times
+    type: press
+    date: '2026-02-10'
+- id: wiwynn-msft
+  supplier: Wiwynn
+  buyer: MSFT
+  relationship: supplies
+  what: Cloud and AI server racks built for Microsoft
+  evidence:
+  - quote: Wiwynn’s CSP clients include Google, Amazon Web Services, Meta Platforms Inc and Microsoft Corp.
+    url: https://www.taipeitimes.com/News/biz/archives/2026/02/10/2003852050
+    publisher: Taipei Times
+    type: press
+    date: '2026-02-10'
+- id: alab-amzn-warrant
+  supplier: ALAB
+  buyer: AMZN
+  relationship: supplies
+  what: Switch, signal-conditioning and optical-engine chips; Amazon got a warrant for up to 3.26 million Astera
+    shares that vests as it buys
+  amount: up to $6.5 billion of purchases tied to the warrant
+  evidence:
+  - quote: On February 5, 2026, Astera Labs, Inc. (the “Company”) and Amazon.com, Inc. (“Parent”) entered into a
+      Transaction Agreement (the “Transaction Agreement”) and the Company entered into a Warrant Agreement with
+      Amazon.com NV Investment Holdings LLC
+    url: https://asteralabs.gcs-web.com/node/8676/html
+    publisher: Astera Labs (Form 8-K)
+    type: company
+    date: '2026-02-05'
+  - quote: The warrant shares will vest based on performance milestones tied to up to $6.5 billion in purchases
+      of Astera’s smart fabric switch, signal conditioning and optical engine products by Amazon and its affiliates
+    url: https://www.tipranks.com/news/company-announcements/astera-labs-grants-amazon-strategic-performance-based-warrant-investment
+    publisher: TipRanks
+    type: press
+    date: '2026-02-06'
+- id: alab-nvda-nvlink
+  supplier: ALAB
+  buyer: NVDA
+  relationship: partners_with
+  what: Connectivity chips for NVIDIA's NVLink Fusion, which lets other companies' chips plug into NVIDIA's rack-scale
+    systems
+  evidence:
+  - quote: today announced it is collaborating with NVIDIA to provide scale-up connectivity solutions for the new
+      NVIDIA NVLink Fusion ecosystem.
+    url: https://www.asteralabs.com/news/astera-labs-expands-collaboration-with-nvidia-to-advance-nvlink-fusion-ecosystem
+    publisher: Astera Labs
+    type: company
+    date: '2025-05-19'
+
+# --- Power (Caterpillar, Williams, Helion, TerraPower, Calpine) ------------
+- id: cat-xai-turbines
+  supplier: CAT
+  buyer: xAI
+  relationship: supplies
+  what: Solar Turbines gas turbines (Titan-350 and SMT-130 units) that power xAI's Colossus data centers on site,
+    per permits and local reporting
+  confirmed: false
+  evidence:
+  - quote: Titan-350 models from Solar Turbines (a Caterpillar subsidiary) were chosen for their
+    url: https://www.gem.wiki/Colossus_2_power_station
+    publisher: Global Energy Monitor
+    type: press
+    date: '2026-01-01'
+- id: helion-msft
+  supplier: Helion
+  buyer: MSFT
+  relationship: supplies
+  what: 'Electricity from Helion''s first fusion power plant, planned for 2028: the first fusion power purchase
+    agreement'
+  evidence:
+  - quote: Microsoft said Wednesday it has signed a power purchase agreement with nuclear fusion startup Helion
+      Energy to buy electricity from it in 2028.
+    url: https://www.cnbc.com/2023/05/10/microsoft-agrees-to-buy-power-from-sam-altman-backed-helion-in-2028.html
+    publisher: CNBC
+    type: press
+    date: '2023-05-10'
+- id: ceg-helion
+  supplier: CEG
+  buyer: Helion
+  relationship: partners_with
+  what: Acts as power marketer and handles transmission for Helion's fusion power sale to Microsoft
+  evidence:
+  - quote: announcing an agreement to provide Microsoft with electricity from its first fusion power plant, with
+      Constellation serving as the power marketer and managing the transmission for the project.
+    url: https://techcrunch.com/2023/05/10/helion-microsoft-fusion-power
+    publisher: TechCrunch
+    type: press
+    date: '2023-05-10'
+- id: terrapower-meta
+  supplier: TerraPower
+  buyer: META
+  relationship: supplies
+  what: Up to 2.8 GW of nuclear power from up to eight Natrium plants, first units as early as 2032; Meta helps
+    fund their development
+  evidence:
+  - quote: Under this commercial agreement, Meta will provide funding to support the deployment of the Natrium plants,
+      with delivery of initial units as early as 2032.
+    url: https://www.terrapower.com/terrapower-announces-deal-with-meta
+    publisher: TerraPower
+    type: company
+    date: '2026-01-09'
+- id: wmb-meta-socrates
+  supplier: WMB
+  buyer: META
+  relationship: supplies
+  what: Gas-fired power from the Socrates plants built beside Meta's data center campus in New Albany, Ohio, under
+    a 10-year fixed-price agreement
+  evidence:
+  - quote: Designed to provide about 500 megawatts (MW) of natural gas and expected to come online in the second
+      half of the year, the $1.6 billion project has a 10-year fixed-price power purchase agreement in place with
+      Meta Platforms Incorporated for 440 MW of the output.
+    url: https://www.industrialinfo.com/iirenergy/industry-news/article/williams-grows-legacy-pipeline-business-and-new-power-initiative--353304
+    publisher: Industrial Info Resources
+    type: press
+    date: '2026-02-10'
+- id: bx-wmb-power
+  supplier: BX
+  buyer: WMB
+  relationship: finances
+  what: Funds the development of five Williams gas power projects built beside data centers
+  evidence:
+  - quote: Blackstone, the world's largest alternative asset manager, has signed a deal with US natural gas firm
+      Williams to fund the development of five behind-the-meter projects to meet growing power demand from the data
+      center market in North America.
+    url: https://www.datacenterdynamics.com/en/news/blackstone-invests-534bn-in-williams-behind-the-meter-natural-gas-power-projects-for-the-data-center-sector/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2026-06-01'
+- id: ceg-calpine
+  supplier: CEG
+  buyer: Calpine
+  relationship: acquires
+  what: Bought Calpine, creating the largest U.S. producer of electricity
+  evidence:
+  - quote: 'Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation
+      from Energy Capital Partners (ECP), creating the nation''s largest producer of electricity.'
+    url: https://constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html
+    publisher: Constellation
+    type: company
+    date: '2026-01-07'
+- id: ecp-calpine
+  supplier: Energy Capital Partners
+  buyer: Calpine
+  relationship: invests_in
+  what: Owned Calpine until selling it to Constellation in January 2026
+  evidence:
+  - quote: 'Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation
+      from Energy Capital Partners (ECP), creating the nation''s largest producer of electricity.'
+    url: https://constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html
+    publisher: Constellation
+    type: company
+    date: '2026-01-07'
+
+# --- Freight and logistics (Expeditors, FedEx, C.H. Robinson) --------------
+- id: expd-nvda-customs
+  supplier: EXPD
+  buyer: NVDA
+  relationship: supplies
+  what: Customs brokerage for NVIDIA's imports into the U.S., according to U.S. customs records
+  confirmed: false
+  evidence:
+  - quote: Nvidia Corp has worked with 5 customs brokers into the US.
+    url: https://www.revenuevessel.com/importer-database/nvidia-corp-imports
+    publisher: Revenue Vessel (U.S. customs records)
+    type: records
+  - quote: EXPEDITORS INTERNATIONAL
+    url: https://www.revenuevessel.com/importer-database/nvidia-corp-imports
+    publisher: Revenue Vessel (U.S. customs records)
+    type: records
+- id: fdx-nvda-customs
+  supplier: FDX
+  buyer: NVDA
+  relationship: supplies
+  what: Customs brokerage for NVIDIA's imports into the U.S. (FedEx Trade Networks), according to U.S. customs records
+  confirmed: false
+  evidence:
+  - quote: Nvidia Corp has worked with 5 customs brokers into the US.
+    url: https://www.revenuevessel.com/importer-database/nvidia-corp-imports
+    publisher: Revenue Vessel (U.S. customs records)
+    type: records
+  - quote: FEDEX TRADE NETWORKS TRANS. & BROKE
+    url: https://www.revenuevessel.com/importer-database/nvidia-corp-imports
+    publisher: Revenue Vessel (U.S. customs records)
+    type: records
+- id: chrw-msft
+  supplier: CHRW
+  buyer: MSFT
+  relationship: partners_with
+  what: An alliance that runs C.H. Robinson's Navisphere logistics platform on Microsoft Azure
+  evidence:
+  - quote: Through this alliance, the companies aim to enable real-time visibility for C.H. Robinson customers.
+    url: https://news.microsoft.com/source/2020/07/14/c-h-robinson-announces-alliance-with-microsoft-to-digitally-transform-the-supply-chain-of-the-future/
+    publisher: Microsoft
+    type: company
+    date: '2020-07-14'

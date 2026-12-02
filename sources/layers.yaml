@@ -17,8 +17,11 @@ layers:
   label: AI clouds
   blurb: Newer cloud companies, sometimes called neoclouds, that specialise in renting out GPUs. Several of their biggest customers are the hyperscalers themselves.
 - key: buildings
-  label: Buildings and money
-  blurb: The landlords, builders and investors behind the data center buildings, and the electrical construction that connects them.
+  label: Data center buildings
+  blurb: The developers and landlords that build and own data center campuses, and the electrical construction that connects them.
+- key: investors
+  label: Investors
+  blurb: Asset managers, private-credit funds and sovereign funds whose money pays for data centers, power plants, chip factories and AI labs. Their deals are stakes, loans and joint ventures rather than purchases of goods.
 - key: power
   label: Power
   blurb: Power plants, and the electrical equipment that gets their power into a data center and keeps it running.
@@ -31,6 +34,9 @@ layers:
 - key: networking
   label: Networking and optics
   blurb: Switches, cables and lasers that move data between chips, between servers and between buildings.
+- key: storage
+  label: Storage
+  blurb: Flash chips, hard drives and storage systems that hold the huge datasets AI models learn from, and feed that data to GPUs fast enough to keep them busy.
 - key: packaging
   label: Packaging and testing
   blurb: After a chip is made, it is cut from its wafer, sealed in a package and tested. Advanced packaging is what joins an AI chip to its memory.
@@ -259,6 +265,76 @@ tours:
     to: Anthropic
     text: Fluidstack is also building Anthropic's own data centers in Texas and New York, part of a $50 billion plan.
 
+- id: follow-the-money
+  title: Follow the money
+  intro: Building AI costs more than even the biggest tech companies want to pay up front. Investors fill the gap with stakes, loans and joint ventures.
+  steps:
+  - from: BLK
+    to: Aligned Data Centers
+    text: A group led by BlackRock, with MGX and the AI Infrastructure Partnership that Microsoft and NVIDIA co-founded, agreed to buy Aligned Data Centers for about $40 billion.
+  - from: OWL
+    to: Crusoe
+    text: Blue Owl funds co-sponsor the 1.2-gigawatt Stargate campus in Abilene, Texas, through a $15 billion joint venture with Crusoe and Primary Digital Infrastructure.
+  - from: Crusoe
+    to: ORCL
+    text: Crusoe builds the campus and Oracle runs it, selling the computing to OpenAI.
+  - from: PIMCO
+    to: META
+    text: Bond investors pay for buildings too. PIMCO funds bought the largest share of the $27 billion of bonds behind Meta's Hyperion campus in Louisiana.
+  - from: BX
+    to: CRWV
+    text: Private-credit funds lend to AI clouds. Blackstone led a $7.5 billion debt facility for CoreWeave in 2024.
+  - from: APO
+    to: INTC
+    text: Investors fund chip factories as well. Apollo paid $11 billion for 49% of a venture tied to Intel's Fab 34 in Ireland; in 2026 Intel agreed to buy it back for $14.2 billion.
+  - from: SoftBank
+    to: ARM
+    text: Some investors own whole pieces of the chain. SoftBank owns almost 90% of Arm, whose designs sit inside processors from NVIDIA, Amazon, Microsoft and Google.
+- id: storage
+  title: Where AI's data lives
+  intro: Models learn from enormous datasets, and GPUs sit idle if that data arrives too slowly. Storage is its own supply chain.
+  steps:
+  - from: Kioxia
+    to: SNDK
+    text: Flash memory starts in fabs. Kioxia and Sandisk run the world's largest flash factories in Japan as a joint venture, extended through 2034.
+  - from: PSTG
+    to: META
+    text: Meta licenses Pure Storage's DirectFlash technology as it moves its data center storage from hard disks to flash.
+  - from: VAST Data
+    to: CRWV
+    text: VAST Data's software is the main data platform under CoreWeave's AI cloud, under a $1.17 billion agreement.
+  - from: DDN
+    to: xAI
+    text: DDN storage feeds GPUs at xAI, NVIDIA and Lambda.
+  - from: NTAP
+    to: MSFT
+    text: Some storage is sold under the cloud's own name. Azure NetApp Files is a Microsoft service built on NetApp's ONTAP technology.
+- id: more-ai-labs
+  title: Beyond OpenAI and Anthropic
+  intro: Many other labs build AI models, and each has its own web of chip, cloud and money deals.
+  steps:
+  - from: SpaceX
+    to: xAI
+    text: SpaceX bought Elon Musk's AI lab xAI in February 2026 in an all-stock deal that valued xAI at about $250 billion.
+  - from: NVDA
+    to: xAI
+    text: xAI trains its Grok models on Colossus in Memphis, built from NVIDIA Hopper GPUs and Spectrum-X networking.
+  - from: ASML
+    to: Mistral AI
+    text: France's Mistral AI counts chip-tool maker ASML as its largest shareholder after a €1.3 billion investment.
+  - from: GOOGL
+    to: SSI
+    text: Safe Superintelligence, founded by OpenAI co-founder Ilya Sutskever, trains mostly on Google's TPU chips.
+  - from: GOOGL
+    to: Thinking Machines Lab
+    text: Mira Murati's Thinking Machines Lab signed a multibillion-dollar deal for Google Cloud computing on NVIDIA GB300 systems.
+  - from: META
+    to: Scale AI
+    text: Meta paid $14.3 billion for 49% of Scale AI, which makes training data, and hired its founder to lead Meta's superintelligence lab.
+  - from: MSFT
+    to: G42
+    text: Abu Dhabi's G42 has Microsoft as a $1.5 billion investor and is building Stargate UAE with OpenAI and Oracle.
+
 glossary:
 - term: Hyperscaler
   definition: A company that runs cloud data centers at the largest scale, such as Microsoft, Google, Amazon, Meta and Oracle.
@@ -296,8 +372,6 @@ glossary:
   definition: A report a US-listed company files with the SEC when something material happens, such as signing a major contract.
 - term: Letter of intent
   definition: A statement that two companies plan to make a deal. It is not yet a final, binding contract.
-- term: Letter of intent
-  definition: A signed statement that two companies plan to make a deal. It comes before, and is weaker than, a final contract.
 - term: Lease
   definition: Here, an agreement to rent space and power in a data center building for years at a time, often 10 to 15.
 - term: Backstop
@@ -308,3 +382,29 @@ glossary:
   definition: Making energy by fusing light atoms together, as the sun does. No fusion plant sells power to the grid yet.
 - term: EUV lithography
   definition: Printing the smallest chip features with extreme ultraviolet light. ASML is the only maker of these machines.
+- term: ODM
+  definition: 'Original design manufacturer: a company such as Quanta or Wiwynn that designs and builds servers to a customer''s plans, sold under the customer''s name.'
+- term: Package substrate
+  definition: The small multi-layer board a chip is mounted on, which carries its signals and power out to the main circuit board. AI chips sit on ABF substrates.
+- term: ABF
+  definition: Ajinomoto Build-up Film, the insulating film used to build the layers of high-end chip substrates. Ajinomoto, a food company, makes nearly all of it.
+- term: NAND flash
+  definition: The memory chips inside SSDs. Unlike DRAM, they keep data when the power is off.
+- term: Hybrid bonding
+  definition: Joining two stacked chips directly copper-to-copper, without solder bumps, so they can pass signals faster and closer together.
+- term: Chip tester
+  definition: A machine that runs every finished chip through its paces before it ships, to catch defects.
+- term: Gas turbine
+  definition: A jet-engine-like machine that burns natural gas to spin a generator. Many AI campuses use them for power they can build faster than a grid connection.
+- term: Behind-the-meter
+  definition: Power generated on site and fed straight to a data center, without passing through the public grid.
+- term: Private credit
+  definition: Loans made by investment funds rather than banks. Much of the money for new data centers is borrowed this way.
+- term: Sovereign wealth fund
+  definition: An investment fund owned by a country, such as Abu Dhabi's MGX and Mubadala or Saudi Arabia's Public Investment Fund.
+- term: Joint venture
+  definition: A separate company two or more firms set up and own together for one project, such as a single data center campus.
+- term: Warrant
+  definition: A right to buy a company's shares later at a set price. Amazon has taken warrants in some suppliers that vest as it buys more from them.
+- term: Customs broker
+  definition: A firm that handles the paperwork and duties when goods cross a border. Their names show up in public import records.

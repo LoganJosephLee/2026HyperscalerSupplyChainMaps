@@ -64,6 +64,30 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "80d5b36b76e2325c",
+    "url": "https://amperecomputing.com/press/completion-of-acquisition-of-ampere-computing",
+    "quote": "SoftBank Group Corp. (“SBG”) today announced that on November 25, 2025 (U.S. time), it completed the acquisition of all equity interests in Ampere Computing Holdings LLC (“Ampere”), a U.S.-based semiconductor design company, through its subsidiary Silver Bands 6 (US) Corp. (the “Transaction”).",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "bc79ed8d88418d88",
+    "url": "https://arm.com/solutions/infrastructure",
+    "quote": "Microsoft Cobalt 100 and Cobalt 200 processors, built on Arm Neoverse, expand Arm-based compute in Azure to support enterprise, cloud-native, and AI-driven workloads with improved efficiency and performance.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "515634c1e2d0db68",
+    "url": "https://asteralabs.gcs-web.com/node/8676/html",
+    "quote": "On February 5, 2026, Astera Labs, Inc. (the “Company”) and Amazon.com, Inc. (“Parent”) entered into a Transaction Agreement (the “Transaction Agreement”) and the Company entered into a Warrant Agreement with Amazon.com NV Investment Holdings LLC",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "b4600a32a8fff8cc",
     "url": "https://aws.amazon.com/blogs/machine-learning/aws-ai-infrastructure-with-nvidia-blackwell-two-powerful-compute-solutions-for-the-next-frontier-of-ai",
     "quote": "To accelerate innovation across emerging generative AI developments such as reasoning models and agentic AI systems, we’re excited to announce general availability of P6e-GB200 UltraServers, accelerated by NVIDIA Grace Blackwell Superchips.",
@@ -83,6 +107,14 @@
     "key": "3103c68cb1cac82c",
     "url": "https://azure.microsoft.com/en-us/blog/microsoft-azure-delivers-the-first-large-scale-cluster-with-nvidia-gb300-nvl72-for-openai-workloads/",
     "quote": "Microsoft delivers the first at-scale production cluster with more than 4,600 NVIDIA GB300 NVL72, featuring NVIDIA Blackwell Ultra GPUs connected through the next-generation NVIDIA InfiniBand network.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "57388a9b4560a7c3",
+    "url": "https://azure.microsoft.com/ja-jp/blog/azure-netapp-files-is-now-generally-available/",
+    "quote": "Azure NetApp Files represents the culmination of a deep partnership between Microsoft and NetApp, combining NetApp’s proven and industry-leading ONTAP technology with the scale, reach, and enterprise capabilities of Azure.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -140,6 +172,14 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "7295bfc02b01ffc1",
+    "url": "https://blogs.microsoft.com/blog/2024/04/15/microsoft-and-g42-partner-to-accelerate-ai-innovation-in-uae-and-beyond/",
+    "quote": "Microsoft will invest $1.5 billion in G42 for a minority stake in the company with Brad Smith, Microsoft Vice Chair and President, joining G42’s board of directors — strengthening the long-standing collaboration and mutual synergies between the two companies.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "6e0489f341b72be8",
     "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
     "quote": "OpenAI has contracted to purchase an incremental $250B of Azure services, and Microsoft will no longer have a right of first refusal to be OpenAI’s compute provider.",
@@ -172,9 +212,33 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "9b7258fbb6965c06",
+    "url": "https://blogs.nvidia.com/blog/france-sovereign-ai-infrastructure",
+    "quote": "Mistral AI’s new compute platform will feature the latest-generation NVIDIA Grace Blackwell systems, with 18,000 Blackwell and Blackwell Ultra GPUs planned for deployment in the initial phase and additional plans to expand across multiple sites in 2026.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "134d7f97e859410d",
     "url": "https://blogs.nvidia.com/blog/google-cloud-agentic-physical-ai-factories/",
     "quote": "OpenAI is running large‑scale inference on NVIDIA GB300 (A4X Max VMs) and GB200 NVL72 systems",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "10fb242956bb7f85",
+    "url": "https://business-standard.com/technology/tech-news/nvidia-supplier-ibiden-weighs-faster-expansion-to-meet-ai-demand-says-ceo-124123000069_1.html",
+    "quote": "Ibiden’s clients include Intel Corp., Advanced Micro Devices Inc., Samsung Electronics Co. and Taiwan Semiconductor Manufacturing Co., as well as Nvidia, according to data compiled by Bloomberg.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "b4296e49b7b9c2f2",
+    "url": "https://cerebras.ai/blog/openai-partners-with-cerebras-to-bring-high-speed-inference-to-the-mainstream",
+    "quote": "OpenAI and Cerebras have signed a multi-year agreement to deploy 750 megawatts of Cerebras wafer-scale systems to serve OpenAI customers.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -199,6 +263,46 @@
     "key": "f7a69be3a122a032",
     "url": "https://cloud.google.com/blog/products/compute/new-a4x-vms-powered-by-nvidia-gb200-gpus",
     "quote": "Today, we're excited to announce the preview of A4X VMs, powered by NVIDIA GB200 NVL72, a system consisting of 72 NVIDIA Blackwell GPUs and 36 Arm-based NVIDIA Grace CPUs connected via fifth-generation NVIDIA NVLink.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "82404820c058b56e",
+    "url": "https://constellationenergy.com/news/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+    "quote": "Constellation (Nasdaq: CEG) today announced it has completed its acquisition of Calpine Corporation from Energy Capital Partners (ECP), creating the nation's largest producer of electricity.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "78592d45286cc896",
+    "url": "https://datacenterdynamics.com/en/news/amd-cisco-and-humain-set-up-jv-for-1gw-of-ai-infrastructure-in-saudi-arabia/",
+    "quote": "AMD and Cisco have formed a joint venture (JV) with state-backed Saudi AI firm Humain to deliver 1GW of AI infrastructure in the Kingdom over the next five years.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "a63c0df59913479c",
+    "url": "https://datacenterdynamics.com/en/news/amd-cisco-and-humain-set-up-jv-for-1gw-of-ai-infrastructure-in-saudi-arabia/",
+    "quote": "and deployed Groq chips for inference.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "51fa9cbaedb8d2d4",
+    "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+    "quote": "Power system components: Delta, Flex Power, Lead Wealth, LiteOn, Megmeet",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "72e338c9e48850d8",
+    "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories",
+    "quote": "Silicon providers: Analog Devices, Infineon, Innoscience, MPS, Navitas, OnSemi, Renesas, ROHM, STMicroelectronics",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -244,6 +348,18 @@
     }
   },
   {
+    "key": "79e643c954368f37",
+    "url": "https://electronics.airliquide.com/air-liquide-signed-major-contract-support-semiconductor-industry-us-investment-more-250-million",
+    "quote": "Air Liquide will build, own and operate a new industrial gas production facility in Idaho which will produce large volumes of ultra-pure nitrogen and other gases for Micron Technology, Inc. (Nasdaq: MU), as well as for other customers of the area.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "d317a58fd7df7fba",
     "url": "https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/",
     "quote": "While we’ve had a long history of building AI infrastructure, we first shared details on our AI Research SuperCluster (RSC), featuring 16,000 NVIDIA A100 GPUs, in 2022.",
@@ -268,9 +384,37 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "9ef0e39bcc475e3e",
+    "url": "https://fidelity.com/news/article/top-news/202504112129RTRSNEWSCOMBINED_KCN3GK01H-OUSBS_1",
+    "quote": "SAN FRANCISCO (Reuters) - Alphabet and Nvidia ( NVDA ) have joined prominent venture capital investors to back Safe Superintelligence (SSI), a startup co-founded by OpenAI's former chief scientist Ilya Sutskever",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "83c257d5df8952db",
+    "url": "https://finance.yahoo.com/news/blackstone-continues-expand-data-center-161618151.html",
+    "quote": "Blackstone entered the data center industry when it acquired QTS Realty Trust in 2021 for $10 billion.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "44811ff9ae81f6a6",
     "url": "https://finance.yahoo.com/news/intel-google-cloud-launch-chip-121343898.html",
     "quote": "Intel Corp and Alphabet Inc's Google Cloud on Tuesday said they have launched a co-designed chip that can make data centers more secure and efficient.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "44caebd1b549049a",
+    "url": "https://finance.yahoo.com/sectors/technology/articles/microsoft-takes-over-texas-ai-181641200.html",
+    "quote": "Data center developer Crusoe said Friday it is working with Microsoft to build two new \"AI factory\" buildings and an on-site power plant in Abilene, Texas, right next to where Crusoe has been building an even larger computing campus for OpenAI and Oracle.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -280,13 +424,37 @@
     "url": "https://finviz.com/news/140424/terawulf-signs-200-mw-10-year-ai-hosting-agreements-with-fluidstack",
     "quote": "To support the buildout, Google will backstop $1.8 billion of Fluidstack’s lease obligations to support project-related debt financing",
     "status": "found",
-    "method": "Found word for word in the page text returned by web search",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "3a002958a7aa36f0",
+    "url": "https://fortune.com/2024/02/08/arm-softbank-shares-soar-ai-nvidia-apple-samsung-qualcomm/",
+    "quote": "Despite Arm’s IPO last August, SoftBank still owns 90% of the chip-design legend.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "be17c626a9e616d6",
+    "url": "https://groq.com/blog/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+    "quote": "Today, Groq announced that it has entered into a non-exclusive licensing agreement with Nvidia for Groq’s inference technology.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
   },
   {
     "key": "e44c202399ebae7e",
     "url": "https://group.softbank/en/news/press/20251231",
     "quote": "The Company completed the first closing in April 2025, investing $7.5 billion through SoftBank Vision Fund 2 (“SVF2”), and has now completed an additional investment of $22.5 billion at the second closing, also through SVF2.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "b8bc34f85a514092",
+    "url": "https://group.softbank/en/news/press/20260930",
+    "quote": "SoftBank Group Corp. (“SBG”) today announced that on September 30, 2026 (U.S. time), it completed the acquisition of all the outstanding common stock of DigitalBridge Group, Inc. (“DigitalBridge”), a leading global alternative asset manager dedicated to investing in digital infrastructure for approximately USD 3.1 billion.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -316,9 +484,29 @@
     }
   },
   {
+    "key": "eefe5c02eba356cf",
+    "url": "https://insidehpc.com/2025/05/nvidia-in-partnership-to-build-ai-factories-in-saudi-arabia/",
+    "quote": "As part of HUMAIN’s agreement with AMD, the parties will invest up to $10 billion to deploy 500 megawatts of AI compute capacity over the next five years.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "b34a9dd1c98c5052",
     "url": "https://investor.cisco.com/news/news-details/2025/Cisco-Expands-Partnership-with-NVIDIA-to-Accelerate-AI-Adoption-in-the-Enterprise/default.aspx",
     "quote": "NVIDIA will enable Cisco Silicon One coupled with NVIDIA SuperNICs to become part of the NVIDIA Spectrum-X Ethernet networking platform.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "29d3114c2d996794",
+    "url": "https://investor.corning.com/news-and-events/news/news-details/2024/Corning-and-Lumen-Reach-Supply-Agreement-on-Next-Generation-Fiber-Optic-Cable-to-Support-Data-Center-AI-Demands/default.aspx",
+    "quote": "With this agreement, Lumen reserves 10% of Corning’s global fiber capacity for each of the next two years.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -335,6 +523,14 @@
     "key": "67a303d138508747",
     "url": "https://investor.equinix.com/news-events/press-releases/detail/1079/equinix-collaborates-with-leading-alternative-energy",
     "quote": "Bloom Energy: Equinix has an agreement to expand its deployment of solid-oxide fuel cells to more than 100MW at over 19 data centers in six states to provide onsite power generation.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "78a5daa216c48fc1",
+    "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Spectrum-X-Photonics-Co-Packaged-Optics-Networking-Switches-to-Scale-AI-Factories-to-Millions-of-GPUs/default.aspx",
+    "quote": "NVIDIA photonics will drive massive growth for a new wave of state-of-the-art AI factories, alongside pluggable optical transceiver technologies supported by industry leaders including Coherent, Eoptolink, Fabrinet and Innolight.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -388,6 +584,14 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "429fdf38d506371a",
+    "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-strategic-investment-be",
+    "quote": "Applied Materials, Inc. today announced it has purchased 9 percent of the outstanding shares of the common stock of BE Semiconductor Industries N.V.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "735a11b70a060bba",
     "url": "https://ir.lumen.com/news/news-details/2024/Microsoft-and-Lumen-Technologies-partner-to-power-the-future-of-AI-and-enable-digital-transformation-to-benefit-hundreds-of-millions-of-customers/default.aspx",
     "quote": "Lumen's Private Connectivity Fabric℠ expands Microsoft's network capacity and capability to support rising demand on datacenters.",
@@ -418,6 +622,18 @@
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
+  },
+  {
+    "key": "b2bd5e2913879333",
+    "url": "https://japantimes.co.jp/news/2023/04/19/business/advantest-chip-testing-demand",
+    "quote": "Still, the AI surge is driving up orders from Nvidia and Advanced Micro Devices, two companies that provide the key AI-training semiconductors and which rely on Advantest as their main testing tools supplier, according to data compiled by Bloomberg.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "ace7c4d6e881e174",
@@ -472,9 +688,25 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "ca0ae893d9ca3122",
+    "url": "https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+    "quote": "Elon Musk’s SpaceX has acquired xAI, in a deal that encompasses the billionaire’s increasingly costly ambitions to dominate artificial intelligence and space exploration.",
+    "status": "not_found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "8bdf0bd515c0ae37",
     "url": "https://news.microsoft.com/2020/05/18/fedex-and-microsoft-join-forces-to-transform-commerce/",
     "quote": "Together, FedEx and Microsoft aim to create opportunities for their customers through multiple joint offerings powered by Azure and Dynamics 365",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "3aaf69b9cf4dddba",
+    "url": "https://news.microsoft.com/source/2020/07/14/c-h-robinson-announces-alliance-with-microsoft-to-digitally-transform-the-supply-chain-of-the-future/",
+    "quote": "Through this alliance, the companies aim to enable real-time visibility for C.H. Robinson customers.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -491,6 +723,22 @@
     "key": "37679db60c0219b6",
     "url": "https://newsroom.amd.com/news/amd-unveils-vision-for-an-open-ai-ecosystem-detai.html",
     "quote": "Microsoft announced AMD Instinct MI300X is now powering both proprietary and open-source models in production on Azure.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "41658d1ae0304667",
+    "url": "https://newsroom.arm.com/blog/arm-converged-ai-data-center-aws-graviton5",
+    "quote": "In this design, Arm-powered AWS Graviton and AWS Nitro perform host CPU and high-performance networking functions respectively for AWS Trainium3 UltraServers.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "284126404c41cadd",
+    "url": "https://newsroom.arm.com/news/arm-meta-strategic-partnership",
+    "quote": "Arm and Meta have announced a strategic partnership to scale AI efficiency across every layer of compute – spanning AI software and data center infrastructure – to enable richer user experiences to billions of people worldwide.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -544,9 +792,33 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "0c0dbd80f137515e",
+    "url": "https://nvidianews.nvidia.com/news/humain-and-nvidia-announce-strategic-partnership-to-build-ai-factories-of-the-future-in-saudi-arabia",
+    "quote": "The first phase of deployment will be an 18,000 NVIDIA GB300 Grace Blackwell AI supercomputer with NVIDIA InfiniBand networking.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "f50bef698e0efec9",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories/?ncid=so-face-206583",
+    "quote": "Joint Inventions and Collaborations With TSMC, Coherent, Corning Incorporated, Foxconn, Lumentum and SENKO to Create Integrated Silicon, Optics Process and Supply Chain",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "79aa731cfe02d6d3",
     "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems",
     "quote": "OpenAI and NVIDIA today announced a letter of intent for a landmark strategic partnership to deploy at least 10 gigawatts of NVIDIA systems for OpenAI’s next-generation AI infrastructure",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "430de9c37bcfb6e0",
+    "url": "https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus",
+    "quote": "NVIDIA’s Hopper GPUs and Spectrum-X allow us to push the boundaries of training AI models at a massive-scale",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -608,12 +880,52 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "5cd05af6ea23c403",
+    "url": "https://polytechnique.edu/en/press-room/press-releases/mgx-bpifrance-mistral-ai-and-nvidia-launch-joint-venture-build-europes-largest-ai-campus-france",
+    "quote": "Bpifrance, the French national investment bank, and MGX, the UAE investment fund focused on artificial intelligence and advanced technology, together with generative AI leader Mistral AI, and world leader in AI computing infrastructure NVIDIA, announced the formation of a joint venture to establish Europe’s largest AI Campus",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "3bf6f73770aca8e7",
     "url": "https://press.aboutamazon.com/2021/12/meta-selects-aws-as-key-long-term-strategic-cloud-provider",
     "quote": "announced that Meta (NASDAQ: FB) has deepened its relationship with AWS as a strategic cloud provider.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
+  },
+  {
+    "key": "5032af4dbd1aa5ea",
+    "url": "https://press.aboutamazon.com/2025/11/aws-and-humain-expand-partnership-with-nvidia-ai-infrastructure-and-aws-ai-chip-deal-to-drive-global-ai-innovation",
+    "quote": "As part of the expanded partnership, AWS will become HUMAIN’s preferred AI partner globally, and the two companies will collaborate to bring AI compute and services from Saudi Arabia to customers worldwide.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "30cfeef5b3368c11",
+    "url": "https://purestorage.com/pure-advantage/platform/hyperscaler.html",
+    "quote": "Meta, one of the world’s leading technology innovators, embraces Pure Storage DirectFlash® technology to modernize its hyperscale storage.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreadable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "c9519151783ac9fa",
+    "url": "https://se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f801c8595e3ff8cd0a80c8",
+    "quote": "Schneider Electric will leverage its expertise in data center infrastructure and NVIDIA’s advanced AI technologies to introduce the first publicly available AI data center reference designs.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "5555d090d70d0383",
@@ -652,6 +964,70 @@
     }
   },
   {
+    "key": "0086108539dd0d73",
+    "url": "https://siliconangle.com/2026/01/14/openai-commits-buying-10b-worth-ai-compute-capacity-cerebras-systems/",
+    "quote": "Cerebras has raised $1.8 billion in funding to date, with its most prominent investors including G42, Benchmark, Fidelity Management & Research Co. and Atreides Management.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c1eef53c81e0c7e8",
+    "url": "https://taipeitimes.com/News/biz/archives/2023/08/12/2003804599",
+    "quote": "Tokyo Electron is an important link in the chipmaking supply chain, providing the machinery that Taiwan Semiconductor Manufacturing Co (TSMC, 台積電), Samsung Electronics Co and Intel Corp rely on for their advanced silicon products.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "953b018acd72158a",
+    "url": "https://techcrunch.com/2023/05/10/helion-microsoft-fusion-power",
+    "quote": "announcing an agreement to provide Microsoft with electricity from its first fusion power plant, with Constellation serving as the power marketer and managing the transmission for the project.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "70004baedf0ea75b",
+    "url": "https://techcrunch.com/2024/07/22/cohere-raises-500m-to-beat-back-generative-ai-rivals",
+    "quote": "Cohere, a generative AI startup co-founded by ex-Google researchers, has raised $500 million in new cash from investors including Cisco, AMD and Fujitsu.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "ecd44f1719ac5384",
+    "url": "https://techcrunch.com/2026/01/14/openai-signs-deal-reportedly-worth-10-billion-for-compute-from-cerebras/",
+    "quote": "The deal is worth over $10 billion, a source familiar with the details told TechCrunch.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "29d297dcb108eb2c",
+    "url": "https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/",
+    "quote": "Earlier this year, Thinking Machines partnered with Nvidia in a deal that included an investment from the chipmaker.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "30c2e81aff6de53b",
+    "url": "https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/",
+    "quote": "Former OpenAI executive Mira Murati’s startup, Thinking Machines Lab, has signed a new multibillion-dollar agreement to expand its use of Google Cloud’s AI infrastructure, including systems powered by Nvidia’s latest GPUs, TechCrunch has exclusively learned.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "41c56cdf9b3cd09f",
+    "url": "https://theregister.com/on-prem/2026/03/27/microsoft-lays-claim-to-crusoes-new-900-mw-dc-campus/5222886",
+    "quote": "The new campus will be located alongside the 1.2 gigawatt facility Crusoe is building for Oracle and OpenAI as part of its $500 billion Stargate initiative, announced early last year.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "5f5161bbb0ffbf7f",
     "url": "https://tribune.com.pk/story/2570028/openais-stargate-project-taps-samsung-sk-hynix-for-chip-supply?amp=1",
     "quote": "Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising demand from its Stargate project.",
@@ -660,9 +1036,53 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "20737732622cebc8",
+    "url": "https://venturebeat.com/business/vantage-data-centers-announces-6-4-billion-equity-investment-led-by-digitalbridge-and-silver-lake/",
+    "quote": "Vantage Data Centers, a leading global provider of hyperscale data center campuses, today announced a $6.4 billion equity investment led by investment vehicles managed by DigitalBridge Group, Inc.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "6ca3a1f84294c6cd",
+    "url": "https://venturebeat.com/business/vantage-data-centers-announces-6-4-billion-equity-investment-led-by-digitalbridge-and-silver-lake/",
+    "quote": "Silver Lake launched Vantage in 2010 as a single data center campus in Santa Clara, California",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "5805468db432add5",
+    "url": "https://venturebeat.com/infrastructure/building-colossus-supermicros-groundbreaking-ai-supercomputer-built-for-elon-musks-xai",
+    "quote": "The xAI Colossus Data Center Supermicro 4U Universal GPU Liquid-Cooled Servers are the most dense and advanced AI servers available today, with a sophisticated liquid cooling system and the ability to be serviced without removing the systems from the rack.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "cf72f0c94dcd7cf7",
     "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
     "quote": "Anthropic is actively using Project Rainier to build and deploy its industry-leading AI model, Claude, now on more than 1 million Trainium2 chips.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "21a234a590165a0a",
+    "url": "https://www.advantest.com/cn/news/2025/2025100602.html",
+    "quote": "NVIDIA has selected ACS RTDI for high-volume production to power its latest AI-enabled applications for Blackwell and next-generation devices —aiming to deliver breakthrough efficiency, reduced costs, and improved yields.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -708,6 +1128,158 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "5a74b87d83fb06af",
+    "url": "https://www.aol.com/articles/exclusive-nvidia-backed-vast-data-120456403.html",
+    "quote": "Those include leading cloud providers such as Amazon Web Services and other so-called “neocloud” firms like Nebius, as well as AI labs such as Elon Musk's xAI",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "f7003570f0ddf32c",
+    "url": "https://www.aol.com/articles/perplexity-signs-750-million-ai-221731740.html",
+    "quote": "AI startup Perplexity has signed a $750 million agreement with Microsoft to use its Azure cloud service, Bloomberg News reported on Thursday, citing people familiar with the matter.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "496859b3ecdb8d40",
+    "url": "https://www.aol.com/finance/meta-27-billion-bet-turns-114548551.html",
+    "quote": "BlackRock bought more than $3 billion of bonds that the joint venture (dubbed Beignet) issued last week to finance the project, in a sale arranged by Morgan Stanley.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "e44b8bf665284253",
+    "url": "https://www.aol.com/meta-invests-ai-firm-scale-014012442.html",
+    "quote": "Meta announced what it called a “strategic partnership and investment” with Scale late Thursday. Scale said the $14.3 billion investment puts its market value at over $29 billion.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "a9ab8cbb676a2635",
+    "url": "https://www.aol.com/news/coreweave-raises-7-5-billion-120309106.html",
+    "quote": "Specialized cloud services provider CoreWeave is raising $7.5 billion in debt from financiers led by Blackstone and Magnetar Capital to scale up its infrastructure to meet rising artificial intelligence workloads, it said on Friday.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "333550ccfc5dcd7c",
+    "url": "https://www.aol.com/news/exclusive-asml-becomes-mistral-ai-155415870.html",
+    "quote": "Mistral, backed by Nvidia, was valued at more than $6 billion after its Series B funding round last year",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "07b44099972a0749",
+    "url": "https://www.aol.com/news/microsoft-invest-1-5-billion-043737473.html",
+    "quote": "Abu Dhabi sovereign wealth fund Mubadala and American private equity firm Silver Lake hold stakes in G42",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "51fa1b23a630ae66",
+    "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
+    "quote": "The first AMP partners include Corning, Coherent, GlobalWafers America (GWA), Applied Materials, Texas Instruments (TI), Samsung, GlobalFoundries, Amkor, and Broadcom.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "ba05079e84160d49",
+    "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
+    "quote": "Apple has also entered into a new multiyear agreement with Coherent, a long-standing partner that produces the VCSEL lasers that enable multiple features — including Face ID — on iPhone and iPad devices shipped around the world.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "cee3e6b48b936f7c",
+    "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
+    "quote": "The expansion means that soon, every iPhone and Apple Watch sold around the world will be built with Kentucky-made cover glass.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "0ec01dd0bce2dfe1",
+    "url": "https://www.arm.com/markets/computing-infrastructure/datacenter-ai",
+    "quote": "Explore how Axion, the first Google Cloud custom Arm-based CPU, is advancing performance and efficiency for AI and cloud workloads.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "64ea807bd4d9b3d4",
+    "url": "https://www.arm.com/solutions/5g",
+    "quote": "The NVIDIA Grace Blackwell platform and next-generation Vera Rubin CPUs are built on Arm-based CPU innovation.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "f81b15081c63e356",
+    "url": "https://www.asiae.co.kr/en/article/2024111411380546771",
+    "quote": "Hanmi Semiconductor is the main supplier of TC bonders for HBM production for SK Hynix and US-based Micron Technology",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d5834e441647ea97",
+    "url": "https://www.asml.com/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership",
+    "quote": "In addition, ASML is investing 1.3 billion EUR in Mistral AI’s Series C funding round as lead investor, in order to support its development and reinforce the long-term partnership benefits.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "b35cc25d5f0ac5be",
+    "url": "https://www.asteralabs.com/news/astera-labs-expands-collaboration-with-nvidia-to-advance-nvlink-fusion-ecosystem",
+    "quote": "today announced it is collaborating with NVIDIA to provide scale-up connectivity solutions for the new NVIDIA NVLink Fusion ecosystem.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "79de7ed0e8817466",
     "url": "https://www.barchart.com/story/news/34218778/terawulf-announces-fluidstack-expansion-with-160-mw-cb-5-lease-at-lake-mariner",
     "quote": "In connection with the new CB-5 lease, Google will provide an incremental backstop of $1.4 billion in support of project-related debt financing and will receive warrants to acquire 32.5 million shares of TeraWulf common stock.",
@@ -732,12 +1304,16 @@
     }
   },
   {
-    "key": "6b2900cad3b0a4e1",
-    "url": "https://www.barchart.com/story/news/35725892/terawulf-expands-strategic-partnership-with-fluidstack-through-new-168-mw-ai-compute-joint-venture",
-    "quote": "The joint venture will be project-financed, with Google backing approximately $1.3 billion of Fluidstack’s long-term lease obligations to support project-related debt financing, materially enhancing credit quality for project debt.",
+    "key": "d39c9d62f4f4b3fc",
+    "url": "https://www.barchart.com/story/news/37248007/corning-and-meta-announce-multiyear-up-to-6-billion-agreement-to-accelerate-us-data-center-buildout",
+    "quote": "Corning Incorporated (NYSE: GLW) and Meta Platforms, Inc . (Nasdaq: META) today announced a multiyear, up to $6 billion agreement to accelerate the buildout of the most advanced data centers in the United States to support Meta’s apps, technologies, and AI ambitions.",
     "status": "found",
     "method": "Found word for word in the page text returned by web search",
-    "checked": "2026-12-02"
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreadable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "822e1941d933daf0",
@@ -750,6 +1326,42 @@
       "status": "unreachable",
       "date": "2026-12-02"
     }
+  },
+  {
+    "key": "2db297e291bdfbf8",
+    "url": "https://www.blackstone.com/news/press/blackstone-invests-300-million-at-a-5-billion-valuation-in-ddn-ai-and-data-intelligence-solutions-leader-to-fuel-further-rapid-growth/",
+    "quote": "DDN, a global leader in AI and data intelligence solutions, today announced it has received a $300 million investment from funds managed by Blackstone Tactical Opportunities (“Blackstone”) at a $5 billion valuation.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "0148d19c3533d24a",
+    "url": "https://www.blocksandfiles.com/block/2024/12/04/pure-storage-notches-up-hyperscaler-deal-revenue-uptick/1596200",
+    "quote": "The commercial framework for this design win involves licensing our technology and delivering support services.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "58ff00c2b96bcbcd",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-21/softbank-taps-arm-ceo-for-bigger-role-in-masa-s-pivot-to-chips",
+    "quote": "SoftBank owns almost 90% of Arm and has acquired chipmakers Ampere Computing LLC and Graphcore Ltd. in recent years.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "8399290a62d4ba9b",
+    "url": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/",
+    "quote": "Bloom Energy (NYSE: BE), a global leader in power solutions, and Brookfield today announced a $5 billion strategic partnership to implement a reimagined future for AI infrastructure.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
   },
   {
     "key": "a85f4aac4dfd4bc6",
@@ -808,6 +1420,18 @@
     }
   },
   {
+    "key": "90f74435929cfdd2",
+    "url": "https://www.businesswire.com/news/home/20241030995843/en",
+    "quote": "KKR, a leading global investment firm, and Energy Capital Partners (“ECP”), the largest private owner of power generation and renewables in the U.S., today announced a $50 billion strategic partnership.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "9b4ac8ada39305d1",
     "url": "https://www.businesswire.com/news/home/20250723479385/en/Oracle-and-Bloom-Energy-Collaborate-to-Deliver-Power-to-Data-Centers-at-the-Speed-of-AI",
     "quote": "Bloom Energy (NYSE: BE), a global leader in power solutions, today announced that it will deploy its fuel cell technology at select Oracle Cloud Infrastructure (OCI) data centers in the U.S.",
@@ -832,6 +1456,14 @@
     }
   },
   {
+    "key": "aa537763269273c3",
+    "url": "https://www.cnbc.com/2023/05/10/microsoft-agrees-to-buy-power-from-sam-altman-backed-helion-in-2028.html",
+    "quote": "Microsoft said Wednesday it has signed a power purchase agreement with nuclear fusion startup Helion Energy to buy electricity from it in 2028.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "4420031c0b1e8e1e",
     "url": "https://www.constellationenergy.com/newsroom/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid",
     "quote": "Constellation signs its largest-ever power purchase agreement with Microsoft, a deal that will restore TMI Unit 1 to service and keep it online for decades",
@@ -851,6 +1483,90 @@
     "key": "7f49f5c70960e576",
     "url": "https://www.constellationenergy.com/newsroom/2025/constellation-meta-sign-20-year-deal-for-clean-reliable-nuclear-energy-in-illinois.html",
     "quote": "Meta is purchasing the plant’s clean energy attributes as part of its commitment to match 100% of its electricity use with clean and renewable energy.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "a2fa96cc189a1c77",
+    "url": "https://www.constructionowners.com/ca/news/vantage-breaks-ground-on-1-4gw-texas-data-center-campus",
+    "quote": "Vantage Data Centers has officially broken ground on a massive data center campus in Texas that will support Oracle and OpenAI’s rapidly expanding Stargate initiative, marking one of the largest single-site data center developments announced in the U.S. to date.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "500c5836de63f233",
+    "url": "https://www.crusoe.ai/resources/newsroom/crusoe-blue-owl-capital-and-primary-digital-infrastructure-enter-joint-venture",
+    "quote": "Crusoe, a vertically-integrated AI infrastructure company, Blue Owl Capital Inc. (“Blue Owl”), a leading alternative asset manager, and Primary Digital Infrastructure, an advisory and data center investment platform, announced today the second phase of a $15 billion joint-venture to fund the 1.2 gigawatt AI data center in Abilene, Texas.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "efdb0a12fe070c98",
+    "url": "https://www.ctvnews.ca/business/article/brookfield-launches-us100-billion-ai-infrastructure-program-with-nvidia/",
+    "quote": "The fund has already secured $5 billion from investors including Brookfield, chipmaker Nvidia and KIA.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word in its article data",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "62fb7b7a81a9d43d",
+    "url": "https://www.ctvnews.ca/business/article/nvidia-to-licence-groq-technology-hire-executives/",
+    "quote": "CNBC earlier reported that Nvidia had agreed to acquire Groq for US$20 billion in cash, but neither Nvidia nor Groq commented on the report.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word in its article data",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "19b239590b4e4096",
+    "url": "https://www.datacenterdynamics.com/en/news/blackstone-invests-534bn-in-williams-behind-the-meter-natural-gas-power-projects-for-the-data-center-sector/",
+    "quote": "Blackstone, the world's largest alternative asset manager, has signed a deal with US natural gas firm Williams to fund the development of five behind-the-meter projects to meet growing power demand from the data center market in North America.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d5abddaf0c5dcf7f",
+    "url": "https://www.datacenterdynamics.com/en/news/elon-musks-tesla-to-invest-2bn-in-musks-xai-as-it-considers-merging-with-musks-spacex-ahead-of-ipo/",
+    "quote": "Tesla has agreed to invest around $2 billion into xAI.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "4286433ad6aa5b31",
+    "url": "https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/",
+    "quote": "Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "587457af9c070145",
+    "url": "https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/",
+    "quote": "Samsung is also the manufacturer of Tesla’s AI4 chip, although production of the AI5 will be undertaken by TSMC at its fab in Arizona, Musk said.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c8f1fe58a996a97e",
+    "url": "https://www.datacenterdynamics.com/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/",
+    "quote": "AI startup Safe Superintelligence (SSI) has said it will be using Google Cloud's TPUs to power its research.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "4e916ae44b276dfc",
+    "url": "https://www.dawn.com/news/1970823",
+    "quote": "The transaction values SpaceX at $1 trillion, and xAI at $250 billion, according to a person familiar with the matter.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -884,12 +1600,100 @@
     }
   },
   {
+    "key": "7a720ac56628455f",
+    "url": "https://www.dnb.com/business-directory/company-profiles.shin-etsu_handotai_co_ltd.107697d891048d1f468d62a6ffa5b6d5.html",
+    "quote": "Intel, TSMC, and Texas Instruments use materials produced by Shin-Etsu to make chips for computers, consumer electronics, and telecommunications devices.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "35b81ca02abee9cf",
+    "url": "https://www.engineering.com/?p=141954",
+    "quote": "Apple is partnering with GlobalWafers America in Sherman, Texas, to produce advanced wafers for use in U.S.-based semiconductor fabs for the first time.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "6461bf5467df215f",
     "url": "https://www.galaxy.com/newsroom/galaxy-completes-phase-i-of-its-helios-data-center-campus",
     "quote": "Galaxy today announced that it has completed delivery of the first phase of power at its Helios data center campus (“Helios”) in West Texas, delivering approximately 200 megawatts (“MW”) of gross power — 133 MW of critical IT load — to CoreWeave under the Company’s 15-year lease agreement.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
+  },
+  {
+    "key": "5c1a7d78db873087",
+    "url": "https://www.gem.wiki/Colossus_2_power_station",
+    "quote": "Titan-350 models from Solar Turbines (a Caterpillar subsidiary) were chosen for their",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c912ed36946f9bdc",
+    "url": "https://www.gtlaw.com/ja/news/2025/10/press-releases/greenberg-traurig-represents-pimco-in-massive-debt-financing-deal-for-hyperion-data-center-project",
+    "quote": "PIMCO is one of the world’s leading fixed-income investment managers, and PIMCO funds were the biggest buyer of the Hyperion bonds.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "bb4219ba57d115f1",
+    "url": "https://www.hpcwire.com/bigdatawire/this-just-in/vast-data-secures-commercial-partnership-deal-with-coreweave-for-1-17b/",
+    "quote": "VAST Data today announced it has signed a commercial agreement valued at $1.17 billion with CoreWeave, the essential cloud for AI.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "9d0d6ed1169b5321",
+    "url": "https://www.hpcwire.com/off-the-wire/ddn-receives-300m-to-scale-ai-infrastructure-and-hpc-solutions/",
+    "quote": "including over 500,000 NVIDIA GPUs for organizations ranging from top financial services, life sciences, and Sovereign AI customers to AI hyperscalers and cloud providers such as xAI, NVIDIA and Lambda",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "600c58b6d8f15611",
+    "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/williams-grows-legacy-pipeline-business-and-new-power-initiative--353304",
+    "quote": "Designed to provide about 500 megawatts (MW) of natural gas and expected to come online in the second half of the year, the $1.6 billion project has a 10-year fixed-price power purchase agreement in place with Meta Platforms Incorporated for 440 MW of the output.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "22712637854b75ef",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/co-invest-program-news-2024.html",
+    "quote": "Intel Corporation (Nasdaq: INTC) and Apollo (NYSE: APO) today announced a definitive agreement under which Apollo-managed funds and affiliates will lead an investment of $11 billion to acquire from Intel a 49% equity interest in a joint venture entity related to Intel’s Fab 34.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "2ded6ea76836f941",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-repurchase-49-equity-interest-ireland-fab-joint-venture.html",
+    "quote": "Intel will repurchase Apollo's 49% equity interest in the Ireland Fab 34 joint venture for $14.2 billion.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
   },
   {
     "key": "3686866eacf3d665",
@@ -940,6 +1744,42 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "481501840b6de064",
+    "url": "https://www.japantimes.co.jp/business/2024/12/30/tech/nvidia-ibiden-expansion-ai-demand",
+    "quote": "Ibiden, the dominant supplier of chip package substrates used in Nvidia's cutting-edge semiconductors, may need to dial up the pace of production capacity increases to keep up with demand, according to its chief executive officer.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "46819d36f278c0ae",
+    "url": "https://www.kioxia.com/en-jp/about/news/2026/20260130-1.html",
+    "quote": "As part of this renewed agreement, Sandisk will pay Kioxia USD 1.165 billion for manufacturing services and continued availability of supply.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "27be1cd175efc6cb",
+    "url": "https://www.koreaherald.com/article/10493730",
+    "quote": "G42, OpenAI, Oracle, NVIDIA, SoftBank Group and Cisco today announced their partnership to build Stargate UAE.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "a5efc8d9fc3fbd17",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20260608/sk-hynix-orders-new-equipment-worth-287-mil-for-next-gen-hbm4",
+    "quote": "Hanmi Semiconductor said in a regulatory filing it has won the deal to supply thermo-compression (TC) bonders to SK hynix through early September.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "d0379c09263bb150",
     "url": "https://www.ksl.com/article/news/business/meta-signs-over-10-billion-cloud-deal-with-google-source-says/51364070",
     "quote": "Google has struck a six-year cloud computing deal with Meta Platforms worth more than $10 billion, a source familiar with the matter told Reuters on Thursday",
@@ -972,6 +1812,22 @@
     }
   },
   {
+    "key": "230a18752fe8b902",
+    "url": "https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/",
+    "quote": "AIP was founded by BlackRock, Global Infrastructure Partners (GIP), a part of BlackRock, MGX, Microsoft, and NVIDIA to expand capacity of AI infrastructure and help shape the future of AI-driven economic growth.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "c5cccdb04c8f03ec",
+    "url": "https://www.mediaoffice.abudhabi/en/technology/mgx-artificial-intelligence-infrastructure-partnership-and-blackrocks-global-infrastructure-partners-to-acquire-aligned-data-centers/",
+    "quote": "MGX, the Artificial Intelligence Infrastructure Partnership (AIP), and BlackRock’s Global Infrastructure Partners (GIP) (collectively, the consortium), today announced they will acquire 100 per cent of the equity in Aligned Data Centers from private infrastructure funds managed by Macquarie Asset Management and its co-invest partners.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "5864b3f2eb94aa35",
     "url": "https://www.nasdaq.com/press-release/lumen-and-aws-partner-unlock-power-generative-ai-through-enhanced-network-operations",
     "quote": "Through its Private Connectivity FabricSM solution, Lumen will provide dedicated infrastructure with private fiber connections between AWS Regions and Local Zones.",
@@ -988,6 +1844,30 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "8bb9fcdb2605291d",
+    "url": "https://www.neowin.net/news/aws-case-study-perplexity-signs-750m-three-year-azure-deal-with-microsoft",
+    "quote": "A Perplexity spokesperson confirmed the deal, saying the company is excited to partner with Microsoft to access frontier models from xAI, OpenAI, and Anthropic.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "80c755535c1d87ad",
+    "url": "https://www.netapp.com/blog/netapp-hyperscalers-first-party-offerings-gigaom-radar/",
+    "quote": "This is the first year that NetApp® technology is also available as a first-party offering in all three major hyperscalers: AWS, Microsoft Azure, and Google Cloud.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
     "key": "0e57863e0f64981c",
     "url": "https://www.nokia.com/about-us/news/releases/2025/10/28/nvidia-and-nokia-to-pioneer-the-ai-platform-for-6g-powering-americas-return-to-telecommunications-leadership/",
     "quote": "NVIDIA will also invest $1 billion in Nokia at a subscription price of $6.01 per share.",
@@ -999,6 +1879,14 @@
     "key": "32f69722eda14f73",
     "url": "https://www.nscale.com/press-releases/nscale-microsoft-2025",
     "quote": "Nscale today announced it has signed an expanded deal with Microsoft to approximately 200,000 NVIDIA GB300 GPUs of hyperscale NVIDIA AI infrastructure across Europe and the U.S.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "d542e61d6e6aa783",
+    "url": "https://www.nvidia.com/silicon-photonics/",
+    "quote": "See NVIDIA Spectrum-X™ Ethernet Photonics in full production built with world-class manufacturing partners across the full supply chain: TSMC, SPIL, Lumentum, and Foxconn.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -1036,6 +1924,54 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "bee63c756396a6e8",
+    "url": "https://www.publicpower.org/periodical/article/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership",
+    "quote": "At the center of the new partnership, Brookfield will invest up to $5 billion to deploy Bloom’s advanced fuel cell technology.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "aadf5708a4cfe791",
+    "url": "https://www.pymnts.com/artificial-intelligence-2/2024/google-reportedly-spent-2-7-billion-to-rehire-character-ai-founder/",
+    "quote": "The price tag of that deal was around $2.7 billion, the WSJ said, citing sources with knowledge of the arrangement.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "835400bfeee4dcc8",
+    "url": "https://www.pymnts.com/partnerships/2026/perplexity-adds-microsoft-azure-cloud-service-provider/",
+    "quote": "The Perplexity spokesperson said the company has not shifted spending from AWS, that AWS remains the firm’s preferred cloud provider, and that “we’re excited to announce expansions of that partnership in the coming weeks.”",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "2c1bbaa24f9fe888",
+    "url": "https://www.revenuevessel.com/importer-database/nvidia-corp-imports",
+    "quote": "FEDEX TRADE NETWORKS TRANS. & BROKE",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "81776d80cf2fe2b9",
+    "url": "https://www.revenuevessel.com/importer-database/nvidia-corp-imports",
+    "quote": "EXPEDITORS INTERNATIONAL",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "99439f9fd9fc3a33",
+    "url": "https://www.revenuevessel.com/importer-database/nvidia-corp-imports",
+    "quote": "Nvidia Corp has worked with 5 customs brokers into the US.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "40d1e5c28f2ca5a8",
     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925109806/tm2530882d1_ex99-1.htm",
     "quote": "new agreement to deliver AI infrastructure to Meta valued at approximately $3 billion over 5 years.",
@@ -1068,6 +2004,106 @@
     "checked": "2026-12-02"
   },
   {
+    "key": "7894eeb5c10e85c6",
+    "url": "https://www.silverlake.com/vantage-data-centers-completes-9-2-billion-equity-investment-led-by-digitalbridge-and-silver-lake/",
+    "quote": "The capital raise was significantly oversubscribed and upsized by $2.8 billion with participation from multiple global investors, bringing the completed investment to $9.2 billion.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "f64d5c11d847c0bc",
+    "url": "https://www.storagenewsletter.com/2026/08/11/ilya-sutskevers-safe-superintelligence-and-nvidia-announce-long-term-strategic-partnership/",
+    "quote": "Access to Nvidia's best-in-class Vera Rubin systems expands SSI's compute by an order of magnitude",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "1bf3b1b37a85ba0d",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2025/02/07/2003831449",
+    "quote": "Tokyo Electron’s move to expand capacity with a plant in Miyagi Prefecture reflects demand from customers such as TSMC, Samsung and SK Hynix Inc",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "29e037c65218c5c3",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2025/04/30/2003836042",
+    "quote": "Lam said that demand from the four leading US cloud service providers (CSPs) — Amazon.com Inc, Alphabet Inc, Microsoft Corp and Meta Platforms Inc — remains steady, with orders unchanged.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "82640982edcf911f",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2025/11/14/2003847162",
+    "quote": "Quanta Computer Inc (廣達), which supplies artificial intelligence (AI) servers powered by Nvidia Corp technology, on Wednesday kept unchanged its AI-related business revenue growth forecast, adding that it expected it to grow significantly next year.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "cb844cdc4127fb43",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/02/10/2003852050",
+    "quote": "Wiwynn’s CSP clients include Google, Amazon Web Services, Meta Platforms Inc and Microsoft Corp.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "8ae46ae5a312bdda",
+    "url": "https://www.techtarget.com/ai/news/366629167/AI-model-provider-Cohere-raises-500M-valuation-now-68B",
+    "quote": "In 2023, Oracle invested in Cohere in a deal that mirrored Microsoft's investment in OpenAI and Google's investment in Anthropic.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "b9a31444d65582a7",
+    "url": "https://www.techtarget.com/news/AI-model-provider-Cohere-raises-500M-valuation-now-68B/834303/",
+    "quote": "Radical Ventures and Inovia Capital led the oversubscribed round, which included participation from AMD Ventures, Nvidia, PSP Investments and Salesforce Ventures.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "3d0e241b4164d75f",
+    "url": "https://www.techzine.eu/news/infrastructure/136717/softbank-completes-acquisition-of-ampere-computing",
+    "quote": "The transaction, valued at $6.5 billion, was announced in March and has now been fully completed.",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "b166153bcd2654db",
+    "url": "https://www.terrapower.com/terrapower-announces-deal-with-meta",
+    "quote": "Under this commercial agreement, Meta will provide funding to support the deployment of the Natrium plants, with delivery of initial units as early as 2032.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "535760b05de14a30",
+    "url": "https://www.theregister.com/2024/06/20/musk_dell_supermicro_grok/",
+    "quote": "Dell Technologies and Supermicro have been confirmed as the computer makers building an Nvidia-powered AI supercomputer for Elon Musk's xAI startup.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "335d445f49a654cd",
+    "url": "https://www.thestar.com.my/tech/tech-news/2024/08/03/google-inks-licensing-deal-with-characterai-hires-its-cofounders",
+    "quote": "Startup Character.AI said on Friday it has signed an agreement with Alphabet's Google that grants the search engine giant a non-exclusive license to the chatbot maker's large language model technology.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
     "key": "5da313b76bb62e4c",
     "url": "https://www.thestar.com.my/tech/tech-news/2025/09/15/coreweave-nvidia-sign-new-63-billion-deal-for-cloud-computing-capacity",
     "quote": "The latest order, which requires Nvidia to purchase any unsold capacity through April 13, 2032, builds on an April 2023 agreement.",
@@ -1079,6 +2115,34 @@
     "key": "e5d957f20397b87a",
     "url": "https://www.thestar.com.my/tech/tech-news/2026/04/07/broadcom-signs-long-term-deal-to-develop-googles-custom-ai-chips",
     "quote": "Broadcom said on Monday it has signed a long-term agreement with Google to develop and supply future generations of custom artificial intelligence chips and other components for the company's next-generation AI racks through 2031.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "4212643503c8070f",
+    "url": "https://www.tipranks.com/news/company-announcements/astera-labs-grants-amazon-strategic-performance-based-warrant-investment",
+    "quote": "The warrant shares will vest based on performance milestones tied to up to $6.5 billion in purchases of Astera’s smart fabric switch, signal conditioning and optical engine products by Amazon and its affiliates",
+    "status": "found",
+    "method": "Found word for word in the page text returned by web search",
+    "checked": "2026-12-02",
+    "last_attempt": {
+      "status": "unreachable",
+      "date": "2026-12-02"
+    }
+  },
+  {
+    "key": "c0e69df33036d178",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator",
+    "quote": "The one common denominator across ABF substrates, regardless of manufacturer, is the Ajinomoto build-up film itself.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "dcba4c186ae476de",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator",
+    "quote": "They are made by a small group of specialists, including Unimicron, Ibiden, Kinsus, Shinko Electric Industries, Samsung Electromechanics, and Nan Ya PCB.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"
@@ -1101,16 +2165,28 @@
     "quote": "Talen Energy has entered into a 1,920-MW power purchase agreement with Amazon Web Services to supply data centers in Pennsylvania from the independent power producer’s majority-owned Susquehanna nuclear power plant, the company said Wednesday.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-11-19",
-    "last_attempt": {
-      "status": "unreachable",
-      "date": "2026-12-02"
-    }
+    "checked": "2026-12-02"
   },
   {
     "key": "6c1689d69d0bd639",
     "url": "https://www.vktr.com/the-wire/lumen-and-meta-partner-to-drive-ai-network-expansion",
     "quote": "Lumen Technologies (NYSE: LUMN) and Meta are partnering to significantly increase Meta's network capacity and help drive its bold AI ambitions.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "42646340e700ec9c",
+    "url": "https://x.ai/blog/series-e",
+    "quote": "Strategic investors in the round include NVIDIA and Cisco Investments, who continue to support xAI in rapidly scaling our compute infrastructure and buildout of the largest GPU clusters in the world.",
+    "status": "found",
+    "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "b30d30475de3ece3",
+    "url": "https://x.ai/news/series-e?stream=top",
+    "quote": "Investors participating in the round include Valor Equity Partners, Stepstone Group, Fidelity Management & Research Company, Qatar Investment Authority, MGX and Baron Capital Group, amongst other key partners.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
     "checked": "2026-12-02"

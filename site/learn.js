@@ -35,14 +35,16 @@
   $("counts").textContent =
     `${m.company_count} companies, ${m.relationship_count} connections between them, and ${m.citation_count} quoted sources ` +
     `(${m.citations_by_type.sec_filing} from SEC filings, ${m.citations_by_type.company} from company announcements, ` +
-    `${m.citations_by_type.press} from news reports).`;
+    `${m.citations_by_type.press} from news reports` +
+    (m.citations_by_type.records ? `, ${m.citations_by_type.records} from shipping records).` : `).`);
   $("stamp").textContent =
     `Newest source: ${fmtDate(m.newest_source_date)}. SEC filings read up to ${fmtDate(m.sec_data_as_of)}. Map rebuilt ${fmtDate(m.built)}.`;
 
   const KIND_TEXT = {
     sec_filing: "A report the company filed with the US Securities and Exchange Commission. Companies can be penalised for misstatements in these, which makes them the strongest source here.",
     company: "A press release or official blog post from one of the companies in the deal.",
-    press: "Reporting by a major news organisation. Where the companies have not confirmed a deal themselves, it is marked as reported, not confirmed.",
+    press: "Reporting by a news organisation or trade publication. Where the companies have not confirmed a deal themselves, it is marked as reported, not confirmed.",
+    records: "Customs and shipping records gathered by a trade-data company. The companies did not announce these, so the connection is marked as reported, not confirmed.",
   };
   $("source-kinds").innerHTML = Object.keys(m.source_types)
     .map((t) => `<dt><span class="badge ${t}">${esc(typeLabel(t))}</span></dt><dd>${esc(KIND_TEXT[t])}</dd>`)
