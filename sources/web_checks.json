@@ -688,14 +688,6 @@
     "checked": "2026-12-02"
   },
   {
-    "key": "ca0ae893d9ca3122",
-    "url": "https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
-    "quote": "Elon Musk’s SpaceX has acquired xAI, in a deal that encompasses the billionaire’s increasingly costly ambitions to dominate artificial intelligence and space exploration.",
-    "status": "not_found",
-    "method": "Fetched the page and matched the quote word for word",
-    "checked": "2026-12-02"
-  },
-  {
     "key": "8bdf0bd515c0ae37",
     "url": "https://news.microsoft.com/2020/05/18/fedex-and-microsoft-join-forces-to-transform-commerce/",
     "quote": "Together, FedEx and Microsoft aim to create opportunities for their customers through multiple joint offerings powered by Azure and Dynamics 365",
@@ -1569,6 +1561,14 @@
     "quote": "The transaction values SpaceX at $1 trillion, and xAI at $250 billion, according to a person familiar with the matter.",
     "status": "found",
     "method": "Fetched the page and matched the quote word for word",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "e157fe8f6cd1b3c2",
+    "url": "https://www.dawn.com/news/1970823",
+    "quote": "Elon Musk said on Monday that SpaceX has acquired his artificial-intelligence startup xAI",
+    "status": "found",
+    "method": "Fetched the page and found the quote",
     "checked": "2026-12-02"
   },
   {

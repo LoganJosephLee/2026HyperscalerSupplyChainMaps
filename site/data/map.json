@@ -29,7 +29,7 @@
    "acquires": "agreed to buy",
    "unclear": "has a relationship with"
   },
-  "unverified_web_quotes": 1
+  "unverified_web_quotes": 0
  },
  "layers": [
   {
@@ -16921,16 +16921,16 @@
      "origin": "curated",
      "evidence": [
       {
-       "quote": "Elon Musk’s SpaceX has acquired xAI, in a deal that encompasses the billionaire’s increasingly costly ambitions to dominate artificial intelligence and space exploration.",
-       "url": "https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
-       "publisher": "Bloomberg",
+       "quote": "Elon Musk said on Monday that SpaceX has acquired his artificial-intelligence startup xAI",
+       "url": "https://www.dawn.com/news/1970823",
+       "publisher": "Reuters (via Dawn)",
        "type": "press",
-       "date": "2026-02-02",
+       "date": "2026-02-03",
        "context": null,
        "note": null,
        "verified": {
-        "method": "Fetched the page and matched the quote word for word",
-        "status": "not_found",
+        "method": "Fetched the page and found the quote",
+        "status": "found",
         "checked": "2026-12-02"
        }
       },
