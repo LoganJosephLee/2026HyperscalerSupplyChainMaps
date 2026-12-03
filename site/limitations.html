@@ -3,287 +3,191 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coverage &amp; limitations — AI Hyperscaler Supply Chain Maps (Publicly Disclosed Data)</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cline x1='8' y1='23' x2='24' y2='9' stroke='%236aa9ff' stroke-width='3'/%3E%3Ccircle cx='8' cy='23' r='5' fill='%236aa9ff'/%3E%3Ccircle cx='24' cy='9' r='5' fill='%23f2a541'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<title>How the data is built and checked | Who builds the AI cloud?</title>
+<meta name="description" content="Where the quotes behind the AI supply chain map come from, how each one is checked, and what the map cannot show.">
+<meta name="author" content="Logan Lee">
+<link rel="canonical" href="https://loganjosephlee.github.io/2026HyperscalerSupplyChainMaps/limitations.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='5' rx='1' fill='%232443c7'/%3E%3Crect x='4' y='13' width='24' height='5' rx='1' fill='%2318202b'/%3E%3Crect x='4' y='22' width='24' height='5' rx='1' fill='%23556070'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="learn.css">
 </head>
 <body>
-<header>
-  <h1>Coverage &amp; limitations</h1>
-  <span class="stamp" id="stamp">data as of &mdash;</span>
-  <nav>
-    <a href="index.html">Learning map</a>
-    <a href="network.html">SEC network</a>
-    <a href="data/relationships.csv" download>CSV</a>
-    <a href="data/relationships.json" download>JSON</a>
+<header class="doc-bar">
+  <a class="doc-home" href="./">Who builds the AI cloud?</a>
+  <nav aria-label="Site">
+    <a href="./">Back to the map</a>
+    <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">Source code</a>
   </nav>
 </header>
 
-<div class="page">
-
-<p>
-  Most of this map comes from filings on SEC EDGAR, read by an automated pipeline that
-  keeps only sentences it can find word for word in the filing. Since November 2026 the
-  learning map also includes relationships from company announcements and major news
-  reports, each quoted exactly and labelled with its source type. The figures and notes
-  below describe the SEC part of the data, which is also what the
-  <a href="network.html">raw SEC network</a> draws. The gaps it leaves are specific and
-  knowable, and they are listed here because the way this map fails is somebody treating
-  it as complete.
-</p>
-
-<div class="callout">
-  <p>
-    <strong>An absent edge means nobody disclosed the relationship. It does not mean the
-    relationship does not exist.</strong> Most commercial relationships never appear in a
-    filing at all. Read this map as a floor on what is disclosed, never as a picture of
-    what is real.
+<main class="doc">
+  <h1>How the data is built and checked</h1>
+  <p class="doc-lede">
+    Every connection on the map comes with at least one quote, copied word for word from where it was published.
+    This page explains where those quotes come from, how each one is checked, and what the map cannot show.
   </p>
-</div>
 
-<h2 id="coverage">What is currently in the SEC dataset</h2>
-<table id="coverage-table">
-  <tbody>
-    <tr><th>Companies</th><td id="stat-nodes">&mdash;</td></tr>
-    <tr><th>Relationships</th><td id="stat-edges">&mdash;</td></tr>
-    <tr><th>Supporting sentences</th><td id="stat-evidence">&mdash;</td></tr>
-    <tr><th>Newest filing</th><td id="stat-asof">&mdash;</td></tr>
-    <tr><th>Records dropped in entity resolution</th><td id="stat-unresolved">&mdash;</td></tr>
-    <tr><th>Companies present with no SEC filings</th><td id="stat-nonfilers">&mdash;</td></tr>
-  </tbody>
-</table>
-<p id="empty-note" class="hint" hidden>
-  The dataset is currently empty. Nothing has been extracted and verified yet.
-</p>
+  <aside class="doc-callout">
+    <p><strong>A missing connection is not a missing relationship.</strong> Most business between companies is never
+      disclosed or announced. Read the map as the part of the industry that has been put in writing, not as a
+      complete picture of who supplies whom.</p>
+  </aside>
 
-<h2>Two kinds of company that never file anything</h2>
-<p>
-  A company enters this graph only if it appears in a retrievable EDGAR filing sentence.
-  There are no placeholder nodes and no greyed-out entries for companies we merely know
-  exist. But "cited in a filing" and "files with the SEC" are different tests, and the
-  difference decides two very different outcomes.
-</p>
+  <h2>What is on the map</h2>
+  <dl class="figures">
+    <div><dt>Companies</dt><dd data-fig="companies">157</dd></div>
+    <div><dt>Connections</dt><dd data-fig="connections">330</dd></div>
+    <div><dt>Quoted sources</dt><dd data-fig="citations">465</dd></div>
+    <div><dt>Competitor pairs</dt><dd data-fig="rivals">133</dd></div>
+  </dl>
+  <table class="kinds">
+    <thead><tr><th scope="col">Kind of source</th><th scope="col">What it is</th><th scope="col" class="num">Quotes</th></tr></thead>
+    <tbody>
+      <tr><td>SEC filings</td><td>Reports companies file with the US Securities and Exchange Commission. Companies can be
+        penalised for misstatements in these, which makes them the strongest source here.</td><td class="num" data-kind="sec_filing">165</td></tr>
+      <tr><td>Company announcements</td><td>Press releases and official blog posts from one of the companies in the deal.</td>
+        <td class="num" data-kind="company">193</td></tr>
+      <tr><td>News reports</td><td>Reporting by news organisations and trade publications.</td><td class="num" data-kind="press">103</td></tr>
+      <tr><td>Shipping records</td><td>Customs and shipping records gathered by a trade-data company.</td><td class="num" data-kind="records">4</td></tr>
+    </tbody>
+  </table>
 
-<h3>Named in someone else's filing &mdash; these <em>are</em> in the graph</h3>
-<p>
-  Microsoft's 10-K names OpenAI. OpenAI files nothing with the SEC, so SEC's registry has
-  no identifier for it &mdash; but the sentence is citable, which is the test this project
-  actually applies. It appears as a node with no CIK, drawn in a distinct colour, and its
-  entry says so. Any company in that position joins the graph the same way.
-</p>
-<p class="hint">
-  An earlier version of this page listed other companies here as examples of private
-  firms. That list was written from memory rather than from a filing, and at least one of
-  those companies had since gone public &mdash; which is exactly the failure this project
-  is built to avoid, on the page that explains why. Whether a company files with the SEC
-  is now only ever asserted about companies actually in the dataset, where it is a fact we
-  checked rather than something we recalled.
-</p>
-<p>
-  So do <strong>Samsung Electronics and SK Hynix</strong>, for a different reason: they are
-  Korean-listed rather than private, and file nothing with the SEC either way. NVIDIA's
-  10-K names both &mdash; &ldquo;We purchase memory from SK Hynix Inc., Micron Technology,
-  Inc., and Samsung&rdquo; &mdash; so both are citable and both are here. An earlier version
-  of this project excluded them by rule, which left Micron standing in for the entire
-  memory supply. Admitting them on the same terms as OpenAI is the more honest reading of
-  the same rule.
-</p>
-<div class="callout">
-  <p>
-    <strong>Nothing these companies say can ever corroborate or contradict an edge.</strong>
-    They are in the map entirely on the word of whoever named them. A public company's
-    disclosures can be cross-checked against its own later filings; a private company's
-    cannot, because there are none.
-  </p>
-</div>
+  <h2>How every quote is checked</h2>
+  <ul>
+    <li>Quotes from SEC filings are matched against a saved copy of the filing every time the map is rebuilt. If a
+      quote is not in its filing, the build stops.</li>
+    <li>Quotes from web pages are checked by a script that fetches the page and searches it for the exact words. Each
+      quote on the site shows when it was last found. Some sites block scripts; for those, the last successful check
+      is kept.</li>
+    <li>A deal that the companies have not confirmed themselves, such as one known only from news reports or shipping
+      records, is labelled <em>Reported, not confirmed</em>.</li>
+    <li>The build also refuses a guided tour that steps along an uncited connection, a competitor entry without a
+      quote, and a company that has no quote of its own and no cited connection.</li>
+  </ul>
 
-<h3>Never named at all &mdash; these are <em>not</em> in the graph</h3>
-<p>
-  This is the real cost of the citation rule, and it cannot be itemised, because a company
-  nobody names leaves no trace to itemise. There is no list of what is missing here. Non-US
-  suppliers are the largest group: they are named only when a US customer happens to write
-  their name into a filing, and most never are.
-</p>
+  <h2>How the SEC pipeline reads a filing</h2>
+  <p>Most of the SEC quotes were found by a pipeline that reads annual reports automatically.</p>
+  <ol class="steps">
+    <li><strong>Fetch.</strong> Annual reports are downloaded from SEC EDGAR and cached: 43 filings, 41 on Form 10-K
+      and 2 on Form 20-F.</li>
+    <li><strong>Split.</strong> Each filing is split into sections. The pipeline reads the business description, the
+      risk factors and the financial statements, plus every passage about customer concentration.</li>
+    <li><strong>Extract.</strong> A language model (Claude, through the Anthropic API) proposes relationships, each
+      with the sentence it says supports it, word for word. The model is never asked for a link or a date; those
+      are stamped from the filing itself.</li>
+    <li><strong>Verify.</strong> Every sentence is matched back against the filing. A sentence that is not there is
+      thrown out, not repaired, and a near match counts as a failure, because a paraphrase is what an invented claim
+      looks like. In the full run, 186 of 187 checked sentences matched.</li>
+    <li><strong>Resolve.</strong> Company names are matched to SEC registrant numbers. Uncertain matches went to a
+      person, and the decisions are saved in <code>aliases.yaml</code>.</li>
+  </ol>
+  <p>Verification catches invented sentences. It cannot catch a real sentence read the wrong way, so the extracted
+    records were also read by hand; the fixes are kept in <code>sources/corrections.yaml</code>.</p>
 
-<div class="callout">
-  <p>
-    <strong>Coverage of a company is decided by its customers, not by its size.</strong>
-    A supplier that several US filers name appears repeatedly and looks central. An equally
-    large one that nobody names is invisible. Read the shape of this graph as a map of who
-    got written down, and only then as a map of who supplies whom.
-  </p>
-</div>
+  <h2>Who gets written down</h2>
+  <p>US companies must report when a single customer makes up 10% or more of their revenue, and they often name it.
+    That rule falls mostly on suppliers: a chipmaker names its big cloud customers, while the cloud companies' own
+    reports rarely name their suppliers. Smaller relationships usually go unnamed.</p>
+  <p>So coverage follows who gets written down, not company size. A large supplier that nobody names stays off the
+    map, and a company based outside the US appears only when a filing, an announcement or a news report names it.</p>
 
-<div id="other-exclusions"></div>
+  <h2>Companies that do not file with the SEC</h2>
+  <p><span data-fig="nonfilers">65</span> of the companies here do not file reports with the SEC: private companies
+    such as OpenAI, and companies listed only outside the US, such as Samsung and Foxconn. They are on the map because
+    a filing, an announcement or a news report names them, and there are no SEC filings of their own to check those
+    claims against.</p>
 
-<h2>The 10% disclosure threshold</h2>
-<p>
-  Most of the quantified numbers in this dataset exist because of a disclosure rule, not
-  because companies chose to be forthcoming. US registrants must disclose customers that
-  account for more than 10% of revenue. The consequences for this map:
-</p>
-<ul>
-  <li>
-    A relationship worth 9% of a supplier's revenue is usually invisible. The threshold is
-    a cliff, not a gradient.
-  </li>
-  <li>
-    Disclosure is normally <em>anonymous</em> &mdash; &ldquo;one customer accounted for 19%
-    of revenue&rdquo; rather than naming that customer. Those sentences describe real
-    concentration and support no edge, so they are not in the graph.
-  </li>
-  <li>
-    Edges with no thickness are not small relationships. They are relationships where no
-    percentage was disclosed, which is the overwhelming majority.
-  </li>
-  <li>
-    <strong>The percentages do not share a denominator.</strong> One filing gives a share
-    of the supplier's revenue, another a share of the buyer's purchases, another a share of
-    the wafers it buys. Every number is shown with the denominator the filing gave it, and
-    a thick edge means &ldquo;a large disclosed dependency&rdquo; &mdash; not a quantity
-    you can compare against the thickness of a different edge.
-  </li>
-</ul>
+  <h2>Floors, products and competitors</h2>
+  <ul>
+    <li>Floors group companies by the job they do in the chain. Choosing a floor is the one place the map uses
+      judgement rather than a quote: a company that does several jobs sits on the floor of its main role here, and its
+      panel lists everything it makes.</li>
+    <li>Each list of what a company makes is backed by a quote: the one behind its summary, one of its own, or its
+      cited deals.</li>
+    <li>Competitors are named only when a source names them. More than half of the pairs come from the competition
+      section of a company's own annual report; the rest come from news reports and company pages. When a company lists its rivals, each one is shown as competing with that company; nothing is
+      claimed about how those rivals relate to each other. <span data-fig="norivals">75</span> companies have no cited
+      competitor yet, often because the companies they compete with are not on the map. Their panels show the other
+      companies on the same floor instead.</li>
+  </ul>
 
-<h2>Disclosure runs the opposite way from the seed set</h2>
-<p>
-  The six seed companies &mdash; Microsoft, Alphabet, Amazon, Meta, Oracle, CoreWeave
-  &mdash; are the demand side of the AI buildout. But naming obligations mostly fall on
-  <em>suppliers</em>: a registrant must disclose customers accounting for more than 10% of
-  revenue, so a chipmaker names its large cloud customers, while the cloud provider's own
-  10-K says only that it depends on &ldquo;a limited number of suppliers.&rdquo;
-</p>
-<p>
-  This is not a theoretical concern. Microsoft's entire risk factors section &mdash; over
-  81,000 characters &mdash; yielded exactly one supply relationship, and that one states no
-  direction. Supplier-side filings are therefore read as well, which is where the named and
-  quantified disclosures actually live. Reading a company's filings asserts nothing about
-  it: an edge still requires a sentence.
-</p>
-<div class="callout">
-  <p>
-    <strong>Which filings are read is a choice, and it shapes the map.</strong> Companies
-    whose filings nobody reads here can only appear if someone else names them. The list of
-    filers read is in <code>config.py</code> and changes as the project grows.
-  </p>
-</div>
+  <h2>Numbers</h2>
+  <p>A number appears only when a quote states it. Shares do not all measure the same thing: one filing gives a share
+    of the supplier's revenue, another a share of the buyer's purchases, another a share of the wafers it buys. Each
+    is shown as its source states it, so two numbers on the map are not always comparable.</p>
 
-<h2>What each company does</h2>
-<p>
-  Companies are grouped on the map by job &mdash; wafer fabrication, assembly and test,
-  memory, and so on. That grouping is derived only from the words filings use. TSMC sits
-  under wafer fabrication because Broadcom's 10-K says
-  &ldquo;front-end wafer manufacturing&rdquo; and Credo's says &ldquo;semiconductor wafer
-  production&rdquo;, not because it is common knowledge that TSMC is a foundry. A company
-  no filing describes is grouped under <em>not stated</em> rather than given a plausible
-  guess.
-</p>
-<p>
-  Two consequences worth knowing. A company is described <em>as its customers describe
-  it</em>: NVIDIA's 10-K says Hon Hai performs &ldquo;assembly, testing and packaging&rdquo;,
-  so Hon Hai appears under assembly and test, even though it is one of the largest
-  electronics manufacturers in the world and does far more than that. And a company that
-  supplies nobody in this dataset has no described job at all &mdash; which is why the
-  hyperscalers themselves sit under <em>not stated</em>. Nobody's filing here says what
-  they sell.
-</p>
-<div class="callout">
-  <p>
-    <strong>Colour on the map answers one question only: can this company's word be
-    checked?</strong> Blue files with the SEC, so its own filings can corroborate or
-    contradict an edge. Green files nothing, and is present entirely on someone else's
-    account. Orange is one of the buyers the map is built around. Colour is not used for
-    what a company does, because no palette can keep six categories reliably apart for
-    colour-blind readers when any two nodes might sit side by side &mdash; that job is
-    done by position and a label instead.
-  </p>
-</div>
+  <h2>Known gaps</h2>
+  <ul>
+    <li>ASML's annual report on Form 20-F follows its own layout, which the section splitter cannot read correctly, so
+      the pipeline skips it rather than read the wrong text. ASML still appears through other companies' filings and
+      announcements.</li>
+    <li>Which filings the pipeline reads is a choice, listed in <code>src/hscm/config.py</code>. A company whose own
+      filings are not read appears only when someone else names it.</li>
+    <li>SEC filings were read up to <span data-fig="secdate">August 18, 2026</span>. The newest source on the map is
+      from <span data-fig="newest">September 30, 2026</span>, and the map was last rebuilt on
+      <span data-fig="built">December 2, 2026</span>.</li>
+  </ul>
 
-<h2>How an edge gets here</h2>
-<ol>
-  <li>The filing is fetched from EDGAR and cached.</li>
-  <li>It is split into sections; extraction reads Business, Risk Factors, and the
-      concentration passages in the financial statement notes.</li>
-  <li>A language model proposes relationships, each with a sentence it claims is verbatim.</li>
-  <li>
-    <strong>Every claimed sentence is string-matched back into the filing.</strong> Anything
-    that does not appear is discarded, not repaired. A near-miss counts as a failure: a
-    paraphrase is exactly what a fabricated claim looks like.
-  </li>
-  <li>Company names are matched against SEC's CIK registry. Anything below a high
-      confidence threshold goes to a human, whose decisions are recorded in a
-      version-controlled alias file.</li>
-</ol>
-<p>
-  Step 4 catches fabrication. It does not catch a model that read a real sentence and drew
-  the wrong conclusion from it &mdash; a real sentence attached to a wrong relationship
-  passes verification. The <code>relationship_type</code> of <code>unclear</code> exists so
-  that filings which state a relationship without stating its direction are not forced into
-  a precision they do not have.
-</p>
+  <h2>Get the data</h2>
+  <ul>
+    <li><a href="data/map.json" download>map.json</a>: everything on this site, including every company, connection,
+      quote and source.</li>
+    <li><a href="data/relationships.csv" download>relationships.csv</a>: the raw output of the SEC pipeline, one row
+      per relationship with its supporting sentence and a link to the filing.</li>
+    <li>The code, the hand-curated source files and the tests are on
+      <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">GitHub</a>.</li>
+  </ul>
+</main>
 
-<h2>Other things worth knowing</h2>
-<ul>
-  <li>
-    <strong>Foreign private issuers file 20-F, not 10-K.</strong> TSMC is on EDGAR and is
-    eligible, but discloses very little about named customers &mdash; so TSMC edges will
-    mostly come from the buyer side, where a US filer names it as a foundry dependency.
-  </li>
-  <li>
-    <strong>Filings are periodic.</strong> A relationship disclosed in an annual report may
-    have ended the day after it was filed. Every edge carries its filing date; treat old
-    dates accordingly.
-  </li>
-  <li>
-    <strong>Names that could not be resolved are dropped, and counted above.</strong> If a
-    filing names a supplier we cannot match to a CIK with confidence, the evidence is
-    excluded rather than attached to a guess.
-  </li>
-  <li>
-    <strong>Refreshes are manual.</strong> There is no scheduled job. The date stamp on
-    every page is the newest filing in the dataset, not today's date.
-  </li>
-</ul>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <p class="footer-name">Who builds the AI cloud?</p>
+      <p>An open-source learning map of the AI supply chain, built by Logan Lee. Every connection is quoted from an
+        SEC filing, a company announcement, a news report or shipping records, and checked against its source.</p>
+    </div>
+    <nav class="footer-links" aria-label="Project links">
+      <a href="./">Back to the map</a>
+      <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">Source code on GitHub</a>
+      <a href="data/map.json" download>Download the data (JSON)</a>
+    </nav>
+    <p class="footer-legal">Code under the MIT License. Quotes belong to their publishers and link to the original.
+      Not investment advice.</p>
+  </div>
+</footer>
 
-<h2>Source and licence</h2>
-<p>
-  SEC filings are US government works in the public domain, so the underlying text can be
-  republished, linked, and rebuilt by anyone. No commercial supply chain database is used
-  as a source. The full dataset is downloadable as
-  <a href="data/relationships.csv" download>CSV</a> and
-  <a href="data/relationships.json" download>JSON</a>, and the code that produced it is
-  <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">public</a>.
-</p>
-
-</div>
-
+<script src="data/map.js"></script>
 <script>
-fetch("data/graph.json", { cache: "no-store" })
-  .then((response) => response.json())
-  .then((data) => {
-    const meta = data.meta || {};
-    const setText = (id, value) => { document.getElementById(id).textContent = value; };
-    setText("stamp", meta.data_as_of ? `data as of ${meta.data_as_of}` : "data as of — (no filings yet)");
-    setText("stat-nodes", meta.node_count ?? 0);
-    setText("stat-edges", meta.edge_count ?? 0);
-    setText("stat-evidence", meta.evidence_count ?? 0);
-    setText("stat-asof", meta.data_as_of ?? "—");
-    setText("stat-unresolved", meta.unresolved_record_count ?? 0);
-    setText("stat-nonfilers", meta.non_filer_node_count ?? 0);
-    if (!meta.edge_count) document.getElementById("empty-note").hidden = false;
-
-    const others = Object.entries(meta.excluded_companies || {});
-    if (others.length) {
-      const rows = others
-        .map(([name, reason]) => `<tr><td>${name}</td><td>${reason}</td></tr>`)
-        .join("");
-      document.getElementById("other-exclusions").innerHTML =
-        `<h3>Further exclusions recorded while building this dataset</h3>
-         <table><thead><tr><th>Company</th><th>Why it is absent</th></tr></thead>
-         <tbody>${rows}</tbody></table>`;
-    }
-  })
-  .catch(() => {});
+  // Fill the figures from the same data file the map reads, so this page never disagrees with it.
+  (function () {
+    var data = window.MAP_DATA;
+    if (!data) return;
+    var m = data.meta;
+    var fmt = function (iso) {
+      var d = new Date(iso + "T12:00:00Z");
+      return isNaN(d) ? iso : d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+    };
+    var figs = {
+      companies: m.company_count,
+      connections: m.relationship_count,
+      citations: m.citation_count,
+      rivals: m.rival_pair_count,
+      nonfilers: data.nodes.filter(function (n) { return !n.files_with_sec; }).length,
+      norivals: data.nodes.filter(function (n) { return !(n.rivals || []).length; }).length,
+      secdate: fmt(m.sec_data_as_of),
+      newest: fmt(m.newest_source_date),
+      built: fmt(m.built)
+    };
+    document.querySelectorAll("[data-fig]").forEach(function (el) {
+      var v = figs[el.getAttribute("data-fig")];
+      if (v !== undefined && v !== null) el.textContent = typeof v === "number" ? v.toLocaleString("en-US") : v;
+    });
+    var kinds = m.citations_by_type || {};
+    document.querySelectorAll("[data-kind]").forEach(function (el) {
+      var v = kinds[el.getAttribute("data-kind")];
+      el.textContent = v ? v.toLocaleString("en-US") : "0";
+    });
+  })();
 </script>
 </body>
 </html>

@@ -4,54 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who builds the AI cloud? A cited map of the hyperscaler supply chain</title>
-<meta name="description" content="A learning map of the companies behind AI data centers, from chip materials to the cloud. Every relationship links to the sentence that states it.">
+<meta name="description" content="A 3D learning map of the companies behind AI data centers, from chip materials to the AI labs. Every connection links to the sentence that states it.">
+<meta name="author" content="Logan Lee">
+<link rel="canonical" href="https://loganjosephlee.github.io/2026HyperscalerSupplyChainMaps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Who builds the AI cloud?">
+<meta property="og:title" content="Who builds the AI cloud? A cited map of the AI supply chain">
+<meta property="og:description" content="157 companies behind AI data centers, from chip materials to the AI labs, stacked floor by floor in 3D. Every connection is quoted from its source.">
+<meta property="og:url" content="https://loganjosephlee.github.io/2026HyperscalerSupplyChainMaps/">
+<meta property="og:image" content="https://loganjosephlee.github.io/2026HyperscalerSupplyChainMaps/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 3D model of the AI supply chain drawn as a building, one floor per layer, with deals as coloured threads between companies.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='5' rx='1' fill='%232443c7'/%3E%3Crect x='4' y='13' width='24' height='5' rx='1' fill='%2318202b'/%3E%3Crect x='4' y='22' width='24' height='5' rx='1' fill='%23556070'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="learn.css">
 </head>
 <body>
-<a class="skip" href="#stack">Skip to the map</a>
+<a class="skip" href="#directory">Skip to the floor directory</a>
 
-<header class="masthead">
-  <div class="masthead-inner">
-    <h1 class="title">Who builds the AI&nbsp;cloud?</h1>
+<section class="hero" id="top" aria-labelledby="title">
+  <div class="hero-copy" id="hero-copy">
+    <h1 class="title" id="title">Who builds the AI&nbsp;cloud?</h1>
     <p class="lede">
-      Microsoft, Google, Amazon, Meta and Oracle are racing to build AI data centers. What goes inside them
-      comes from a long chain of other companies: chip designers, chip factories, memory makers, server builders,
-      power plants. This map shows who supplies what, layer by layer, and every connection links to the sentence
-      that states it.
+      The companies behind AI data centers, stacked floor by floor: chip materials at the bottom, the AI labs
+      at the top. Each thread is a deal, and every deal links to the sentence that states it.
     </p>
     <p class="counts" id="counts"></p>
-    <form class="search" role="search" id="search-form">
-      <label for="search">Find a company</label>
-      <input id="search" type="search" autocomplete="off" placeholder="NVIDIA, TSMC, Constellation…">
-    </form>
+    <p class="byline">By <a href="https://github.com/LoganJosephLee">Logan Lee</a>. Code and data are open on <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">GitHub</a>.</p>
+    <p class="hint" id="map-hint">Drag to turn the building. Hold <kbd>⌘</kbd> or <kbd>Ctrl</kbd> and scroll to zoom. Click a company or a floor name to see its deals.</p>
   </div>
-</header>
 
-<section class="tours" aria-labelledby="tours-heading">
-  <h2 id="tours-heading">Start with a guided tour</h2>
-  <div class="tour-list" id="tour-list"></div>
+  <div class="stage" id="stage">
+    <div class="map3d" id="map3d" tabindex="0" role="img"
+         aria-label="A 3D model of the AI supply chain as a building with one floor per layer, from chip materials to AI labs. Companies are pins on their floor and deals are threads between them. The same companies are listed in the floor directory below."></div>
+
+    <form class="search" role="search" id="search-form" autocomplete="off">
+      <label for="search" class="visually-hidden">Find a company</label>
+      <input id="search" type="search" placeholder="Find a company" role="combobox"
+             aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+      <ul class="suggest" id="suggest" role="listbox" aria-label="Matching companies" hidden></ul>
+    </form>
+
+    <div class="legend" id="legend" role="group" aria-label="Show deals by type"></div>
+
+    <div class="map-status" id="map-status" hidden>
+      <span id="map-status-text"></span>
+      <button type="button" id="map-status-clear">Show the whole building</button>
+    </div>
+
+    <p class="toast" id="map-toast" role="status" hidden>Hold <kbd>⌘</kbd> or <kbd>Ctrl</kbd> while scrolling to zoom the map.</p>
+
+    <div class="view-controls" id="view-controls">
+      <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="zoom-out" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="reset-view">Reset view</button>
+      <button type="button" id="explore" class="explore" aria-pressed="false">Turn and zoom</button>
+    </div>
+
+    <div class="no3d" id="no3d" hidden>
+      <p>This browser can't draw the 3D map. Every company and deal is in the
+        <a href="#directory">floor directory</a> below.</p>
+    </div>
+  </div>
 </section>
 
-<main class="map" id="map">
-  <div class="map-head">
-    <h2>The stack</h2>
-    <p>Click any company to see who it supplies and who supplies it. Goods and services flow up the page.</p>
-    <ul class="key" aria-label="How to read the map">
-      <li><span class="chip-sample seed">Microsoft</span> one of the six companies this map starts from</li>
-      <li><span class="chip-sample">TSMC</span> files reports with the SEC</li>
-      <li><span class="chip-sample nonfiler">OpenAI</span> files nothing with the SEC, so it appears on other companies' word</li>
-    </ul>
+<section class="tours" id="tours" aria-labelledby="tours-heading">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2 id="tours-heading">Guided tours</h2>
+      <p>Short walks through the map, a few deals at a time. Each stop shows its source.</p>
+    </div>
+    <div class="tour-list" id="tour-list"></div>
   </div>
-  <div class="stack" id="stack">
-    <svg class="links" id="links" aria-hidden="true"></svg>
-    <div class="flow" aria-hidden="true"><span>Supply flows up</span></div>
-    <div id="layers"></div>
+</section>
+
+<main class="directory" id="directory" aria-labelledby="directory-heading">
+  <div class="section-inner">
+    <div class="section-head">
+      <h2 id="directory-heading">Floor directory</h2>
+      <p>Every company on the map, floor by floor, top to bottom, with what it makes. The number is how many cited
+        connections a company has, and the line under each entry shows that count against NVIDIA's 65. Choose a
+        company to see what it does, who it does business with and who it competes with.</p>
+    </div>
+    <div class="floors" id="floors"></div>
+    <section class="annex" aria-labelledby="annex-heading">
+      <h3 id="annex-heading">Outside the building</h3>
+      <p class="annex-note">Companies that deal with the chain without being a layer of it. On the 3D map they sit in the annex beside the building.</p>
+      <div class="annex-groups" id="annex"></div>
+    </section>
   </div>
-  <div class="side-layers" id="side-layers"></div>
 </main>
 
 <section class="method" id="method" aria-labelledby="method-heading">
@@ -75,13 +118,13 @@
           A missing connection does not mean two companies don't do business. Many suppliers are never named
           in public: US companies must report when one customer makes up 10% or more of their revenue, but
           smaller relationships usually go unnamed, and many deals are never announced.
-          <a href="limitations.html">Read what this map does not cover</a>.
+          <a href="limitations.html">Read what this map covers and what it leaves out</a>.
         </p>
         <p class="stamp" id="stamp"></p>
         <p class="downloads">
           <a href="data/map.json" download>Download the data (JSON)</a>
-          <a href="network.html">See the raw SEC network</a>
-          <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">Source code</a>
+          <a href="limitations.html">How the data is built and checked</a>
+          <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">Source code on GitHub</a>
         </p>
       </div>
     </div>
@@ -95,6 +138,23 @@
     <dl id="glossary"></dl>
   </div>
 </section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <p class="footer-name">Who builds the AI cloud?</p>
+      <p>An open-source learning map of the AI supply chain, built by Logan Lee. Every connection is quoted from an
+        SEC filing, a company announcement, a news report or shipping records, and checked against its source.</p>
+    </div>
+    <nav class="footer-links" aria-label="Project links">
+      <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">Source code on GitHub</a>
+      <a href="limitations.html">How the data is built and checked</a>
+      <a href="data/map.json" download>Download the data (JSON)</a>
+    </nav>
+    <p class="footer-legal">Code under the MIT License. Quotes belong to their publishers and link to the original.
+      Not investment advice.</p>
+  </div>
+</footer>
 
 <aside class="drawer" id="drawer" aria-labelledby="drawer-title" hidden>
   <button class="close" id="drawer-close" type="button" aria-label="Close company details">Close</button>
@@ -116,6 +176,8 @@
 </section>
 
 <script src="data/map.js"></script>
+<script src="vendor/three-bundle.js"></script>
+<script src="map3d.js"></script>
 <script src="learn.js"></script>
 </body>
 </html>

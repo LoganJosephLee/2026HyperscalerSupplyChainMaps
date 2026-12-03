@@ -1,7 +1,11 @@
 [project]
 name = "hscm"
-version = "0.1.0"
-description = "Evidence-backed supply chain graph of the AI hyperscalers, built from SEC EDGAR filings"
+version = "1.0.0"
+description = "A cited 3D map of the AI data center supply chain, built from SEC filings, company announcements and news reports"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Logan Lee" }]
 requires-python = ">=3.11"
 dependencies = [
     "requests>=2.32",
@@ -17,6 +21,10 @@ neo4j = ["neo4j>=5.20"]
 
 [project.scripts]
 hscm = "hscm.cli:main"
+
+[project.urls]
+Homepage = "https://loganjosephlee.github.io/2026HyperscalerSupplyChainMaps/"
+Repository = "https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps"
 
 [build-system]
 requires = ["hatchling"]

@@ -299,7 +299,7 @@ tours:
     text: Flash memory starts in fabs. Kioxia and Sandisk run the world's largest flash factories in Japan as a joint venture, extended through 2034.
   - from: PSTG
     to: META
-    text: Meta licenses Pure Storage's DirectFlash technology as it moves its data center storage from hard disks to flash.
+    text: Meta licenses DirectFlash technology from Pure Storage, now called Everpure, as it moves its data center storage from hard disks to flash.
   - from: VAST Data
     to: CRWV
     text: VAST Data's software is the main data platform under CoreWeave's AI cloud, under a $1.17 billion agreement.

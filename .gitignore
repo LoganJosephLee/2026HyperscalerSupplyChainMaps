@@ -2,9 +2,10 @@
 # `hscm fetch` rather than committing. Fetching is free and takes minutes.
 data/cache/
 
-# Reports and the review CSV are regenerated on demand from things that are
-# tracked, so there is nothing in them worth a merge conflict.
-data/verification-report.json
+# The review CSV is regenerated on demand from things that are tracked, so there
+# is nothing in it worth a merge conflict. data/verification-report.json is
+# tracked on purpose: it is the evidence behind the verification figures in the
+# README.
 data/review/
 
 # HTML that `hscm verify-web` received for pages it could not confirm.
@@ -19,6 +20,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 node_modules/
+.DS_Store
 
 # Terminal captures. Every one of these is the output of a command that can just
 # be run again, and they are large enough to bury a real diff.

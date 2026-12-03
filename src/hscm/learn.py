@@ -42,6 +42,7 @@ from . import config
 SOURCES_DIR = config.REPO_ROOT / "sources"
 SITE_DATA_DIR = config.REPO_ROOT / "site" / "data"
 WEB_CHECKS_PATH = SOURCES_DIR / "web_checks.json"
+MAKES_MAX = 48  # characters in one `makes` item: a label, not a sentence
 
 SOURCE_TYPES = {
     "sec_filing": "SEC filing",
@@ -265,6 +266,7 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
     # Companies ---------------------------------------------------------------
     by_ref: dict[str, dict] = {}
     by_id: dict[str, dict] = {}
+    overrides: dict[str, dict] = {}
     for entry in companies_doc.get("companies") or []:
         where = f"companies.yaml {entry.get('ref')}"
         if entry.get("layer") not in layer_keys:
@@ -289,6 +291,23 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
             node["about"] = _cite(about, _verify(about, filings, checks, report, where))
         elif about != "FROM_CLAIMS":
             raise LearnError(f"{where}: `about` must be a citation or FROM_CLAIMS.")
+        makes = entry.get("makes")
+        if not isinstance(makes, list) or not makes or not all(isinstance(m, str) and m.strip() for m in makes):
+            raise LearnError(f"{where}: needs `makes`, a short list of what the company makes or sells.")
+        for item in makes:
+            if len(item) > MAKES_MAX:
+                raise LearnError(f"{where}: keep each `makes` item under {MAKES_MAX} characters: {item!r}")
+        node["makes"] = makes
+        node["makes_evidence"] = [
+            _cite(c, _verify(c, filings, checks, report, f"{where} makes_evidence"))
+            for c in entry.get("makes_evidence") or []
+        ]
+        # Listing facts that change faster than the SEC graph is rebuilt (an IPO, a
+        # new ticker, a company that stopped filing) are set by hand and win.
+        if "files_with_sec" in entry:
+            overrides.setdefault(entry["id"], {})["files_with_sec"] = bool(entry["files_with_sec"])
+        if entry.get("ticker"):
+            overrides.setdefault(entry["id"], {})["ticker"] = str(entry["ticker"])
         by_ref[entry["ref"]] = node
         by_id[entry["id"]] = node
 
@@ -310,6 +329,7 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
 
     seed_tickers = set(config.SEED_TICKERS)
     for node in by_id.values():
+        node.update(overrides.get(node["id"], {}))
         if node["ticker"] is None and node["ref"].isupper() and node["cik"]:
             node["ticker"] = node["ref"]
         if node["ticker"] in seed_tickers:
@@ -471,6 +491,8 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
     for node in nodes:
         node["degree"] = sum(1 for e in out_edges if node["id"] in (e["source"], e["target"]))
 
+    competition, rival_pairs = _build_competition(by_ref, by_id, nodes, filings, checks, report)
+
     all_dates = [c["date"] for e in out_edges for d in e["deals"] for c in d["evidence"] if c["date"]]
     counts = {t: sum(1 for e in out_edges for d in e["deals"] for c in d["evidence"] if c["type"] == t)
               for t in SOURCE_TYPES}
@@ -486,12 +508,14 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
             "source_types": SOURCE_TYPES,
             "relationship_labels": RELATIONSHIPS,
             "unverified_web_quotes": len(report.web_unchecked) + len(report.web_failed),
+            "rival_pair_count": rival_pairs,
         },
         "layers": layers,
         "nodes": nodes,
         "edges": out_edges,
         "tours": tours,
         "glossary": teaching.get("glossary") or [],
+        "competition": competition,
     }
     if strict and (report.web_unchecked or report.web_failed):
         raise LearnError(
@@ -499,6 +523,66 @@ def build_map(graph: dict, strict: bool = False) -> tuple[dict, Report]:
             + "\nRun `hscm verify-web` on a machine with internet access."
         )
     return payload, report
+
+
+def _build_competition(by_ref, by_id, nodes, filings, checks, report) -> tuple[list[dict], int]:
+    """Read competitors.yaml: who a cited source says competes with whom.
+
+    An entry with `company` and `rivals` is that company's own statement (or a
+    source about it) naming its competitors: each rival competes with the
+    company, not necessarily with each other. An entry with `group` is a source
+    naming everyone in it as rivals of one another.
+    """
+    competition: list[dict] = []
+    pairs: dict[tuple[str, str], list[str]] = {}
+    seen: set[str] = set()
+    for entry in _load_yaml("competitors.yaml").get("competitors") or []:
+        cid = entry.get("id")
+        where = f"competitors.yaml {cid}"
+        if not cid or cid in seen:
+            raise LearnError(f"{where}: every entry needs a unique `id`.")
+        seen.add(cid)
+        company, rivals, group = entry.get("company"), entry.get("rivals"), entry.get("group")
+        if company is not None:
+            if not rivals or group:
+                raise LearnError(f"{where}: give `company` with `rivals`, or a `group`, not both.")
+            refs = [company, *rivals]
+        else:
+            refs = list(group or [])
+            if len(refs) < 2:
+                raise LearnError(f"{where}: a `group` needs at least two companies.")
+        members = []
+        for ref in refs:
+            node = by_ref.get(ref)
+            if node is None:
+                raise LearnError(f"{where}: unknown company {ref!r}.")
+            members.append(node)
+        if len({n["id"] for n in members}) != len(members):
+            raise LearnError(f"{where}: a company is listed twice.")
+        evidence = entry.get("evidence") or []
+        if not evidence:
+            raise LearnError(f"{where}: needs at least one quote in `evidence`.")
+        cites = [_cite(c, _verify(c, filings, checks, report, where)) for c in evidence]
+        competition.append({
+            "id": cid,
+            "named_by": members[0]["id"] if company is not None else None,
+            "members": [n["id"] for n in members],
+            "evidence": cites,
+        })
+        if company is not None:
+            found = [(members[0]["id"], n["id"]) for n in members[1:]]
+        else:
+            found = [(a["id"], b["id"]) for i, a in enumerate(members) for b in members[i + 1:]]
+        for a, b in found:
+            pairs.setdefault(tuple(sorted((a, b))), []).append(cid)
+
+    rivals: dict[str, list[dict]] = {n["id"]: [] for n in nodes}
+    for (a, b), ids in sorted(pairs.items()):
+        rivals[a].append({"id": b, "sources": ids})
+        rivals[b].append({"id": a, "sources": ids})
+    for node in nodes:
+        node["rivals"] = sorted(rivals[node["id"]], key=lambda r: by_id[r["id"]]["name"].lower())
+    return competition, len(pairs)
 
 
 def _basis_owner(basis: str | None, supplier: str, buyer: str, by_id: dict) -> str:
@@ -537,6 +621,14 @@ def web_citations() -> list[dict]:
         for cite in claim.get("evidence") or []:
             if not filings.has(cite["url"]):
                 out.append({"url": cite["url"], "quote": cite["quote"], "where": f"claim {claim['id']}"})
+    for entry in _load_yaml("companies.yaml").get("companies") or []:
+        for cite in entry.get("makes_evidence") or []:
+            if not filings.has(cite["url"]):
+                out.append({"url": cite["url"], "quote": cite["quote"], "where": f"makes {entry['ref']}"})
+    for entry in _load_yaml("competitors.yaml").get("competitors") or []:
+        for cite in entry.get("evidence") or []:
+            if not filings.has(cite["url"]):
+                out.append({"url": cite["url"], "quote": cite["quote"], "where": f"competitors {entry['id']}"})
     return out
 
 

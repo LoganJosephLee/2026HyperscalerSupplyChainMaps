@@ -43,7 +43,7 @@ try:  # bs4 >= 4.11
     # deliberate — we want the text, not the XBRL facts — so the warning is noise.
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 except ImportError:  # pragma: no cover - older bs4
-    pass
+    XMLParsedAsHTMLWarning = UserWarning
 
 # A consecutive gap larger than this is not more convincing than one exactly
 # this size. Without the cap the optimiser just picks the earliest-possible
@@ -243,7 +243,11 @@ def document_text(html: str | bytes) -> str:
     # from the meta charset and the byte pattern. Assuming UTF-8 turns every
     # curly quote in a Windows-1252 filing into a replacement character, and a
     # mangled quote inside a sentence makes that sentence unverifiable.
-    soup = BeautifulSoup(html, "lxml")
+    # The module-level filter above does not survive test runners that reset
+    # warning filters, so the parse also silences it locally.
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", XMLParsedAsHTMLWarning)
+        soup = BeautifulSoup(html, "lxml")
     for tag in soup(["script", "style"]):
         tag.decompose()
 

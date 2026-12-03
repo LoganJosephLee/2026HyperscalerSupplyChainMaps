@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-12-02",
+  "built": "2026-12-03",
   "newest_source_date": "2026-09-30",
   "sec_data_as_of": "2026-08-18",
   "company_count": 157,
@@ -29,7 +29,8 @@
    "acquires": "agreed to buy",
    "unclear": "has a relationship with"
   },
-  "unverified_web_quotes": 0
+  "unverified_web_quotes": 0,
+  "rival_pair_count": 133
  },
  "layers": [
   {
@@ -156,7 +157,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Server chassis"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-advantest",
@@ -170,7 +176,12 @@
    "summary": "The world's largest maker of chip testers. NVIDIA and AMD rely on its machines to catch defective chips before they ship.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Chip testers"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-air-liquide",
@@ -184,7 +195,12 @@
    "summary": "A French industrial gas company. It supplies the ultra-pure nitrogen and other gases that chip fabs use up, including from a $250 million plant built for Micron's new Idaho fab.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Ultra-pure industrial gases"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-ajinomoto",
@@ -198,7 +214,13 @@
    "summary": "Best known for MSG seasoning, it also makes Ajinomoto Build-up Film (ABF), the insulating film inside the substrates under nearly every high-end AI chip.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "ABF insulating film",
+    "Food seasonings"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-aligned-data-centers",
@@ -212,7 +234,12 @@
    "summary": "A U.S. developer that builds and runs data center campuses for hyperscalers and AI clouds, with about 5 gigawatts built or planned. A BlackRock-led group agreed to buy it for about $40 billion.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Data center campuses for hyperscalers"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0001652044",
@@ -238,7 +265,131 @@
     }
    },
    "is_seed": true,
-   "degree": 25
+   "makes": [
+    "Google Cloud",
+    "TPU AI chips",
+    "Search and Gemini AI"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Google Search helps people find information and make sense of the world in more natural and intuitive ways, with trillions of searches on Google every year.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+     "publisher": "Alphabet (Google) 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-05",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    },
+    {
+     "quote": "Over the last decade, our research teams have pushed the boundaries of AI forward, which is displayed through Gemini 3, our most intelligent AI model yet.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+     "publisher": "Alphabet (Google) 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-05",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 25,
+   "rivals": [
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-cohere",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "name-crusoe",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "name-lambda",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "name-mistral-ai",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001513845",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001341439",
+     "sources": [
+      "orcl-rivals"
+     ]
+    },
+    {
+     "id": "name-xai",
+     "sources": [
+      "ai-race"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001018724",
@@ -264,7 +415,77 @@
     }
    },
    "is_seed": true,
-   "degree": 28
+   "makes": [
+    "AWS cloud computing",
+    "Trainium AI chips",
+    "Online stores"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "We serve consumers through our online and physical stores and focus on selection, price, and convenience.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+     "publisher": "Amazon (AWS) 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-06",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 28,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "name-crusoe",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "name-lambda",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "cik-0001513845",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001341439",
+     "sources": [
+      "orcl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000002488",
@@ -290,21 +511,54 @@
     }
    },
    "is_seed": false,
-   "degree": 24
+   "makes": [
+    "CPUs",
+    "Instinct AI GPUs"
+   ],
+   "makes_evidence": [],
+   "degree": 24,
+   "rivals": [
+    {
+     "id": "cik-0000050863",
+     "sources": [
+      "amd-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-chip-rivals",
+      "amd-rivals",
+      "nvda-inference-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-american-electric-power-aep",
    "ref": "AEP",
    "name": "American Electric Power (AEP)",
    "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "AEP",
+   "cik": 4904,
+   "files_with_sec": true,
    "layer": "power",
    "summary": "One of the largest U.S. utilities. It buys Bloom fuel cells to power data centers quickly, including for AWS in Ohio and a Google-contracted plant in Wyoming.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Electric utility service",
+    "Fuel-cell power for data centers"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "cik-0001047127",
@@ -330,7 +584,19 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Chip packaging and testing"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "name-advanced-semiconductor-engineering",
+     "sources": [
+      "amkr-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-ampere-computing",
@@ -344,7 +610,27 @@
    "summary": "Designs Arm-based server processors for cloud data centers. SoftBank bought it for $6.5 billion in 2025.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Server chip designs"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "SoftBank Group Corp. (“SBG”) today announced that on November 25, 2025 (U.S. time), it completed the acquisition of all equity interests in Ampere Computing Holdings LLC (“Ampere”), a U.S.-based semiconductor design company, through its subsidiary Silver Bands 6 (US) Corp. (the “Transaction”).",
+     "url": "https://amperecomputing.com/press/completion-of-acquisition-of-ampere-computing",
+     "publisher": "Ampere Computing",
+     "type": "company",
+     "date": "2025-11-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000820313",
@@ -358,18 +644,23 @@
    "summary": "One of the world's biggest makers of connectors and cables. Its high-speed copper cables and connectors carry signals and power inside NVIDIA's rack-scale AI systems.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Connectors and cables"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-anthropic",
    "ref": "Anthropic",
    "name": "Anthropic",
    "legal_name": "Anthropic",
-   "ticker": null,
+   "ticker": "ANT",
    "cik": null,
-   "files_with_sec": false,
+   "files_with_sec": true,
    "layer": "ailab",
-   "summary": "Maker of Claude. It files nothing with the SEC; its compute deals are announced by its cloud partners.",
+   "summary": "Maker of Claude. Most of its compute deals were announced by its cloud partners.",
    "about": {
     "quote": "We also have a commercial arrangement primarily for the provision of AWS cloud services, which includes the use of AWS chips.",
     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
@@ -384,7 +675,77 @@
     }
    },
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "Claude AI models"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Anthropic is actively using Project Rainier to build and deploy its industry-leading AI model, Claude, now on more than 1 million Trainium2 chips.",
+     "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+     "publisher": "Amazon",
+     "type": "company",
+     "date": "2025-10-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 6,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-cohere",
+     "sources": [
+      "cohere-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-mistral-ai",
+     "sources": [
+      "mistral-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-spacex",
+     "sources": [
+      "spacex-ai-rivals"
+     ]
+    },
+    {
+     "id": "name-xai",
+     "sources": [
+      "ai-race"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001858681",
@@ -398,7 +759,12 @@
    "summary": "A private-credit and private-equity firm. It paid $11 billion for 49% of Intel's Ireland chip-factory venture in 2024; Intel agreed to buy the stake back for $14.2 billion in 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Private credit and private equity"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000320193",
@@ -424,7 +790,28 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "iPhone and Apple Watch",
+    "Other consumer devices"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "The expansion means that soon, every iPhone and Apple Watch sold around the world will be built with Kentucky-made cover glass.",
+     "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program",
+     "publisher": "Apple",
+     "type": "company",
+     "date": "2025-08-06",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0001144879",
@@ -438,7 +825,12 @@
    "summary": "Builds and leases AI data centers in North Dakota; CoreWeave is the tenant at its Polaris Forge 1 campus.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "AI data centers for lease"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000006951",
@@ -464,7 +856,31 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Wafer fabrication tools"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0000937966",
+     "sources": [
+      "asml-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000319201",
+     "sources": [
+      "klac-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000707549",
+     "sources": [
+      "lrcx-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001596532",
@@ -490,32 +906,68 @@
     }
    },
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "Data center network switches"
+   ],
+   "makes_evidence": [],
+   "degree": 6,
+   "rivals": [
+    {
+     "id": "cik-0000858877",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001571996",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals",
+      "anet-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-arm",
    "ref": "ARM",
    "name": "Arm",
    "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "ARM",
+   "cik": 1973239,
+   "files_with_sec": true,
    "layer": "chips",
    "summary": "Designs the CPU blueprints that other companies license. NVIDIA's Grace, Amazon's Graviton, Google's Axion and Microsoft's Cobalt processors are all built on Arm designs.",
    "about": null,
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "CPU designs licensed to others"
+   ],
+   "makes_evidence": [],
+   "degree": 6,
+   "rivals": []
   },
   {
    "id": "name-advanced-semiconductor-engineering",
    "ref": "Advanced Semiconductor Engineering, Inc.",
    "name": "ASE",
    "legal_name": "Advanced Semiconductor Engineering, Inc.",
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "ASX",
+   "cik": 1122411,
+   "files_with_sec": true,
    "layer": "packaging",
-   "summary": "Packages and tests chips; named by Broadcom and Credo. Files nothing with the SEC.",
+   "summary": "Packages and tests chips; named by Broadcom and Credo. It belongs to ASE Technology Holding, which files reports with the SEC.",
    "about": {
     "quote": "We use third-party CMs for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd.",
     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
@@ -530,7 +982,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Chip packaging and testing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001047127",
+     "sources": [
+      "amkr-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000937966",
@@ -556,7 +1020,26 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Lithography machines"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0000006951",
+     "sources": [
+      "asml-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000319201",
+     "sources": [
+      "klac-rivals",
+      "asml-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001736297",
@@ -570,7 +1053,25 @@
    "summary": "Makes the connectivity chips that link GPUs, CPUs and memory inside AI servers. Amazon holds a warrant tied to up to $6.5 billion of purchases.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Connectivity chips for AI servers"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001807794",
+     "sources": [
+      "crdo-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-besi-be-semiconductor-industries",
@@ -584,7 +1085,13 @@
    "summary": "A Dutch maker of chip assembly machines and the leader in hybrid bonding, which joins stacked chips copper-to-copper. Applied Materials owns 9% of it.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Chip assembly machines",
+    "Hybrid bonding tools"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-bizlink-technology",
@@ -610,7 +1117,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Active electrical cables"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0002012383",
@@ -624,7 +1136,12 @@
    "summary": "The world's largest asset manager. With Microsoft, NVIDIA and MGX it founded the AI Infrastructure Partnership, whose group agreed to buy Aligned Data Centers for about $40 billion.",
    "about": null,
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Asset management"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": []
   },
   {
    "id": "cik-0001393818",
@@ -638,7 +1155,13 @@
    "summary": "The biggest private-markets investor and a major data center owner through QTS. Its funds have lent billions to AI clouds such as CoreWeave.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Private-markets investing",
+    "Data centers, through QTS"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0001664703",
@@ -652,7 +1175,12 @@
    "summary": "Makes fuel cells that generate power on site; it is deploying them at some Oracle Cloud data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Fuel cells for on-site power"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0001823945",
@@ -666,7 +1194,12 @@
    "summary": "An investment firm whose funds co-own Meta's Hyperion data center campus.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Investment funds"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "cik-0001730168",
@@ -692,7 +1225,47 @@
     }
    },
    "is_seed": false,
-   "degree": 12
+   "makes": [
+    "Custom AI chips (XPUs)",
+    "Ethernet switch chips",
+    "Infrastructure software"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Our AI semiconductor solutions include custom accelerators or XPUs, Ethernet switching and routing silicon, Ethernet NICs, physical layer devices (\"PHYs\") and optical components, as well as racks and systems based on our XPUs.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "publisher": "Broadcom 10-K",
+     "type": "sec_filing",
+     "date": "2025-12-18",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 12,
+   "rivals": [
+    {
+     "id": "cik-0001807794",
+     "sources": [
+      "crdo-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001937926",
@@ -706,7 +1279,12 @@
    "summary": "A Canadian investment manager and one of the biggest owners of power and digital infrastructure. It runs a $100 billion AI infrastructure program with NVIDIA and committed up to $5 billion to Bloom Energy fuel cells.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Power and digital infrastructure investing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0001533232",
@@ -720,7 +1298,12 @@
    "summary": "A renewable power company with a framework to develop over 10.5 GW of new capacity for Microsoft.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Renewable power"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001043277",
@@ -746,7 +1329,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Freight brokerage (truck, ocean, air)"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000813672",
@@ -772,7 +1360,19 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Chip design software"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000883241",
+     "sources": [
+      "cdns-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-calpine",
@@ -786,7 +1386,12 @@
    "summary": "The largest U.S. generator of electricity from natural gas and geothermal. Constellation bought it from Energy Capital Partners in January 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Gas and geothermal power"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0000018230",
@@ -800,7 +1405,13 @@
    "summary": "The heavy-equipment maker. Through its Solar Turbines unit and its engine business it sells gas turbines and generators that power data centers on site, including xAI's Colossus campuses.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Gas turbines (Solar Turbines)",
+    "Generators"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001030894",
@@ -826,21 +1437,83 @@
     }
    },
    "is_seed": false,
-   "degree": 9
+   "makes": [
+    "Contract manufacturing",
+    "Servers, storage and networking hardware"
+   ],
+   "makes_evidence": [],
+   "degree": 9,
+   "rivals": [
+    {
+     "id": "cik-0001408710",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000866374",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "name-hon-hai-precision-industry",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000898293",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "name-quanta-computer",
+     "sources": [
+      "cls-odm-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000897723",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "name-wiwynn",
+     "sources": [
+      "cls-odm-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-cerebras",
    "ref": "Cerebras",
    "name": "Cerebras",
    "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "CBRS",
+   "cik": 2021728,
+   "files_with_sec": true,
    "layer": "chips",
    "summary": "Makes dinner-plate-sized 'wafer-scale' AI chips and rents them out through its own cloud. OpenAI signed up for 750 megawatts of Cerebras computing through 2028.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Wafer-scale AI chips",
+    "AI cloud"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-inference-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-character-ai",
@@ -854,7 +1527,13 @@
    "summary": "A chatbot app where people talk with AI characters. In 2024 Google licensed its technology and rehired its founders in a deal reported at $2.7 billion.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Chatbot app with AI characters",
+    "Language-model technology"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000936395",
@@ -880,7 +1559,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Optical networking equipment"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0000924613",
+     "sources": [
+      "optical-networking"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001819989",
@@ -894,7 +1585,12 @@
    "summary": "Formerly Cipher Mining. Leases data center space and power for AI, to Amazon Web Services and to Fluidstack.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Data center space and power for AI"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0000858877",
@@ -920,7 +1616,53 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Networking equipment",
+    "Silicon One networking chips"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "NVIDIA will enable Cisco Silicon One coupled with NVIDIA SuperNICs to become part of the NVIDIA Spectrum-X Ethernet networking platform.",
+     "url": "https://investor.cisco.com/news/news-details/2025/Cisco-Expands-Partnership-with-NVIDIA-to-Accelerate-AI-Adoption-in-the-Enterprise/default.aspx",
+     "publisher": "Cisco",
+     "type": "company",
+     "date": "2025-02-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "cik-0001596532",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-cohere",
@@ -934,7 +1676,45 @@
    "summary": "A Canadian AI lab that builds models for businesses and governments rather than consumers. Oracle, NVIDIA, AMD and Cisco are among its investors.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "AI models for businesses and governments"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "cohere-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-mistral-ai",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "cohere-rivals",
+      "chasing-openai"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000820318",
@@ -960,7 +1740,26 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Lasers",
+    "Optical transceivers"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "name-eoptolink",
+     "sources": [
+      "eoptolink-western-rivals"
+     ]
+    },
+    {
+     "id": "name-innolight",
+     "sources": [
+      "innolight-western-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-commonwealth-fusion-systems",
@@ -974,7 +1773,12 @@
    "summary": "A fusion energy company. Google has invested in it and agreed to buy power from its first planned plant.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Fusion power plants, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-compuware-technology",
@@ -1000,7 +1804,13 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Manufacturing for Supermicro",
+    "Distribution of Supermicro products"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0001868275",
@@ -1027,7 +1837,13 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Nuclear power",
+    "Electricity for big buyers"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0001839341",
@@ -1041,7 +1857,12 @@
    "summary": "Hosts about 590 MW of CoreWeave's computing infrastructure across six sites.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Data center hosting for AI"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001769628",
@@ -1067,7 +1888,55 @@
     }
    },
    "is_seed": true,
-   "degree": 14
+   "makes": [
+    "GPU cloud for AI"
+   ],
+   "makes_evidence": [],
+   "degree": 14,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001878848",
+     "sources": [
+      "crwv-iren"
+     ]
+    },
+    {
+     "id": "name-lambda",
+     "sources": [
+      "crwv-lambda"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001513845",
+     "sources": [
+      "crwv-nebius"
+     ]
+    },
+    {
+     "id": "cik-0001341439",
+     "sources": [
+      "crwv-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000024741",
@@ -1081,7 +1950,13 @@
    "summary": "The glass company that invented low-loss optical fiber. It supplies the fiber and cable that wire AI data centers together, including a deal worth up to $6 billion with Meta.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Optical fiber and cable",
+    "Cover glass"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0001807794",
@@ -1107,7 +1982,32 @@
     }
    },
    "is_seed": false,
-   "degree": 9
+   "makes": [
+    "High-speed copper and optical connections"
+   ],
+   "makes_evidence": [],
+   "degree": 9,
+   "rivals": [
+    {
+     "id": "cik-0001736297",
+     "sources": [
+      "crdo-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001730168",
+     "sources": [
+      "crdo-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals",
+      "crdo-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-crusoe",
@@ -1121,7 +2021,32 @@
    "summary": "Builds AI data center campuses and runs its own GPU cloud. It built the 1.2-gigawatt Stargate campus in Abilene, Texas, that Oracle runs for OpenAI, and is building a 900-megawatt campus next door for Microsoft.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "AI data center campuses",
+    "GPU cloud"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    }
+   ]
   },
   {
    "id": "name-ddn",
@@ -1135,7 +2060,49 @@
    "summary": "Makes high-speed storage for supercomputers and AI clusters, used by xAI, NVIDIA and Lambda. Blackstone invested $300 million in it in 2025.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "High-speed storage for AI"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001571996",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "name-pure-storage",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0000051143",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001002047",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "ai-storage-challengers"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001571996",
@@ -1161,7 +2128,60 @@
     }
    },
    "is_seed": false,
-   "degree": 7
+   "makes": [
+    "AI and cloud servers",
+    "Storage and networking",
+    "PCs"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "DELL is growing its presence in the server market through its PowerEdge servers, while HPE is expanding its footprint in the server market through its ProLiant Servers and GreenLake platform.",
+     "url": "https://www.nasdaq.com/articles/dell-technologies-vs-hpe-which-ai-server-stock-has-greater-upside",
+     "publisher": "Nasdaq (Zacks)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 7,
+   "rivals": [
+    {
+     "id": "cik-0001596532",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "dell-vs-hpe"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    }
+   ]
   },
   {
    "id": "name-delta-electronics",
@@ -1175,7 +2195,20 @@
    "summary": "A Taiwanese maker of power supplies and cooling gear for servers and data centers, and one of NVIDIA's partners for 800-volt rack power.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Server power supplies",
+    "Cooling gear"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001674101",
+     "sources": [
+      "vrt-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001297996",
@@ -1201,7 +2234,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Data centers for lease"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001101239",
+     "sources": [
+      "dlr-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001679688",
@@ -1215,7 +2260,12 @@
    "summary": "An investment firm that owns digital infrastructure: data centers, cell towers and fiber. SoftBank bought it for about $3.1 billion in 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Digital infrastructure investing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0000715957",
@@ -1229,7 +2279,12 @@
    "summary": "Virginia's main electric utility, whose territory includes Northern Virginia's 'Data Center Alley'. It is exploring a small modular nuclear reactor with Amazon.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Electric utility service in Virginia"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001551182",
@@ -1255,7 +2310,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Electrical power equipment"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001674101",
+     "sources": [
+      "vrt-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-energy-capital-partners",
@@ -1269,7 +2336,12 @@
    "summary": "The largest private owner of power plants and renewables in the U.S. It teamed up with KKR on a $50 billion data center and power partnership.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Power plant ownership"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0001101302",
@@ -1295,7 +2367,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Ultra-pure materials and filters"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000065984",
@@ -1309,7 +2386,13 @@
    "summary": "A utility; Louisiana regulators approved its plan to build three gas plants to power Meta's Hyperion data center.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Electric utility service",
+    "Gas power plants"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-eoptolink",
@@ -1323,7 +2406,37 @@
    "summary": "A Chinese maker of high-speed optical transceivers for AI data centers, one of the plug-in module suppliers NVIDIA names for its networking platforms.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Optical transceivers"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000820318",
+     "sources": [
+      "eoptolink-western-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001408710",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "name-innolight",
+     "sources": [
+      "china-optics"
+     ]
+    },
+    {
+     "id": "cik-0001633978",
+     "sources": [
+      "eoptolink-western-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001101239",
@@ -1349,7 +2462,52 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Shared data centers",
+    "Hyperscale sites (xScale)"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001297996",
+     "sources": [
+      "dlr-rivals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "name-pure-storage",
+   "ref": "PSTG",
+   "name": "Everpure (Pure Storage)",
+   "legal_name": null,
+   "ticker": "P",
+   "cik": 1474432,
+   "files_with_sec": true,
+   "layer": "storage",
+   "summary": "Makes all-flash storage systems. Meta licenses its DirectFlash technology to replace hard disks with flash across its data centers.",
+   "about": null,
+   "is_seed": false,
+   "makes": [
+    "All-flash storage systems"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000746515",
@@ -1375,7 +2533,13 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Freight forwarding",
+    "Customs brokerage"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001408710",
@@ -1401,7 +2565,43 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Optical manufacturing services"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "name-eoptolink",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "name-innolight",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000898293",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000897723",
+     "sources": [
+      "fn-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001048911",
@@ -1427,7 +2627,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Package and freight delivery"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001090727",
+     "sources": [
+      "fdx-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000866374",
@@ -1453,7 +2665,20 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Contract manufacturing",
+    "Power and cooling products"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-fluidstack",
@@ -1467,7 +2692,13 @@
    "summary": "An AI cloud platform. It leases data center capacity from TeraWulf and Cipher and is building Anthropic's data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "AI cloud platform",
+    "Data centers built for Anthropic"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "name-hon-hai-precision-industry",
@@ -1493,7 +2724,26 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Contract electronics manufacturing",
+    "AI data center racks"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-g42",
@@ -1507,7 +2757,13 @@
    "summary": "Abu Dhabi's state-backed AI company. It runs data centers and builds AI models, is building Stargate UAE with OpenAI and Oracle, and has Microsoft as a $1.5 billion investor.",
    "about": null,
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "AI data centers",
+    "AI models"
+   ],
+   "makes_evidence": [],
+   "degree": 6,
+   "rivals": []
   },
   {
    "id": "cik-0001859392",
@@ -1521,7 +2777,12 @@
    "summary": "Leases its Helios data center campus in West Texas to CoreWeave under a 15-year lease.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "The Helios data center campus"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001996810",
@@ -1547,7 +2808,41 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Gas turbines",
+    "Grid equipment"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "offers a wide spectrum of heavy-duty and aeroderivative gas turbines for utilities, independent power producers, and numerous industrial applications, ranging from small, mobile power to utility scale power plants.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+     "publisher": "GE Vernova 10-K",
+     "type": "sec_filing",
+     "date": "2026-01-29",
+     "context": "GE Vernova's 10-K, describing its Gas Power business:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-schneider-electric",
+     "sources": [
+      "gev-grid-rivals"
+     ]
+    },
+    {
+     "id": "name-siemens-energy",
+     "sources": [
+      "gev-power-rivals",
+      "gev-grid-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001709048",
@@ -1573,7 +2868,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Contract chip manufacturing"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-globalwafers",
@@ -1587,7 +2887,19 @@
    "summary": "The world's third-largest maker of silicon wafers, the blank discs that chips are built on. It runs the first new advanced 300 mm wafer plant in the U.S. in decades, in Sherman, Texas.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Silicon wafers"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-shin-etsu-chemical",
+     "sources": [
+      "wafer-makers"
+     ]
+    }
+   ]
   },
   {
    "id": "name-groq",
@@ -1613,7 +2925,34 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "AI inference chips"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Today, Groq announced that it has entered into a non-exclusive licensing agreement with Nvidia for Groq’s inference technology.",
+     "url": "https://groq.com/blog/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+     "publisher": "Groq",
+     "type": "company",
+     "date": "2025-12-24",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-inference-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-hanmi-semiconductor",
@@ -1627,7 +2966,12 @@
    "summary": "A Korean maker of thermo-compression bonders, the machines that stack memory chips into HBM. It is the main bonder supplier for SK hynix and Micron.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "HBM chip-stacking bonders"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-helion",
@@ -1641,7 +2985,12 @@
    "summary": "A fusion-power startup backed by Sam Altman. Microsoft signed the first-ever fusion power purchase agreement with it, for electricity starting in 2028.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Fusion power, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0001645590",
@@ -1667,7 +3016,79 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Servers",
+    "AI systems with NVIDIA"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "DELL is growing its presence in the server market through its PowerEdge servers, while HPE is expanding its footprint in the server market through its ProLiant Servers and GreenLake platform.",
+     "url": "https://www.nasdaq.com/articles/dell-technologies-vs-hpe-which-ai-server-stock-has-greater-upside",
+     "publisher": "Nasdaq (Zacks)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    },
+    {
+     "quote": "HPE and NVIDIA announce new NVIDIA AI Computing by HPE, a portfolio of co-developed AI solutions and joint go-to-market integration",
+     "url": "https://hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+     "publisher": "HPE",
+     "type": "company",
+     "date": "2024-06-18",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-11-19"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001596532",
+     "sources": [
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001571996",
+     "sources": [
+      "dell-vs-hpe"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    }
+   ]
   },
   {
    "id": "name-humain",
@@ -1681,7 +3102,12 @@
    "summary": "Saudi Arabia's state-backed AI company. It is building AI data centers filled with NVIDIA and AMD chips, and an 'AI Zone' with Amazon.",
    "about": null,
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "AI data centers in Saudi Arabia"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": []
   },
   {
    "id": "name-ibiden",
@@ -1695,7 +3121,19 @@
    "summary": "A Japanese maker of the substrates that chips are mounted on. It is the main substrate supplier for NVIDIA's AI chips and also serves Intel and AMD.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Package substrates for AI chips"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "name-unimicron",
+     "sources": [
+      "abf-substrate-makers"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000051143",
@@ -1721,7 +3159,47 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "IBM Cloud",
+    "Computers and IT services"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "IBM (NYSE: IBM) and AMD have announced a collaboration to deploy AMD Instinct MI300X accelerators as a service on IBM Cloud.",
+     "url": "https://newsroom.ibm.com/2024-11-18-ibm-expands-its-ai-accelerator-offerings-announces-collaboration-with-amd",
+     "publisher": "IBM",
+     "type": "company",
+     "date": "2024-11-18",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001341439",
+     "sources": [
+      "orcl-rivals"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001107457",
@@ -1730,12 +3208,17 @@
    "legal_name": null,
    "ticker": null,
    "cik": 1107457,
-   "files_with_sec": true,
+   "files_with_sec": false,
    "layer": "power",
    "summary": "A German maker of power semiconductors, the chips that convert and control electricity inside server power supplies. It works with NVIDIA on 800-volt power for future AI racks.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Power semiconductors"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-innolight",
@@ -1749,7 +3232,37 @@
    "summary": "A Chinese maker of the plug-in optical transceivers that turn electrical signals into light inside AI data centers. NVIDIA names it among the leading suppliers of these modules.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Optical transceivers"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000820318",
+     "sources": [
+      "innolight-western-rivals"
+     ]
+    },
+    {
+     "id": "name-eoptolink",
+     "sources": [
+      "china-optics"
+     ]
+    },
+    {
+     "id": "cik-0001408710",
+     "sources": [
+      "fn-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001633978",
+     "sources": [
+      "innolight-western-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000050863",
@@ -1775,7 +3288,60 @@
     }
    },
    "is_seed": false,
-   "degree": 14
+   "makes": [
+    "CPUs",
+    "Chip manufacturing (Intel 18A)"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "As part of the expanded collaboration, Intel will produce an AI fabric chip for AWS on Intel 18A, the company’s most advanced process node.",
+     "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-strategic-collaboration.html",
+     "publisher": "Intel",
+     "type": "company",
+     "date": "2024-09-16",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-11-19"
+     }
+    }
+   ],
+   "degree": 14,
+   "rivals": [
+    {
+     "id": "cik-0000002488",
+     "sources": [
+      "amd-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-chip-rivals",
+      "nvda-inference-rivals"
+     ]
+    },
+    {
+     "id": "name-samsung-electronics",
+     "sources": [
+      "samsung-foundry-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001046179",
+     "sources": [
+      "tsmc-foundry-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-intersect",
@@ -1789,7 +3355,12 @@
    "summary": "Provides data center and energy infrastructure. Alphabet agreed to buy it for $4.8 billion plus debt.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Data center and energy infrastructure"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001878848",
@@ -1816,7 +3387,19 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Large GPU clusters for rent"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-iren"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000898293",
@@ -1842,7 +3425,25 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Contract manufacturing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001408710",
+     "sources": [
+      "fn-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000833444",
@@ -1868,7 +3469,47 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Heating and cooling (HVAC) equipment",
+    "Building systems"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "In 2005, Johnson Controls acquired York International, a global supplier of heating, ventilating and air-conditioning (\"HVAC\") and refrigeration equipment and services.",
+     "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344425000097/jci-20250930.htm",
+     "publisher": "Johnson Controls 10-K",
+     "type": "sec_filing",
+     "date": "2025-11-14",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-schneider-electric",
+     "sources": [
+      "jci-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001466258",
+     "sources": [
+      "jci-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001674101",
+     "sources": [
+      "vrt-rivals",
+      "jci-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-kairos-power",
@@ -1882,7 +3523,12 @@
    "summary": "Developing small modular nuclear reactors (SMRs).",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Small modular nuclear reactors, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-kioxia",
@@ -1896,7 +3542,33 @@
    "summary": "A Japanese maker of NAND flash memory, formerly Toshiba's memory business. It runs the world's largest flash fabs jointly with Sandisk.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Flash memory"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+     "publisher": "Micron 10-K",
+     "type": "sec_filing",
+     "date": "2025-10-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000723125",
+     "sources": [
+      "mu-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001404912",
@@ -1910,7 +3582,12 @@
    "summary": "A global investment firm. With Energy Capital Partners it set up a $50 billion partnership to build data center campuses together with the power plants they need.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Investment funds"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000319201",
@@ -1936,7 +3613,26 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Inspection and measurement tools"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000006951",
+     "sources": [
+      "klac-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000937966",
+     "sources": [
+      "klac-rivals",
+      "asml-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-king-yuan-electronics",
@@ -1962,7 +3658,12 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Chip testing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "cik-0000707549",
@@ -1988,7 +3689,25 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Etch and deposition tools"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "cik-0000006951",
+     "sources": [
+      "lrcx-rivals"
+     ]
+    },
+    {
+     "id": "name-tokyo-electron",
+     "sources": [
+      "lrcx-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-lambda",
@@ -2015,7 +3734,37 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "GPU cloud"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-lambda"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000018926",
@@ -2041,7 +3790,26 @@
     }
    },
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "Fiber networks"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "With approximately 163,000 fiber on-net buildings and over 340,000 route miles of fiber optic cable globally as of December 31, 2025, we are among the largest providers of communications services to domestic and global enterprise customers.",
+     "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm",
+     "publisher": "Lumen 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-20",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 6,
+   "rivals": []
   },
   {
    "id": "cik-0001633978",
@@ -2067,7 +3835,31 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Optical and photonic parts"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "name-eoptolink",
+     "sources": [
+      "eoptolink-western-rivals"
+     ]
+    },
+    {
+     "id": "name-innolight",
+     "sources": [
+      "innolight-western-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001835632",
@@ -2093,7 +3885,70 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Data infrastructure chips",
+    "Custom AI chips"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0000002488",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001736297",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001730168",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000858877",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001807794",
+     "sources": [
+      "mrvl-rivals",
+      "crdo-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000050863",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "name-mediatek",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-network-rivals",
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000804328",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-mediatek",
@@ -2107,7 +3962,35 @@
    "summary": "A Taiwanese chip designer best known for phone chips that also designs custom chips for cloud companies. It co-designed NVIDIA's GB10 chip, and NVIDIA invested $3.5 billion in its bonds in 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Custom AI chips for cloud companies",
+    "Chip co-design (NVIDIA GB10)"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "AI chipmaking partners creating custom AI compute deployable with NVIDIA NVLink Fusion include MediaTek, Marvell, Alchip, Astera Labs, Synopsys and Cadence.",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem",
+     "publisher": "NVIDIA",
+     "type": "company",
+     "date": "2025-05-18",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001326801",
@@ -2133,7 +4016,81 @@
     }
    },
    "is_seed": true,
-   "degree": 29
+   "makes": [
+    "Facebook, Instagram and WhatsApp",
+    "Llama AI models",
+    "Its own AI data centers"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "The term \"Family\" refers to our Facebook, Instagram, Messenger, and WhatsApp products.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+     "publisher": "Meta 10-K",
+     "type": "sec_filing",
+     "date": "2026-01-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    },
+    {
+     "quote": "We have a history of open-sourcing in AI, including releasing our Llama foundation models as well as other models and tools, and continue to believe in the power of open source innovation.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+     "publisher": "Meta 10-K",
+     "type": "sec_filing",
+     "date": "2026-01-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 29,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-cohere",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-mistral-ai",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-xai",
+     "sources": [
+      "ai-race"
+     ]
+    }
+   ]
   },
   {
    "id": "name-mgx",
@@ -2147,7 +4104,12 @@
    "summary": "An Abu Dhabi state-backed AI investment fund. It invested in xAI, is building a Paris AI campus with Mistral and NVIDIA, and co-founded the AI Infrastructure Partnership with BlackRock, Microsoft and NVIDIA.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "AI investment fund"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0000723125",
@@ -2173,7 +4135,52 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "DRAM and HBM memory",
+    "NAND flash"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "CMBU is focused on memory solutions for large hyperscale cloud customers, and HBM for all data center customers.",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+     "publisher": "Micron 10-K",
+     "type": "sec_filing",
+     "date": "2025-10-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "name-kioxia",
+     "sources": [
+      "mu-rivals"
+     ]
+    },
+    {
+     "id": "name-samsung-electronics",
+     "sources": [
+      "mu-rivals"
+     ]
+    },
+    {
+     "id": "cik-0002023554",
+     "sources": [
+      "mu-rivals"
+     ]
+    },
+    {
+     "id": "name-sk-hynix",
+     "sources": [
+      "mu-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000789019",
@@ -2199,7 +4206,76 @@
     }
    },
    "is_seed": true,
-   "degree": 32
+   "makes": [
+    "Azure cloud computing",
+    "Office, Windows and Copilot software"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Microsoft 365 Commercial is an AI-powered business and productivity solutions platform that brings together Office, Windows, Microsoft 365 Copilot, and Enterprise Mobility + Security to help organizations empower their employees.",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+     "publisher": "Microsoft 10-K",
+     "type": "sec_filing",
+     "date": "2026-07-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 32,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "cloud-big-three"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "name-crusoe",
+     "sources": [
+      "crusoe-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "name-lambda",
+     "sources": [
+      "lambda-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001513845",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001045810",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001341439",
+     "sources": [
+      "orcl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-mistral-ai",
@@ -2213,7 +4289,46 @@
    "summary": "France's leading AI lab, maker of the Mistral models. Chip-tool maker ASML is its largest shareholder, and it runs its own NVIDIA-powered cloud in France.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Mistral AI models",
+    "Its own AI cloud in France"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "mistral-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-cohere",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "mistral-rivals",
+      "chasing-openai"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001513845",
@@ -2240,7 +4355,37 @@
     }
    },
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "AI cloud and infrastructure"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-nebius"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "nbis-vs-hyperscalers"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001002047",
@@ -2254,7 +4399,27 @@
    "summary": "A long-time maker of enterprise storage. Its ONTAP software runs inside storage services that AWS, Microsoft Azure and Google Cloud sell under their own names.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Enterprise storage",
+    "ONTAP storage software"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ddn-vs-incumbents"
+     ]
+    },
+    {
+     "id": "name-vast-data",
+     "sources": [
+      "vast-vs-incumbents",
+      "ntap-vs-vast"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000753308",
@@ -2268,7 +4433,13 @@
    "summary": "A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant, and it has about 2.5 GW of clean energy contracts with Meta.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Electricity",
+    "Nuclear, solar and storage power"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": []
   },
   {
    "id": "cik-0000924613",
@@ -2294,7 +4465,19 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Network equipment"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": [
+    {
+     "id": "cik-0000936395",
+     "sources": [
+      "optical-networking"
+     ]
+    }
+   ]
   },
   {
    "id": "name-nscale",
@@ -2308,7 +4491,12 @@
    "summary": "An AI cloud company backed by NVIDIA, Dell and Nokia, with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.",
    "about": null,
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "AI cloud capacity"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": []
   },
   {
    "id": "cik-0001045810",
@@ -2334,7 +4522,125 @@
     }
    },
    "is_seed": false,
-   "degree": 65
+   "makes": [
+    "AI GPUs",
+    "AI networking (NVLink, InfiniBand, Ethernet)",
+    "CUDA software"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Our networking offerings include NVLink interconnects and switches, end-to-end platforms for InfiniBand and Ethernet, consisting of network adapters, cables, DPUs, switch chips and systems, as well as software.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    },
+    {
+     "quote": "Our technology stack includes the foundational NVIDIA CUDA development platform that runs on all NVIDIA GPUs, as well as hundreds of domain-specific software libraries, frameworks, algorithms, software development kits, or SDKs, and application programming interfaces, or APIs.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 65,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000002488",
+     "sources": [
+      "nvda-chip-rivals",
+      "amd-rivals",
+      "nvda-inference-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001596532",
+     "sources": [
+      "nvda-network-rivals",
+      "anet-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001730168",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "name-cerebras",
+     "sources": [
+      "nvda-inference-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000858877",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "name-groq",
+     "sources": [
+      "nvda-inference-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000050863",
+     "sources": [
+      "nvda-chip-rivals",
+      "nvda-inference-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001633978",
+     "sources": [
+      "nvda-network-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "nvda-network-rivals",
+      "mrvl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "nvda-cloud-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001849056",
@@ -2348,7 +4654,12 @@
    "summary": "Develops small modular nuclear reactors. Meta has committed funding for its early development work, and Equinix and Vertiv also work with it.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Small modular nuclear reactors, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "name-openai",
@@ -2359,7 +4670,7 @@
    "cik": null,
    "files_with_sec": false,
    "layer": "ailab",
-   "summary": "Maker of ChatGPT. Private, so it files nothing with the SEC; its deals show up in its partners' filings and announcements.",
+   "summary": "Maker of ChatGPT. It is still privately held, so its deals show up mostly in its partners' filings and announcements.",
    "about": {
     "quote": "In October 2025, we entered into a product purchase agreement with OpenAI OpCo, LLC, (OpenAI) to deploy 6 gigawatts of AMD GPUs, with the deployment of the first gigawatt of capacity powered by our AMD Instinct MI450 series products.",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
@@ -2374,7 +4685,78 @@
     }
    },
    "is_seed": false,
-   "degree": 17
+   "makes": [
+    "ChatGPT",
+    "AI models"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "OpenAI and Amazon have signed a US$38 billion deal that enables the ChatGPT maker to run its artificial intelligence systems on Amazon’s cloud computing services.",
+     "url": "https://www.bnnbloomberg.ca/business/technology/2025/11/03/openai-and-amazon-sign-us38b-deal-for-ai-computing-power/",
+     "publisher": "Associated Press (via BNN Bloomberg)",
+     "type": "press",
+     "date": "2025-11-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 17,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "frontier-labs",
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-cohere",
+     "sources": [
+      "cohere-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "ai-race",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-mistral-ai",
+     "sources": [
+      "mistral-rivals",
+      "chasing-openai"
+     ]
+    },
+    {
+     "id": "name-spacex",
+     "sources": [
+      "spacex-ai-rivals"
+     ]
+    },
+    {
+     "id": "name-xai",
+     "sources": [
+      "ai-race"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001341439",
@@ -2400,7 +4782,58 @@
     }
    },
    "is_seed": true,
-   "degree": 13
+   "makes": [
+    "Oracle Cloud Infrastructure",
+    "Database software"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Oracle Autonomous AI Database is designed to be self-driving, automating routine database administration tasks, including maintenance, tuning, patching, scaling, security and backup.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+     "publisher": "Oracle 10-K",
+     "type": "sec_filing",
+     "date": "2026-06-22",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 13,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "orcl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001018724",
+     "sources": [
+      "orcl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001769628",
+     "sources": [
+      "crwv-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000051143",
+     "sources": [
+      "orcl-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000789019",
+     "sources": [
+      "orcl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-perplexity",
@@ -2414,7 +4847,12 @@
    "summary": "An AI answer engine that runs models from OpenAI, Anthropic, xAI and others. AWS is its main cloud, and it signed a $750 million deal for Microsoft Azure in 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "AI answer engine"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-pimco",
@@ -2428,21 +4866,12 @@
    "summary": "One of the world's biggest bond investors. Its funds bought the largest share of the $27 billion of bonds that pay for Meta's Hyperion data center campus in Louisiana.",
    "about": null,
    "is_seed": false,
-   "degree": 1
-  },
-  {
-   "id": "name-pure-storage",
-   "ref": "PSTG",
-   "name": "Pure Storage",
-   "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
-   "layer": "storage",
-   "summary": "Makes all-flash storage systems. Meta licenses its DirectFlash technology to replace hard disks with flash across its data centers.",
-   "about": null,
-   "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Bond investing"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-qts-data-centers",
@@ -2456,7 +4885,12 @@
    "summary": "One of the largest U.S. data center developers, owned by Blackstone since 2021. It builds large campuses that it leases to cloud companies.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Large data center campuses for lease"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000804328",
@@ -2482,7 +4916,33 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "System-on-chip processors"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": "NVIDIA's 10-K, listing makers of chips that combine processors and other parts (SoCs):",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001835632",
+     "sources": [
+      "mrvl-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-quanta-computer",
@@ -2496,7 +4956,25 @@
    "summary": "A Taiwanese manufacturer that builds AI servers powered by NVIDIA chips. It names Amazon, Alphabet, Microsoft and Meta as its four big U.S. cloud customers. Not the same company as Quanta Services.",
    "about": null,
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "AI servers"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-odm-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001050915",
@@ -2522,7 +5000,12 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Electrical and grid construction"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-safe-superintelligence-ssi",
@@ -2536,7 +5019,12 @@
    "summary": "The AI lab founded by OpenAI co-founder Ilya Sutskever. It trains mostly on Google's TPU chips and signed a long-term deal for NVIDIA's Vera Rubin systems in 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Advanced AI research"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-samsung-electronics",
@@ -2562,7 +5050,68 @@
     }
    },
    "is_seed": false,
-   "degree": 6
+   "makes": [
+    "Memory chips",
+    "Contract chip manufacturing"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising demand from its Stargate project.",
+     "url": "https://tribune.com.pk/story/2570028/openais-stargate-project-taps-samsung-sk-hynix-for-chip-supply?amp=1",
+     "publisher": "Reuters (via The Express Tribune)",
+     "type": "press",
+     "date": "2025-10-01",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    },
+    {
+     "quote": "Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.",
+     "url": "https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/",
+     "publisher": "DatacenterDynamics",
+     "type": "press",
+     "date": "2025-07-28",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 6,
+   "rivals": [
+    {
+     "id": "cik-0000050863",
+     "sources": [
+      "samsung-foundry-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000723125",
+     "sources": [
+      "mu-rivals"
+     ]
+    },
+    {
+     "id": "name-sk-hynix",
+     "sources": [
+      "hbm-korea"
+     ]
+    },
+    {
+     "id": "cik-0001046179",
+     "sources": [
+      "samsung-foundry-rivals",
+      "tsmc-foundry-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0002023554",
@@ -2576,7 +5125,33 @@
    "summary": "Makes NAND flash memory and SSDs, spun out of Western Digital in 2025. It co-owns flash memory fabs in Japan with Kioxia.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Flash memory and storage"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+     "publisher": "Micron 10-K",
+     "type": "sec_filing",
+     "date": "2025-10-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000723125",
+     "sources": [
+      "mu-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000897723",
@@ -2602,7 +5177,25 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Contract manufacturing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-ems-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001408710",
+     "sources": [
+      "fn-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-scale-ai",
@@ -2616,7 +5209,12 @@
    "summary": "Labels and creates the training data that AI labs use to build their models. Meta paid $14.3 billion for 49% of it in 2025 and hired its founder to lead Meta's superintelligence lab.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Training data for AI models"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-schneider-electric",
@@ -2630,7 +5228,32 @@
    "summary": "A French maker of the electrical and cooling gear inside data centers, from switchgear to backup power. It co-designs power and cooling layouts for data centers full of NVIDIA AI systems.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Electrical gear and backup power",
+    "Data center cooling"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001996810",
+     "sources": [
+      "gev-grid-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000833444",
+     "sources": [
+      "jci-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001674101",
+     "sources": [
+      "vrt-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-shin-etsu-chemical",
@@ -2644,7 +5267,35 @@
    "summary": "Japan's largest chemical company and the world's biggest maker of silicon wafers, the ultra-pure discs that chips are built on.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Silicon wafers",
+    "Chip materials"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Intel, TSMC, and Texas Instruments use materials produced by Shin-Etsu to make chips for computers, consumer electronics, and telecommunications devices.",
+     "url": "https://www.dnb.com/business-directory/company-profiles.shin-etsu_handotai_co_ltd.107697d891048d1f468d62a6ffa5b6d5.html",
+     "publisher": "Dun & Bradstreet (company profile)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "name-globalwafers",
+     "sources": [
+      "wafer-makers"
+     ]
+    }
+   ]
   },
   {
    "id": "name-siemens-energy",
@@ -2658,7 +5309,21 @@
    "summary": "A German maker of gas turbines and grid equipment. With Eaton it sells 500-megawatt on-site gas power plants built for data centers.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Gas turbines",
+    "Grid equipment"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001996810",
+     "sources": [
+      "gev-power-rivals",
+      "gev-grid-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-sigurd-microelectronics",
@@ -2684,7 +5349,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Chip testing"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-silver-lake",
@@ -2698,18 +5368,23 @@
    "summary": "A technology-focused private equity firm. It founded Vantage Data Centers in 2010, still co-owns it with DigitalBridge, and holds a stake in G42.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Technology private equity"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-sk-hynix",
    "ref": "SK Hynix",
    "name": "SK hynix",
    "legal_name": "SK Hynix",
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "SKHY",
+   "cik": 2120882,
+   "files_with_sec": true,
    "layer": "memory",
-   "summary": "Korean memory maker. Files nothing with the SEC; NVIDIA's 10-K names it as a memory supplier.",
+   "summary": "Korean memory maker. NVIDIA's 10-K names it as a memory supplier.",
    "about": {
     "quote": "Our most significant customers during the fiscal years ending June 28, 2026, June 29, 2025, and June 30, 2024 included Micron Technology, Inc., Samsung Electronics Company, Ltd., SK hynix Inc., and Taiwan Semiconductor Manufacturing Company.",
     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
@@ -2724,7 +5399,55 @@
     }
    },
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Memory chips",
+    "HBM for AI chips"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising demand from its Stargate project.",
+     "url": "https://tribune.com.pk/story/2570028/openais-stargate-project-taps-samsung-sk-hynix-for-chip-supply?amp=1",
+     "publisher": "Reuters (via The Express Tribune)",
+     "type": "press",
+     "date": "2025-10-01",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    },
+    {
+     "quote": "Hanmi Semiconductor is the main supplier of TC bonders for HBM production for SK Hynix and US-based Micron Technology",
+     "url": "https://www.asiae.co.kr/en/article/2024111411380546771",
+     "publisher": "The Asia Business Daily",
+     "type": "press",
+     "date": "2024-11-14",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 5,
+   "rivals": [
+    {
+     "id": "cik-0000723125",
+     "sources": [
+      "mu-rivals"
+     ]
+    },
+    {
+     "id": "name-samsung-electronics",
+     "sources": [
+      "hbm-korea"
+     ]
+    }
+   ]
   },
   {
    "id": "name-softbank-group",
@@ -2738,21 +5461,75 @@
    "summary": "A Japanese investment group. It has put $30 billion into OpenAI and $2 billion into Intel.",
    "about": null,
    "is_seed": false,
-   "degree": 5
+   "makes": [
+    "Investments in technology companies"
+   ],
+   "makes_evidence": [],
+   "degree": 5,
+   "rivals": []
   },
   {
    "id": "name-spacex",
    "ref": "SpaceX",
    "name": "SpaceX",
    "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "SPCX",
+   "cik": 1181412,
+   "files_with_sec": true,
    "layer": "ailab",
    "summary": "The rocket and Starlink satellite company. It bought xAI in February 2026, so the Grok models and the Colossus supercomputers now belong to SpaceX.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Rockets and satellites",
+    "Starlink internet",
+    "Grok AI models, through xAI"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "combining the rocket-and-satellite company with the maker of the Grok chatbot.",
+     "url": "https://www.dawn.com/news/1970823",
+     "publisher": "Reuters (via Dawn)",
+     "type": "press",
+     "date": "2026-02-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and found the quote",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    },
+    {
+     "quote": "Starlink was already a cash flow engine, and now it adds an AI revenue layer on top",
+     "url": "https://www.dawn.com/news/1970823",
+     "publisher": "Reuters (via Dawn)",
+     "type": "press",
+     "date": "2026-02-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and found the quote",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "spacex-ai-rivals"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "spacex-ai-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-siliconware-precision-industries",
@@ -2778,7 +5555,12 @@
     }
    },
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Chip packaging and testing"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "cik-0001375365",
@@ -2804,7 +5586,50 @@
     }
    },
    "is_seed": false,
-   "degree": 7
+   "makes": [
+    "AI servers",
+    "Complete server racks"
+   ],
+   "makes_evidence": [],
+   "degree": 7,
+   "rivals": [
+    {
+     "id": "cik-0000858877",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001571996",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    },
+    {
+     "id": "name-hon-hai-precision-industry",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "smci-oem-rivals"
+     ]
+    },
+    {
+     "id": "name-quanta-computer",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    },
+    {
+     "id": "name-wiwynn",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0000883241",
@@ -2830,7 +5655,20 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Chip design software",
+    "Chip IP building blocks"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "cik-0000813672",
+     "sources": [
+      "cdns-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001622536",
@@ -2844,7 +5682,12 @@
    "summary": "Owns most of the Susquehanna nuclear plant, which sells power to Amazon.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Nuclear power from Susquehanna"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001083301",
@@ -2858,7 +5701,12 @@
    "summary": "Leases data center capacity at its Lake Mariner campus in New York to Fluidstack, with Google backing part of the debt.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Data center capacity for lease"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-terrapower",
@@ -2872,7 +5720,12 @@
    "summary": "A Bill Gates-backed nuclear company building the sodium-cooled Natrium reactor. Meta agreed to help fund up to eight Natrium plants with up to 2.8 GW of power.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Natrium nuclear reactors, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001318605",
@@ -2886,7 +5739,28 @@
    "summary": "The electric car and robot maker designs its own AI chips. Samsung will make the next one, AI6, in Texas under a $16.5 billion contract. Tesla also bought a $2 billion stake in xAI in January 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Electric cars",
+    "Its own AI chips (AI6)"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.",
+     "url": "https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/",
+     "publisher": "DatacenterDynamics",
+     "type": "press",
+     "date": "2025-07-28",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "name-thinking-machines-lab",
@@ -2900,7 +5774,12 @@
    "summary": "The AI lab founded by former OpenAI technology chief Mira Murati. NVIDIA has invested in it, and it rents NVIDIA-powered computing from Google Cloud.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "AI models and research"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-tokyo-electron",
@@ -2914,7 +5793,19 @@
    "summary": "Japan's biggest maker of chipmaking tools. Its machines coat, etch, lay down films on and clean silicon wafers in the fabs of TSMC, Samsung, Intel and SK hynix.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Coating, etching and cleaning tools"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0000707549",
+     "sources": [
+      "lrcx-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-tongfu-microelectronics",
@@ -2940,7 +5831,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Chip assembly and testing"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0001466258",
@@ -2966,7 +5862,33 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Heating and cooling (HVAC) systems"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "We generate revenue and cash primarily through the design, manufacture, sales and service of solutions for Heating, Ventilation and Air Conditioning (HVAC), transport refrigeration, and custom refrigeration solutions.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm",
+     "publisher": "Trane Technologies 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-05",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0000833444",
+     "sources": [
+      "jci-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001046179",
@@ -2992,7 +5914,42 @@
     }
    },
    "is_seed": false,
-   "degree": 14
+   "makes": [
+    "Contract chip manufacturing",
+    "Advanced chip packaging"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "Maia 100 is one of the largest processors made on 5nm node using advanced packaging technology from TSMC.",
+     "url": "https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/",
+     "publisher": "Microsoft Azure",
+     "type": "company",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 14,
+   "rivals": [
+    {
+     "id": "cik-0000050863",
+     "sources": [
+      "tsmc-foundry-rivals"
+     ]
+    },
+    {
+     "id": "name-samsung-electronics",
+     "sources": [
+      "samsung-foundry-rivals",
+      "tsmc-foundry-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001033767",
@@ -3018,7 +5975,12 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Contract chip manufacturing"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-unimicron",
@@ -3032,7 +5994,19 @@
    "summary": "A Taiwanese maker of ABF package substrates, among the largest in the world and a challenger to Ibiden for AI chip substrates.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "ABF package substrates"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "name-ibiden",
+     "sources": [
+      "abf-substrate-makers"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001090727",
@@ -3058,7 +6032,19 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Package delivery and logistics"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": [
+    {
+     "id": "cik-0001048911",
+     "sources": [
+      "fdx-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-vantage-data-centers",
@@ -3072,7 +6058,12 @@
    "summary": "A developer of hyperscale data center campuses in North America, Europe and Asia, founded by Silver Lake and now led by DigitalBridge and Silver Lake as investors.",
    "about": null,
    "is_seed": false,
-   "degree": 3
+   "makes": [
+    "Hyperscale data center campuses"
+   ],
+   "makes_evidence": [],
+   "degree": 3,
+   "rivals": []
   },
   {
    "id": "name-vast-data",
@@ -3086,7 +6077,50 @@
    "summary": "Makes storage software for AI and is the main data platform under CoreWeave's cloud. Its customers also include AWS, Nebius and xAI.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Storage software for AI"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "name-ddn",
+     "sources": [
+      "ai-storage-challengers"
+     ]
+    },
+    {
+     "id": "cik-0001571996",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    },
+    {
+     "id": "name-pure-storage",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001645590",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0000051143",
+     "sources": [
+      "vast-vs-incumbents"
+     ]
+    },
+    {
+     "id": "cik-0001002047",
+     "sources": [
+      "vast-vs-incumbents",
+      "ntap-vs-vast"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001674101",
@@ -3112,7 +6146,53 @@
     }
    },
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Data center cooling",
+    "Data center power equipment"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "we pioneer and deliver end-to-end power and cooling technologies to help our customers stay resilient, optimized, and future-ready.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+     "publisher": "Vertiv 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-13",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ],
+   "degree": 2,
+   "rivals": [
+    {
+     "id": "name-delta-electronics",
+     "sources": [
+      "vrt-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001551182",
+     "sources": [
+      "vrt-rivals"
+     ]
+    },
+    {
+     "id": "cik-0000833444",
+     "sources": [
+      "vrt-rivals",
+      "jci-rivals"
+     ]
+    },
+    {
+     "id": "name-schneider-electric",
+     "sources": [
+      "vrt-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "cik-0001692819",
@@ -3126,7 +6206,12 @@
    "summary": "A power company selling Meta more than 2,600 MW from three nuclear plants under 20-year agreements.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Nuclear power"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "cik-0000107263",
@@ -3140,7 +6225,13 @@
    "summary": "A natural gas pipeline company that now builds gas power plants right beside data centers. Its Socrates plants in Ohio power a Meta campus.",
    "about": null,
    "is_seed": false,
-   "degree": 2
+   "makes": [
+    "Natural gas pipelines",
+    "Gas power plants beside data centers"
+   ],
+   "makes_evidence": [],
+   "degree": 2,
+   "rivals": []
   },
   {
    "id": "name-wistron",
@@ -3166,7 +6257,12 @@
     }
    },
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Contract manufacturing"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-wiwynn",
@@ -3180,21 +6276,44 @@
    "summary": "A Taiwanese server maker from the Wistron group that designs and builds racks for the big clouds: Google, AWS, Meta and Microsoft.",
    "about": null,
    "is_seed": false,
-   "degree": 4
+   "makes": [
+    "Cloud and AI server racks"
+   ],
+   "makes_evidence": [],
+   "degree": 4,
+   "rivals": [
+    {
+     "id": "cik-0001030894",
+     "sources": [
+      "cls-odm-rivals"
+     ]
+    },
+    {
+     "id": "cik-0001375365",
+     "sources": [
+      "smci-odm-rivals"
+     ]
+    }
+   ]
   },
   {
    "id": "name-x-energy",
    "ref": "X-energy",
    "name": "X-energy",
    "legal_name": null,
-   "ticker": null,
-   "cik": null,
-   "files_with_sec": false,
+   "ticker": "XE",
+   "cik": 2088896,
+   "files_with_sec": true,
    "layer": "power",
    "summary": "Develops small modular nuclear reactors. Amazon invested in it.",
    "about": null,
    "is_seed": false,
-   "degree": 1
+   "makes": [
+    "Small modular nuclear reactors, in development"
+   ],
+   "makes_evidence": [],
+   "degree": 1,
+   "rivals": []
   },
   {
    "id": "name-xai",
@@ -3208,7 +6327,53 @@
    "summary": "Elon Musk's AI lab, maker of the Grok models, which it trains on its Colossus supercomputers in Memphis. SpaceX bought xAI in February 2026.",
    "about": null,
    "is_seed": false,
-   "degree": 10
+   "makes": [
+    "Grok AI models",
+    "Colossus supercomputers"
+   ],
+   "makes_evidence": [
+    {
+     "quote": "combining the rocket-and-satellite company with the maker of the Grok chatbot.",
+     "url": "https://www.dawn.com/news/1970823",
+     "publisher": "Reuters (via Dawn)",
+     "type": "press",
+     "date": "2026-02-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and found the quote",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ],
+   "degree": 10,
+   "rivals": [
+    {
+     "id": "cik-0001652044",
+     "sources": [
+      "ai-race"
+     ]
+    },
+    {
+     "id": "name-anthropic",
+     "sources": [
+      "ai-race"
+     ]
+    },
+    {
+     "id": "cik-0001326801",
+     "sources": [
+      "ai-race"
+     ]
+    },
+    {
+     "id": "name-openai",
+     "sources": [
+      "ai-race"
+     ]
+    }
+   ]
   }
  ],
  "edges": [
@@ -18624,7 +21789,7 @@
     {
      "from": "PSTG",
      "to": "META",
-     "text": "Meta licenses Pure Storage's DirectFlash technology as it moves its data center storage from hard disks to flash.",
+     "text": "Meta licenses DirectFlash technology from Pure Storage, now called Everpure, as it moves its data center storage from hard disks to flash.",
      "from_id": "name-pure-storage",
      "to_id": "cik-0001326801",
      "edge": "name-pure-storage--cik-0001326801"
@@ -18863,6 +22028,1377 @@
   {
    "term": "Customs broker",
    "definition": "A firm that handles the paperwork and duties when goods cross a border. Their names show up in public import records."
+  }
+ ],
+ "competition": [
+  {
+   "id": "nvda-chip-rivals",
+   "named_by": "cik-0001045810",
+   "members": [
+    "cik-0001045810",
+    "cik-0000002488",
+    "cik-0000050863"
+   ],
+   "evidence": [
+    {
+     "quote": "suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co. Ltd., or Huawei, and Intel Corporation, or Intel",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": "NVIDIA's 10-K, listing its current competitors:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nvda-cloud-rivals",
+   "named_by": "cik-0001045810",
+   "members": [
+    "cik-0001045810",
+    "cik-0001652044",
+    "cik-0001018724",
+    "cik-0000789019"
+   ],
+   "evidence": [
+    {
+     "quote": "large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": "NVIDIA's 10-K, listing its current competitors:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nvda-network-rivals",
+   "named_by": "cik-0001045810",
+   "members": [
+    "cik-0001045810",
+    "cik-0001596532",
+    "cik-0001730168",
+    "cik-0000858877",
+    "cik-0001645590",
+    "cik-0001633978",
+    "cik-0001835632"
+   ],
+   "evidence": [
+    {
+     "quote": "networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+     "publisher": "NVIDIA 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": "NVIDIA's 10-K, listing its current competitors in networking:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "amd-rivals",
+   "named_by": "cik-0000002488",
+   "members": [
+    "cik-0000002488",
+    "cik-0000050863",
+    "cik-0001045810"
+   ],
+   "evidence": [
+    {
+     "quote": "In the Data Center segment, we compete primarily against Intel Corporation (Intel) and Nvidia Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+     "publisher": "AMD 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-04",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mrvl-rivals",
+   "named_by": "cik-0001835632",
+   "members": [
+    "cik-0001835632",
+    "cik-0000002488",
+    "cik-0001736297",
+    "cik-0001730168",
+    "cik-0000858877",
+    "cik-0001807794",
+    "cik-0000050863",
+    "name-mediatek",
+    "cik-0001045810",
+    "cik-0000804328"
+   ],
+   "evidence": [
+    {
+     "quote": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (\"AMD\"), Alchip Technologies (\"Alchip\"), Astera Labs, Inc., Ayar Labs, Inc. (\"Ayar Labs\"), Broadcom Inc. (\"Broadcom\"), Cisco Systems, Inc. (\"Cisco\"), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (\"GUC\"), Lightmatter, Inc. (\"Lightmatter\"), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+     "publisher": "Marvell 10-K",
+     "type": "sec_filing",
+     "date": "2026-03-11",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "anet-rivals",
+   "named_by": "cik-0001596532",
+   "members": [
+    "cik-0001596532",
+    "cik-0000858877",
+    "cik-0001571996",
+    "cik-0001645590",
+    "cik-0001045810"
+   ],
+   "evidence": [
+    {
+     "quote": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+     "publisher": "Arista 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-17",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crdo-rivals",
+   "named_by": "cik-0001807794",
+   "members": [
+    "cik-0001807794",
+    "cik-0001730168",
+    "cik-0001835632",
+    "cik-0001736297"
+   ],
+   "evidence": [
+    {
+     "quote": "Our principal competitors with respect to our products include Broadcom Ltd. (Broadcom), Marvell Technology, Inc. (Marvell) and Astera Labs, Inc. (Astera), as well as various cable and optical transceiver suppliers.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm",
+     "publisher": "Credo 10-K",
+     "type": "sec_filing",
+     "date": "2026-06-15",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crwv-rivals",
+   "named_by": "cik-0001769628",
+   "members": [
+    "cik-0001769628",
+    "cik-0001018724",
+    "cik-0001652044",
+    "cik-0000789019",
+    "cik-0001341439"
+   ],
+   "evidence": [
+    {
+     "quote": "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
+     "publisher": "CoreWeave 10-K",
+     "type": "sec_filing",
+     "date": "2026-03-02",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "orcl-rivals",
+   "named_by": "cik-0001341439",
+   "members": [
+    "cik-0001341439",
+    "cik-0001652044",
+    "cik-0001018724",
+    "cik-0000051143",
+    "cik-0000789019"
+   ],
+   "evidence": [
+    {
+     "quote": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+     "publisher": "Oracle 10-K",
+     "type": "sec_filing",
+     "date": "2026-06-22",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dlr-rivals",
+   "named_by": "cik-0001297996",
+   "members": [
+    "cik-0001297996",
+    "cik-0001101239"
+   ],
+   "evidence": [
+    {
+     "quote": "We compete with numerous data center providers globally, many of whom own or operate properties similar to ours in some of the same metropolitan areas where our data centers are located, including Equinix, Inc. and NTT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm",
+     "publisher": "Digital Realty 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-13",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "smci-oem-rivals",
+   "named_by": "cik-0001375365",
+   "members": [
+    "cik-0001375365",
+    "cik-0000858877",
+    "cik-0001571996",
+    "cik-0001645590"
+   ],
+   "evidence": [
+    {
+     "quote": "global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo",
+     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm",
+     "publisher": "Supermicro 10-K",
+     "type": "sec_filing",
+     "date": "2025-08-28",
+     "context": "Supermicro's 10-K, on its principal competitors:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "smci-odm-rivals",
+   "named_by": "cik-0001375365",
+   "members": [
+    "cik-0001375365",
+    "name-hon-hai-precision-industry",
+    "name-quanta-computer",
+    "name-wiwynn"
+   ],
+   "evidence": [
+    {
+     "quote": "ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm",
+     "publisher": "Supermicro 10-K",
+     "type": "sec_filing",
+     "date": "2025-08-28",
+     "context": "Supermicro's 10-K, on its principal competitors:",
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cls-ems-rivals",
+   "named_by": "cik-0001030894",
+   "members": [
+    "cik-0001030894",
+    "cik-0000866374",
+    "name-hon-hai-precision-industry",
+    "cik-0000898293",
+    "cik-0000897723"
+   ],
+   "evidence": [
+    {
+     "quote": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation, as well as smaller EMS companies that often have a regional, product, service or industry-specific focus.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm",
+     "publisher": "Celestica 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-27",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cls-odm-rivals",
+   "named_by": "cik-0001030894",
+   "members": [
+    "cik-0001030894",
+    "name-quanta-computer",
+    "name-wiwynn"
+   ],
+   "evidence": [
+    {
+     "quote": "Our ODM competitors provide product design capabilities and manufacturing services and include Quanta Computer Inc., Wiwynn Corporation, and Accton Technology Corp.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm",
+     "publisher": "Celestica 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-27",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fn-rivals",
+   "named_by": "cik-0001408710",
+   "members": [
+    "cik-0001408710",
+    "cik-0001030894",
+    "name-innolight",
+    "cik-0000898293",
+    "cik-0000897723",
+    "name-eoptolink"
+   ],
+   "evidence": [
+    {
+     "quote": "Competitors in the market for optical manufacturing services include Benchmark Electronics, Inc., Celestica Inc., InnoLight Technology (Suzhou) Ltd., Jabil Inc., Sanmina Corporation, Venture Corporation Limited and Eoptolink Technology Inc., Ltd.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm",
+     "publisher": "Fabrinet 10-K",
+     "type": "sec_filing",
+     "date": "2026-08-18",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "amkr-rivals",
+   "named_by": "cik-0001047127",
+   "members": [
+    "cik-0001047127",
+    "name-advanced-semiconductor-engineering"
+   ],
+   "evidence": [
+    {
+     "quote": "We face competition from established packaging and test service providers primarily located in Asia, including ASE Technology, JCET Group and Powertech Technology.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
+     "publisher": "Amkor 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-20",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mu-rivals",
+   "named_by": "cik-0000723125",
+   "members": [
+    "cik-0000723125",
+    "name-samsung-electronics",
+    "name-sk-hynix",
+    "name-kioxia",
+    "cik-0002023554"
+   ],
+   "evidence": [
+    {
+     "quote": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+     "publisher": "Micron 10-K",
+     "type": "sec_filing",
+     "date": "2025-10-03",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cdns-rivals",
+   "named_by": "cik-0000813672",
+   "members": [
+    "cik-0000813672",
+    "cik-0000883241"
+   ],
+   "evidence": [
+    {
+     "quote": "Key competitors include Synopsys, Inc., Ansys, Inc. (acquired by Synopsys), Siemens EDA, and a variety of other tool providers",
+     "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+     "publisher": "Cadence 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-19",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klac-rivals",
+   "named_by": "cik-0000319201",
+   "members": [
+    "cik-0000319201",
+    "cik-0000006951",
+    "cik-0000937966"
+   ],
+   "evidence": [
+    {
+     "quote": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Tech Corporation, Lasertec, Inc. and Onto Innovation, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+     "publisher": "KLA 10-K",
+     "type": "sec_filing",
+     "date": "2026-08-06",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lrcx-rivals",
+   "named_by": "cik-0000707549",
+   "members": [
+    "cik-0000707549",
+    "cik-0000006951",
+    "name-tokyo-electron"
+   ],
+   "evidence": [
+    {
+     "quote": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd.",
+     "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "publisher": "Lam Research 10-K",
+     "type": "sec_filing",
+     "date": "2026-08-07",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "asml-rivals",
+   "named_by": "cik-0000937966",
+   "members": [
+    "cik-0000937966",
+    "cik-0000006951",
+    "cik-0000319201"
+   ],
+   "evidence": [
+    {
+     "quote": "We also compete with providers of applications that support or enhance complex patterning solutions, such as Applied Materials Inc. and KLA-Tencor Corporation.",
+     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+     "publisher": "ASML 20-F",
+     "type": "sec_filing",
+     "date": "2026-02-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gev-power-rivals",
+   "named_by": "cik-0001996810",
+   "members": [
+    "cik-0001996810",
+    "name-siemens-energy"
+   ],
+   "evidence": [
+    {
+     "quote": "Key Power segment competitors include Siemens Energy, Mitsubishi Power, Westinghouse, Framatome, and Rolls-Royce.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+     "publisher": "GE Vernova 10-K",
+     "type": "sec_filing",
+     "date": "2026-01-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gev-grid-rivals",
+   "named_by": "cik-0001996810",
+   "members": [
+    "cik-0001996810",
+    "name-siemens-energy",
+    "name-schneider-electric"
+   ],
+   "evidence": [
+    {
+     "quote": "Key Electrification segment competitors include Hitachi Energy, Siemens Energy, Siemens, Schneider Electric, Mitsubishi Electric, and ABB.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+     "publisher": "GE Vernova 10-K",
+     "type": "sec_filing",
+     "date": "2026-01-29",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vrt-rivals",
+   "named_by": "cik-0001674101",
+   "members": [
+    "cik-0001674101",
+    "name-delta-electronics",
+    "cik-0000833444",
+    "name-schneider-electric",
+    "cik-0001551182"
+   ],
+   "evidence": [
+    {
+     "quote": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+     "publisher": "Vertiv 10-K",
+     "type": "sec_filing",
+     "date": "2026-02-13",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jci-rivals",
+   "named_by": "cik-0000833444",
+   "members": [
+    "cik-0000833444",
+    "name-schneider-electric",
+    "cik-0001466258",
+    "cik-0001674101"
+   ],
+   "evidence": [
+    {
+     "quote": "Larger competitors include Honeywell International, Inc.; Siemens Smart Infrastructure, an operating group of Siemens AG; Schneider Electric SA; Carrier Global Corporation; Trane Technologies plc; Vertiv Holdings Co., API Group and Daikin Industries, Ltd.",
+     "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344425000097/jci-20250930.htm",
+     "publisher": "Johnson Controls 10-K",
+     "type": "sec_filing",
+     "date": "2025-11-14",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fdx-rivals",
+   "named_by": "cik-0001048911",
+   "members": [
+    "cik-0001048911",
+    "cik-0001090727"
+   ],
+   "evidence": [
+    {
+     "quote": "Express International competitors are principally DHL, UPS, DPD",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm",
+     "publisher": "FedEx 10-K",
+     "type": "sec_filing",
+     "date": "2026-07-20",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Matched word for word in the cached filing",
+      "status": "found"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cloud-big-three",
+   "named_by": null,
+   "members": [
+    "cik-0001018724",
+    "cik-0000789019",
+    "cik-0001652044"
+   ],
+   "evidence": [
+    {
+     "quote": "Global cloud wars see AWS increasingly under threat from Microsoft and Google",
+     "url": "https://www.techradar.com/pro/global-cloud-wars-see-aws-increasingly-under-threat-from-microsoft-and-google",
+     "publisher": "TechRadar",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frontier-labs",
+   "named_by": null,
+   "members": [
+    "name-openai",
+    "name-anthropic",
+    "cik-0001652044"
+   ],
+   "evidence": [
+    {
+     "quote": "The fiercest competition between the two AI developers, along with bigger companies like Google, is a race to win over corporate leaders looking to adopt AI tools to boost workplace productivity.",
+     "url": "https://www.ctvnews.ca/business/article/anthropic-openai-rivalry-spills-into-new-super-bowl-ads-as-both-fight-to-win-over-ai-users/",
+     "publisher": "The Associated Press (via CTV News)",
+     "type": "press",
+     "date": "",
+     "context": "On the rivalry between OpenAI and Anthropic:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai-race",
+   "named_by": null,
+   "members": [
+    "name-openai",
+    "cik-0001652044",
+    "cik-0001326801",
+    "name-anthropic",
+    "name-xai"
+   ],
+   "evidence": [
+    {
+     "quote": "OpenAI and Google are still neck and neck in the race to build bleeding-edge AI, the report shows.",
+     "url": "https://oodaloop.com/briefs/global-risk/the-ai-race-has-gotten-crowded-and-china-is-closing-in-on-the-us/",
+     "publisher": "OODA Loop",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    },
+    {
+     "quote": "In the US, the fiercest competition comes from Meta’s open-weight Llama models; Anthropic, a company founded by former OpenAI employees; and Elon Musk’s xAI.",
+     "url": "https://oodaloop.com/briefs/global-risk/the-ai-race-has-gotten-crowded-and-china-is-closing-in-on-the-us/",
+     "publisher": "OODA Loop",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spacex-ai-rivals",
+   "named_by": "name-spacex",
+   "members": [
+    "name-spacex",
+    "name-openai",
+    "name-anthropic"
+   ],
+   "evidence": [
+    {
+     "quote": "Recent gains by tech giants SpaceX and Meta — long stuck in AI's second tier — are putting new pressure on a hierarchy dominated by OpenAI and Anthropic.",
+     "url": "https://axios.com/2026/08/13/grok-elon-musk-ai-zuckerberg-and-meta",
+     "publisher": "Axios",
+     "type": "press",
+     "date": "2026-08-13",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mistral-rivals",
+   "named_by": "name-mistral-ai",
+   "members": [
+    "name-mistral-ai",
+    "name-openai",
+    "name-anthropic"
+   ],
+   "evidence": [
+    {
+     "quote": "Unlike US competitors OpenAI or Anthropic — accused of working as inscrutable black boxes — Mistral bet on an open-source approach for its models, offering access to their programming code.",
+     "url": "https://fortune.com/europe/2025/01/16/mistral-european-ai-underdog-france-us-tech-giants/",
+     "publisher": "Fortune",
+     "type": "press",
+     "date": "2025-01-16",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lambda-vs-hyperscalers",
+   "named_by": "name-lambda",
+   "members": [
+    "name-lambda",
+    "cik-0001018724",
+    "cik-0000789019",
+    "cik-0001652044"
+   ],
+   "evidence": [
+    {
+     "quote": "CoreWeave, Lambda Labs, Crusoe and Nebius are neoclouds, competing with hyperscalers like AWS, Azure and Google to offer GPU processing-as-a-service.",
+     "url": "https://www.networkworld.com/article/4011187/neoclouds-roll-in-challenge-hyperscalers-for-ai-workloads.html",
+     "publisher": "Network World",
+     "type": "press",
+     "date": "2025-06-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crusoe-vs-hyperscalers",
+   "named_by": "name-crusoe",
+   "members": [
+    "name-crusoe",
+    "cik-0001018724",
+    "cik-0000789019",
+    "cik-0001652044"
+   ],
+   "evidence": [
+    {
+     "quote": "CoreWeave, Lambda Labs, Crusoe and Nebius are neoclouds, competing with hyperscalers like AWS, Azure and Google to offer GPU processing-as-a-service.",
+     "url": "https://www.networkworld.com/article/4011187/neoclouds-roll-in-challenge-hyperscalers-for-ai-workloads.html",
+     "publisher": "Network World",
+     "type": "press",
+     "date": "2025-06-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nbis-vs-hyperscalers",
+   "named_by": "cik-0001513845",
+   "members": [
+    "cik-0001513845",
+    "cik-0001018724",
+    "cik-0000789019",
+    "cik-0001652044"
+   ],
+   "evidence": [
+    {
+     "quote": "CoreWeave, Lambda Labs, Crusoe and Nebius are neoclouds, competing with hyperscalers like AWS, Azure and Google to offer GPU processing-as-a-service.",
+     "url": "https://www.networkworld.com/article/4011187/neoclouds-roll-in-challenge-hyperscalers-for-ai-workloads.html",
+     "publisher": "Network World",
+     "type": "press",
+     "date": "2025-06-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crwv-iren",
+   "named_by": null,
+   "members": [
+    "cik-0001769628",
+    "cik-0001878848"
+   ],
+   "evidence": [
+    {
+     "quote": "Last month, Coreweave, the largest independent neocloud company, reported its first-quarter revenue doubled to $2.1 billion. Its shares are up 53% this year, while rival IREN is up 68%.",
+     "url": "https://www.thedailyupside.com/technology/artificial-intelligence/burgeoning-neocloud-competition-heats-up-as-nebius-market-cap-approaches-coreweave/",
+     "publisher": "The Daily Upside",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crwv-nebius",
+   "named_by": null,
+   "members": [
+    "cik-0001769628",
+    "cik-0001513845"
+   ],
+   "evidence": [
+    {
+     "quote": "Neocloud Competition Heats Up As Nebius’ Market Value Rivals Coreweave’s",
+     "url": "https://www.thedailyupside.com/technology/artificial-intelligence/burgeoning-neocloud-competition-heats-up-as-nebius-market-cap-approaches-coreweave/",
+     "publisher": "The Daily Upside",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crwv-lambda",
+   "named_by": null,
+   "members": [
+    "cik-0001769628",
+    "name-lambda"
+   ],
+   "evidence": [
+    {
+     "quote": "For example, one report shows how CoreWeave’s pricing strategy lets it undercut hyperscalers through 30 to 50 percent discounts tied to multi-year contracts, a tactic also used by rival Lambda.",
+     "url": "https://builtin.com/articles/ai-neocloud-demand",
+     "publisher": "Built In",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hbm-korea",
+   "named_by": null,
+   "members": [
+    "name-samsung-electronics",
+    "name-sk-hynix"
+   ],
+   "evidence": [
+    {
+     "quote": "Samsung’s stumble, and the corresponding triumph of its rival SK Hynix Inc., reveals how the AI boom is creating new winners and losers across the entire semiconductor supply chain.",
+     "url": "https://www.nasdaq.com/articles/how-hbm-memory-chip-dethroned-samsung-ai-race",
+     "publisher": "Nasdaq (ARPU)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "samsung-foundry-rivals",
+   "named_by": "name-samsung-electronics",
+   "members": [
+    "name-samsung-electronics",
+    "cik-0001046179",
+    "cik-0000050863"
+   ],
+   "evidence": [
+    {
+     "quote": "Samsung Electronics is facing growing competition with its rivals in the foundry business, as TSMC and Intel are expanding their investments in the rapidly growing, contracted semiconductor producing sector.",
+     "url": "https://www.koreatimes.co.kr/www/tech/2022/01/133_322530.html",
+     "publisher": "The Korea Times",
+     "type": "press",
+     "date": "2022-01-19",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tsmc-foundry-rivals",
+   "named_by": "cik-0001046179",
+   "members": [
+    "cik-0001046179",
+    "name-samsung-electronics",
+    "cik-0000050863"
+   ],
+   "evidence": [
+    {
+     "quote": "TSMC is competing against South Korea's Samsung Electronics and the United States' Intel to maintain its position as the world's number one foundry (semiconductor contract manufacturing) company.",
+     "url": "https://cm.asiae.co.kr/en/article/2024042209140311508",
+     "publisher": "Asia Economy",
+     "type": "press",
+     "date": "2024-04-22",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "innolight-western-rivals",
+   "named_by": "name-innolight",
+   "members": [
+    "name-innolight",
+    "cik-0000820318",
+    "cik-0001633978"
+   ],
+   "evidence": [
+    {
+     "quote": "Western competitors like Coherent and Lumentum possess advanced photonic designs",
+     "url": "https://counterpointresearch.com/en/insights/fcc-china-ban-ai-component",
+     "publisher": "Counterpoint Research",
+     "type": "press",
+     "date": "2026-08-04",
+     "context": "Counterpoint Research, on the Chinese makers such as InnoLight and Eoptolink that lead optical transceiver sales:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eoptolink-western-rivals",
+   "named_by": "name-eoptolink",
+   "members": [
+    "name-eoptolink",
+    "cik-0000820318",
+    "cik-0001633978"
+   ],
+   "evidence": [
+    {
+     "quote": "Western competitors like Coherent and Lumentum possess advanced photonic designs",
+     "url": "https://counterpointresearch.com/en/insights/fcc-china-ban-ai-component",
+     "publisher": "Counterpoint Research",
+     "type": "press",
+     "date": "2026-08-04",
+     "context": "Counterpoint Research, on the Chinese makers such as InnoLight and Eoptolink that lead optical transceiver sales:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "china-optics",
+   "named_by": null,
+   "members": [
+    "name-innolight",
+    "name-eoptolink"
+   ],
+   "evidence": [
+    {
+     "quote": "Zhongji Innolight and Eoptolink lead global data-center optical transceiver revenue, Chinese manufacturers collectively supply roughly two-thirds of global units.",
+     "url": "https://counterpointresearch.com/en/insights/fcc-china-ban-ai-component",
+     "publisher": "Counterpoint Research",
+     "type": "press",
+     "date": "2026-08-04",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nvda-inference-rivals",
+   "named_by": "cik-0001045810",
+   "members": [
+    "cik-0001045810",
+    "name-cerebras",
+    "name-groq",
+    "cik-0000002488",
+    "cik-0000050863"
+   ],
+   "evidence": [
+    {
+     "quote": "That's led startups like Cerebras, Groq and d-Matrix as well as Nvidia's traditional chipmaking rivals — such as AMD and Intel — to pitch more inference-friendly chips as Nvidia focuses on meeting the huge demand from bigger tech companies for its higher-end hardware.",
+     "url": "https://abcnews.go.com/US/wireStory/nvidia-rivals-focus-building-kind-chip-power-ai-116009758",
+     "publisher": "The Associated Press (via ABC News)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ddn-vs-incumbents",
+   "named_by": "name-ddn",
+   "members": [
+    "name-ddn",
+    "cik-0001571996",
+    "cik-0001645590",
+    "cik-0000051143",
+    "cik-0001002047",
+    "name-pure-storage"
+   ],
+   "evidence": [
+    {
+     "quote": "There are three front-runners of this rising tempest – DDN, VAST Data and WEKA, with Hammerspace accompanying them – and they are rushing towards the established incumbents – Dell, HPE, Hitachi Vantara, IBM, NetApp, and Pure Storage.",
+     "url": "https://blocksandfiles.com/2025/03/04/storage-ai-acquisitions/",
+     "publisher": "Blocks & Files",
+     "type": "press",
+     "date": "2025-03-04",
+     "context": "Blocks & Files, on new AI storage makers taking on the established ones:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vast-vs-incumbents",
+   "named_by": "name-vast-data",
+   "members": [
+    "name-vast-data",
+    "cik-0001571996",
+    "cik-0001645590",
+    "cik-0000051143",
+    "cik-0001002047",
+    "name-pure-storage"
+   ],
+   "evidence": [
+    {
+     "quote": "There are three front-runners of this rising tempest – DDN, VAST Data and WEKA, with Hammerspace accompanying them – and they are rushing towards the established incumbents – Dell, HPE, Hitachi Vantara, IBM, NetApp, and Pure Storage.",
+     "url": "https://blocksandfiles.com/2025/03/04/storage-ai-acquisitions/",
+     "publisher": "Blocks & Files",
+     "type": "press",
+     "date": "2025-03-04",
+     "context": "Blocks & Files, on new AI storage makers taking on the established ones:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ai-storage-challengers",
+   "named_by": null,
+   "members": [
+    "name-ddn",
+    "name-vast-data"
+   ],
+   "evidence": [
+    {
+     "quote": "There are three front-runners of this rising tempest – DDN, VAST Data and WEKA, with Hammerspace accompanying them – and they are rushing towards the established incumbents – Dell, HPE, Hitachi Vantara, IBM, NetApp, and Pure Storage.",
+     "url": "https://blocksandfiles.com/2025/03/04/storage-ai-acquisitions/",
+     "publisher": "Blocks & Files",
+     "type": "press",
+     "date": "2025-03-04",
+     "context": "Blocks & Files, on new AI storage makers taking on the established ones:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ntap-vs-vast",
+   "named_by": "cik-0001002047",
+   "members": [
+    "cik-0001002047",
+    "name-vast-data"
+   ],
+   "evidence": [
+    {
+     "quote": "Enterprises choose NetApp over VAST Data for hybrid cloud AI storage because NetApp delivers native first-party cloud integrations with AWS, Azure, and Google Cloud",
+     "url": "https://www.netapp.com/vast-vs-netapp/",
+     "publisher": "NetApp",
+     "type": "company",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dell-vs-hpe",
+   "named_by": "cik-0001571996",
+   "members": [
+    "cik-0001571996",
+    "cik-0001645590"
+   ],
+   "evidence": [
+    {
+     "quote": "A look at Dell’s broader portfolio of AI solutions vs HPE",
+     "url": "https://www.dell.com/en-au/lp/competitor-comparisons",
+     "publisher": "Dell",
+     "type": "company",
+     "date": "",
+     "context": "From Dell's competitor comparisons page:",
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wafer-makers",
+   "named_by": null,
+   "members": [
+    "name-shin-etsu-chemical",
+    "name-globalwafers"
+   ],
+   "evidence": [
+    {
+     "quote": "At present, Japan’s Shin-Etsu is the world’s largest silicon wafer maker with 29.4% share, followed by Japan’s Sumco (21.9%), GlobalWafers (15.2%), Siltronic (11.5%), Korea’s SK Siltron (11.4%) and France’s Soitec (5.5%), according to GlobalWafers.",
+     "url": "https://semiengineering.com/more-silicon-wafer-consolidation",
+     "publisher": "Semiconductor Engineering",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "abf-substrate-makers",
+   "named_by": null,
+   "members": [
+    "name-unimicron",
+    "name-ibiden"
+   ],
+   "evidence": [
+    {
+     "quote": "They are made by a small group of specialists, including Unimicron, Ibiden, Kinsus, Shinko Electric Industries, Samsung Electromechanics, and Nan Ya PCB.",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-abf-substrates-in-data-center-silicon-in-2026-solving-the-supply-crunch-and-material-wall-beneath-every-ai-accelerator",
+     "publisher": "Tom's Hardware",
+     "type": "press",
+     "date": "2026-05-01",
+     "context": "On the companies that make the ABF substrates under AI chips:",
+     "note": null,
+     "verified": {
+      "method": "Fetched the page and matched the quote word for word",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cohere-rivals",
+   "named_by": "name-cohere",
+   "members": [
+    "name-cohere",
+    "name-openai",
+    "name-anthropic"
+   ],
+   "evidence": [
+    {
+     "quote": "Cohere, seen as a competitor to AI labs including OpenAI and Anthropic, says it will continue to develop foundation models, but will focus on other training techniques to improve models, instead of increasing model sizes.",
+     "url": "https://www.aol.com/ai-startup-cohere-prioritize-customized-141351656.html",
+     "publisher": "Reuters (via AOL)",
+     "type": "press",
+     "date": "",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chasing-openai",
+   "named_by": null,
+   "members": [
+    "name-openai",
+    "name-cohere",
+    "cik-0001652044",
+    "cik-0001326801",
+    "name-anthropic",
+    "name-mistral-ai"
+   ],
+   "evidence": [
+    {
+     "quote": "Cohere, along with Big Tech behemoths like Google and Meta, as well as other startups like Anthropic and Mistral, are all chasing OpenAI in the frenzied competition for AI dominance that began with the release of ChatGPT in November 2022.",
+     "url": "https://fortune.com/2024/04/25/cohere-ceo-openai-rival-aidan-gomez-enterprise-ai-revenues-set-to-soar",
+     "publisher": "Fortune",
+     "type": "press",
+     "date": "2024-04-25",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
+  },
+  {
+   "id": "optical-networking",
+   "named_by": null,
+   "members": [
+    "cik-0000936395",
+    "cik-0000924613"
+   ],
+   "evidence": [
+    {
+     "quote": "CIEN & NOK compete in optical networking as carriers boost fiber spending to handle AI-driven traffic.",
+     "url": "https://www.zacks.com/stock/news/2826274/ciena-vs-nokia-which-optical-networking-stock-is-the-better-buy",
+     "publisher": "Zacks",
+     "type": "press",
+     "date": "2026-01-30",
+     "context": null,
+     "note": null,
+     "verified": {
+      "method": "Found word for word in the page text returned by web search",
+      "status": "found",
+      "checked": "2026-12-02"
+     }
+    }
+   ]
   }
  ]
 }

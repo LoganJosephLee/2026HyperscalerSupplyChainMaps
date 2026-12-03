@@ -72,6 +72,62 @@ def test_tours_only_walk_cited_edges(payload):
             assert step["edge"] in ids
 
 
+@needs_cache
+def test_every_company_says_what_it_makes(payload):
+    for node in payload["nodes"]:
+        makes = node["makes"]
+        assert makes, f"{node['name']} has no `makes`"
+        for item in makes:
+            assert isinstance(item, str) and item.strip()
+            assert len(item) <= learn.MAKES_MAX, f"{node['name']}: {item!r} is too long"
+        for cite in node.get("makes_evidence") or []:
+            assert cite["quote"] and cite["url"].startswith("https://")
+
+
+@needs_cache
+def test_competitors_are_cited_and_read_both_ways(payload):
+    by_id = {n["id"]: n for n in payload["nodes"]}
+    entries = {c["id"]: c for c in payload["competition"]}
+    assert entries, "competitors.yaml should name some competitors"
+    for entry in entries.values():
+        assert entry["evidence"], f"{entry['id']} has no quote"
+        assert all(m in by_id for m in entry["members"])
+        assert entry["named_by"] is None or entry["named_by"] == entry["members"][0]
+    for node in payload["nodes"]:
+        for rival in node["rivals"]:
+            assert rival["id"] != node["id"]
+            back = [r for r in by_id[rival["id"]]["rivals"] if r["id"] == node["id"]]
+            assert back and back[0]["sources"] == rival["sources"], f"{node['name']} and its rival disagree"
+            for sid in rival["sources"]:
+                entry = entries[sid]
+                assert {node["id"], rival["id"]} <= set(entry["members"])
+                # a company's own list of rivals says nothing about how its rivals relate to each other
+                if entry["named_by"]:
+                    assert entry["named_by"] in (node["id"], rival["id"])
+
+
+@needs_cache
+def test_a_competitor_entry_without_a_quote_is_refused(monkeypatch):
+    load = learn._load_yaml
+
+    def fake(name):
+        if name == "competitors.yaml":
+            return {"competitors": [{"id": "no-quote", "company": "NVDA", "rivals": ["AMD"]}]}
+        return load(name)
+
+    monkeypatch.setattr(learn, "_load_yaml", fake)
+    with pytest.raises(learn.LearnError, match="no-quote"):
+        learn.build_map(json.loads(graph_path.read_text(encoding="utf-8")))
+
+
+@needs_cache
+def test_sec_status_agrees_with_the_summary(payload):
+    for node in payload["nodes"]:
+        assert isinstance(node["files_with_sec"], bool)
+        if node["files_with_sec"]:
+            assert "files nothing with the sec" not in node["summary"].lower(), node["name"]
+
+
 def test_verify_web_sorts_pages_into_found_missing_unreadable(tmp_path, monkeypatch):
     checks_path = tmp_path / "web_checks.json"
     monkeypatch.setattr(learn, "WEB_CHECKS_PATH", checks_path)

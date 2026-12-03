@@ -10,6 +10,17 @@ companies:
   name: Microsoft
   layer: hyperscaler
   summary: Runs Azure, Microsoft's cloud, and is OpenAI's longtime partner and investor.
+  makes:
+  - Azure cloud computing
+  - Office, Windows and Copilot software
+  makes_evidence:
+  - quote: Microsoft 365 Commercial is an AI-powered business and productivity solutions platform that brings together
+      Office, Windows, Microsoft 365 Copilot, and Enterprise Mobility + Security to help organizations empower their
+      employees.
+    url: https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm
+    publisher: Microsoft 10-K
+    type: sec_filing
+    date: '2026-07-29'
   cik: 789019
   about:
     quote: Azure is a comprehensive set of cloud services that offer developers, IT professionals, and enterprises
@@ -23,6 +34,23 @@ companies:
   name: Alphabet (Google)
   layer: hyperscaler
   summary: Google Cloud rents out computing, including Google's own TPU chips.
+  makes:
+  - Google Cloud
+  - TPU AI chips
+  - Search and Gemini AI
+  makes_evidence:
+  - quote: Google Search helps people find information and make sense of the world in more natural and intuitive ways,
+      with trillions of searches on Google every year.
+    url: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm
+    publisher: Alphabet (Google) 10-K
+    type: sec_filing
+    date: '2026-02-05'
+  - quote: Over the last decade, our research teams have pushed the boundaries of AI forward, which is displayed through
+      Gemini 3, our most intelligent AI model yet.
+    url: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm
+    publisher: Alphabet (Google) 10-K
+    type: sec_filing
+    date: '2026-02-05'
   cik: 1652044
   about:
     quote: Our technical infrastructure allows us to use and offer our customers a range of AI accelerator options,
@@ -37,6 +65,16 @@ companies:
   name: Amazon (AWS)
   layer: hyperscaler
   summary: Amazon Web Services is the cloud business of Amazon.
+  makes:
+  - AWS cloud computing
+  - Trainium AI chips
+  - Online stores
+  makes_evidence:
+  - quote: We serve consumers through our online and physical stores and focus on selection, price, and convenience.
+    url: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
+    publisher: Amazon (AWS) 10-K
+    type: sec_filing
+    date: '2026-02-06'
   cik: 1018724
   about:
     quote: We serve developers and enterprises of all sizes through AWS, which offers a broad set of on-demand technology
@@ -51,6 +89,22 @@ companies:
   name: Meta
   layer: hyperscaler
   summary: Designs and builds its own data centers, and relies on other companies for part of its infrastructure.
+  makes:
+  - Facebook, Instagram and WhatsApp
+  - Llama AI models
+  - Its own AI data centers
+  makes_evidence:
+  - quote: The term "Family" refers to our Facebook, Instagram, Messenger, and WhatsApp products.
+    url: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+    publisher: Meta 10-K
+    type: sec_filing
+    date: '2026-01-29'
+  - quote: We have a history of open-sourcing in AI, including releasing our Llama foundation models as well as other
+      models and tools, and continue to believe in the power of open source innovation.
+    url: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm
+    publisher: Meta 10-K
+    type: sec_filing
+    date: '2026-01-29'
   cik: 1326801
   about:
     quote: We have designed and built our own data centers and key portions of our technical infrastructure, and
@@ -64,6 +118,16 @@ companies:
   name: Oracle
   layer: hyperscaler
   summary: Oracle Cloud Infrastructure (OCI) rents out compute, storage and AI infrastructure.
+  makes:
+  - Oracle Cloud Infrastructure
+  - Database software
+  makes_evidence:
+  - quote: Oracle Autonomous AI Database is designed to be self-driving, automating routine database administration
+      tasks, including maintenance, tuning, patching, scaling, security and backup.
+    url: https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm
+    publisher: Oracle 10-K
+    type: sec_filing
+    date: '2026-06-22'
   cik: 1341439
   about:
     quote: OCI offerings are designed to deliver our infrastructure technologies, including compute, storage, networking,
@@ -79,6 +143,8 @@ companies:
   layer: neocloud
   summary: A cloud built for AI that rents GPU capacity. One of this map's six starting companies, and a supplier
     to Microsoft.
+  makes:
+  - GPU cloud for AI
   cik: 1769628
   about:
     quote: CoreWeave Cloud combines proprietary software and orchestration, advanced infrastructure, and managed
@@ -93,6 +159,8 @@ companies:
   name: Nebius
   layer: neocloud
   summary: An AI infrastructure and cloud company.
+  makes:
+  - AI cloud and infrastructure
   cik: 1513845
   about:
     quote: Nebius is a technology company building full-stack infrastructure to service the high-growth global AI
@@ -106,6 +174,8 @@ companies:
   name: IREN
   layer: neocloud
   summary: An AI cloud provider that rents out large GPU clusters.
+  makes:
+  - Large GPU clusters for rent
   cik: 1878848
   about:
     quote: IREN is a leading AI Cloud Service Provider, delivering large-scale GPU clusters for AI training and
@@ -119,6 +189,8 @@ companies:
   name: Lambda
   layer: neocloud
   summary: A cloud company that rents out large numbers of NVIDIA GPUs.
+  makes:
+  - GPU cloud
   about:
     quote: Lambda, the Superintelligence Cloud, today announced a multibillion-dollar agreement with Microsoft to
       deploy AI infrastructure powered by tens of thousands of NVIDIA GPUs, including NVIDIA GB300 NVL72 systems.
@@ -130,8 +202,18 @@ companies:
   id: name-openai
   name: OpenAI
   layer: ailab
-  summary: Maker of ChatGPT. Private, so it files nothing with the SEC; its deals show up in its partners' filings
-    and announcements.
+  summary: Maker of ChatGPT. It is still privately held, so its deals show up mostly in its partners' filings and
+    announcements.
+  makes:
+  - ChatGPT
+  - AI models
+  makes_evidence:
+  - quote: OpenAI and Amazon have signed a US$38 billion deal that enables the ChatGPT maker to run its artificial
+      intelligence systems on Amazon’s cloud computing services.
+    url: https://www.bnnbloomberg.ca/business/technology/2025/11/03/openai-and-amazon-sign-us38b-deal-for-ai-computing-power/
+    publisher: Associated Press (via BNN Bloomberg)
+    type: press
+    date: 2025-11-03
   about:
     quote: In October 2025, we entered into a product purchase agreement with OpenAI OpCo, LLC, (OpenAI) to deploy
       6 gigawatts of AMD GPUs, with the deployment of the first gigawatt of capacity powered by our AMD Instinct
@@ -144,8 +226,19 @@ companies:
 - ref: Anthropic
   id: name-anthropic
   name: Anthropic
+  files_with_sec: true
+  ticker: ANT
   layer: ailab
-  summary: Maker of Claude. It files nothing with the SEC; its compute deals are announced by its cloud partners.
+  summary: Maker of Claude. Most of its compute deals were announced by its cloud partners.
+  makes:
+  - Claude AI models
+  makes_evidence:
+  - quote: Anthropic is actively using Project Rainier to build and deploy its industry-leading AI model, Claude,
+      now on more than 1 million Trainium2 chips.
+    url: https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster
+    publisher: Amazon
+    type: company
+    date: 2025-10-29
   about:
     quote: We also have a commercial arrangement primarily for the provision of AWS cloud services, which includes
       the use of AWS chips.
@@ -160,6 +253,24 @@ companies:
   layer: chips
   summary: Designs GPUs and the data center systems built around them. It uses foundries such as TSMC to make its
     chips.
+  makes:
+  - AI GPUs
+  - AI networking (NVLink, InfiniBand, Ethernet)
+  - CUDA software
+  makes_evidence:
+  - quote: Our networking offerings include NVLink interconnects and switches, end-to-end platforms for InfiniBand
+      and Ethernet, consisting of network adapters, cables, DPUs, switch chips and systems, as well as software.
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+    publisher: NVIDIA 10-K
+    type: sec_filing
+    date: '2026-02-25'
+  - quote: Our technology stack includes the foundational NVIDIA CUDA development platform that runs on all NVIDIA
+      GPUs, as well as hundreds of domain-specific software libraries, frameworks, algorithms, software development
+      kits, or SDKs, and application programming interfaces, or APIs.
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+    publisher: NVIDIA 10-K
+    type: sec_filing
+    date: '2026-02-25'
   cik: 1045810
   about:
     quote: NVIDIA is now a data center scale AI infrastructure company reshaping all industries.
@@ -172,6 +283,9 @@ companies:
   name: AMD
   layer: chips
   summary: Designs CPUs and GPUs (the Instinct line) and relies on foundries to make them.
+  makes:
+  - CPUs
+  - Instinct AI GPUs
   cik: 2488
   about:
     quote: AMD is uniquely positioned to deliver across this stack, combining industry-leading CPUs, GPUs and adaptive
@@ -186,6 +300,18 @@ companies:
   layer: chips
   summary: Designs chips, including Arista's switching chips and OpenAI's custom accelerators, and sells infrastructure
     software.
+  makes:
+  - Custom AI chips (XPUs)
+  - Ethernet switch chips
+  - Infrastructure software
+  makes_evidence:
+  - quote: Our AI semiconductor solutions include custom accelerators or XPUs, Ethernet switching and routing silicon,
+      Ethernet NICs, physical layer devices ("PHYs") and optical components, as well as racks and systems based on
+      our XPUs.
+    url: https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm
+    publisher: Broadcom 10-K
+    type: sec_filing
+    date: '2025-12-18'
   cik: 1730168
   about:
     quote: We are a global technology leader that designs, develops and supplies a broad range of semiconductor
@@ -199,6 +325,9 @@ companies:
   name: Marvell
   layer: chips
   summary: Designs data-infrastructure chips; fabless, meaning others manufacture them.
+  makes:
+  - Data infrastructure chips
+  - Custom AI chips
   cik: 1835632
   about:
     quote: We are a fabless supplier of high-performance semiconductor products with core strengths in developing
@@ -213,6 +342,16 @@ companies:
   name: Intel
   layer: chips
   summary: Makes CPUs. CoreWeave's 10-K names Intel chips in its clusters.
+  makes:
+  - CPUs
+  - Chip manufacturing (Intel 18A)
+  makes_evidence:
+  - quote: As part of the expanded collaboration, Intel will produce an AI fabric chip for AWS on Intel 18A, the company’s
+      most advanced process node.
+    url: https://www.intel.com/content/www/us/en/newsroom/news/intel-strategic-collaboration.html
+    publisher: Intel
+    type: company
+    date: '2024-09-16'
   cik: 50863
   about:
     quote: CoreWeave clusters also use cutting edge CPUs, including AMD and Intel chips, to power compute-intensive
@@ -227,6 +366,17 @@ companies:
   name: Qualcomm
   layer: chips
   summary: Chip designer; here as a customer of Amkor's packaging.
+  makes:
+  - System-on-chip processors
+  makes_evidence:
+  - quote: suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles,
+      autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated,
+      Renesas Electronics Corporation, and Samsung
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+    publisher: NVIDIA 10-K
+    type: sec_filing
+    date: '2026-02-25'
+    context: 'NVIDIA''s 10-K, listing makers of chips that combine processors and other parts (SoCs):'
   cik: 804328
   about:
     quote: Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for
@@ -241,6 +391,15 @@ companies:
   name: Groq
   layer: chips
   summary: NVIDIA's 10-K describes licensing intellectual property from Groq.
+  makes:
+  - AI inference chips
+  makes_evidence:
+  - quote: Today, Groq announced that it has entered into a non-exclusive licensing agreement with Nvidia for Groq’s
+      inference technology.
+    url: https://groq.com/blog/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale
+    publisher: Groq
+    type: company
+    date: '2025-12-24'
   about:
     quote: We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required
       significant, nonrefundable payments.
@@ -254,6 +413,15 @@ companies:
   name: Micron
   layer: memory
   summary: Makes DRAM, NAND and NOR memory and storage chips. NVIDIA names it as a memory supplier.
+  makes:
+  - DRAM and HBM memory
+  - NAND flash
+  makes_evidence:
+  - quote: CMBU is focused on memory solutions for large hyperscale cloud customers, and HBM for all data center customers.
+    url: https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm
+    publisher: Micron 10-K
+    type: sec_filing
+    date: '2025-10-03'
   cik: 723125
   about:
     quote: Micron delivers a rich portfolio of high-performance DRAM, NAND, and NOR memory and storage products
@@ -265,8 +433,28 @@ companies:
 - ref: SK Hynix
   id: name-sk-hynix
   name: SK hynix
+  cik: 2120882
+  ticker: SKHY
+  files_with_sec: true
   layer: memory
-  summary: Korean memory maker. Files nothing with the SEC; NVIDIA's 10-K names it as a memory supplier.
+  summary: Korean memory maker. NVIDIA's 10-K names it as a memory supplier.
+  makes:
+  - Memory chips
+  - HBM for AI chips
+  makes_evidence:
+  - quote: Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory
+      chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising
+      demand from its Stargate project.
+    url: https://tribune.com.pk/story/2570028/openais-stargate-project-taps-samsung-sk-hynix-for-chip-supply?amp=1
+    publisher: Reuters (via The Express Tribune)
+    type: press
+    date: '2025-10-01'
+  - quote: Hanmi Semiconductor is the main supplier of TC bonders for HBM production for SK Hynix and US-based Micron
+      Technology
+    url: https://www.asiae.co.kr/en/article/2024111411380546771
+    publisher: The Asia Business Daily
+    type: press
+    date: '2024-11-14'
   about:
     quote: Our most significant customers during the fiscal years ending June 28, 2026, June 29, 2025, and June
       30, 2024 included Micron Technology, Inc., Samsung Electronics Company, Ltd., SK hynix Inc., and Taiwan Semiconductor
@@ -282,6 +470,14 @@ companies:
   layer: foundry
   summary: 'A dedicated foundry: it manufactures chips that other companies design. NVIDIA, AMD, Broadcom and Credo
     all name it in their filings.'
+  makes:
+  - Contract chip manufacturing
+  - Advanced chip packaging
+  makes_evidence:
+  - quote: Maia 100 is one of the largest processors made on 5nm node using advanced packaging technology from TSMC.
+    url: https://azure.microsoft.com/en-us/blog/azure-maia-for-the-era-of-ai-from-silicon-to-software-to-systems/
+    publisher: Microsoft Azure
+    type: company
   cik: 1046179
   about:
     quote: Since our establishment, we have built a strong position in manufacturing capacity as a dedicated foundry.
@@ -295,6 +491,23 @@ companies:
   layer: foundry
   summary: Korean company that runs chip factories and makes memory. Files nothing with the SEC; named in NVIDIA's
     and AMD's 10-Ks.
+  makes:
+  - Memory chips
+  - Contract chip manufacturing
+  makes_evidence:
+  - quote: Samsung Electronics (005930.KS) and SK Hynix (000660.KS) have signed letters of intent to supply memory
+      chips for OpenAI's data centres, as South Korean chipmakers join forces with the ChatGPT maker to meet rising
+      demand from its Stargate project.
+    url: https://tribune.com.pk/story/2570028/openais-stargate-project-taps-samsung-sk-hynix-for-chip-supply?amp=1
+    publisher: Reuters (via The Express Tribune)
+    type: press
+    date: '2025-10-01'
+  - quote: Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric
+      car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.
+    url: https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-07-28'
   about:
     quote: Our most significant customers during the fiscal years ending June 28, 2026, June 29, 2025, and June
       30, 2024 included Micron Technology, Inc., Samsung Electronics Company, Ltd., SK hynix Inc., and Taiwan Semiconductor
@@ -309,6 +522,8 @@ companies:
   name: GlobalFoundries
   layer: foundry
   summary: A contract chipmaker. AMD's 10-K describes a wafer supply agreement with it.
+  makes:
+  - Contract chip manufacturing
   cik: 1709048
   about:
     quote: We utilize Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of wafers for
@@ -324,6 +539,8 @@ companies:
   name: UMC
   layer: foundry
   summary: Taiwan contract chipmaker; named in AMD's 10-K.
+  makes:
+  - Contract chip manufacturing
   cik: 1033767
   about:
     quote: Additionally, we utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co.,
@@ -338,6 +555,8 @@ companies:
   name: Applied Materials
   layer: tools
   summary: Makes the machines chip factories use to build chips.
+  makes:
+  - Wafer fabrication tools
   cik: 6951
   about:
     quote: We are experts in the design, development, production, and servicing of the critical wafer fabrication
@@ -351,6 +570,8 @@ companies:
   name: Lam Research
   layer: tools
   summary: Makes wafer fabrication equipment; its biggest customers are the chip and memory makers.
+  makes:
+  - Etch and deposition tools
   cik: 707549
   about:
     quote: We are a global supplier of innovative wafer fabrication equipment and services to the semiconductor
@@ -364,6 +585,8 @@ companies:
   name: KLA
   layer: tools
   summary: Makes equipment that inspects and measures chips during manufacturing.
+  makes:
+  - Inspection and measurement tools
   cik: 319201
   about:
     quote: We provide advanced process control and process-enabling solutions for manufacturing wafers, reticles/masks,
@@ -378,6 +601,8 @@ companies:
   name: ASML
   layer: tools
   summary: Makes lithography systems, the machines that print chip patterns onto wafers.
+  makes:
+  - Lithography machines
   cik: 937966
   about:
     quote: Our holistic lithography solutions, software and services help chipmakers achieve their highest yields
@@ -391,6 +616,8 @@ companies:
   name: Cadence
   layer: tools
   summary: Software engineers use to design chips.
+  makes:
+  - Chip design software
   cik: 813672
   about:
     quote: As customers tackle the challenges of designing increasingly intricate systems, they rely on our advanced
@@ -405,6 +632,9 @@ companies:
   name: Synopsys
   layer: tools
   summary: Chip-design software and reusable chip building blocks (IP).
+  makes:
+  - Chip design software
+  - Chip IP building blocks
   cik: 883241
   about:
     quote: We deliver trusted and comprehensive solutions spanning silicon design, silicon intellectual property
@@ -418,6 +648,8 @@ companies:
   name: Entegris
   layer: materials
   summary: Supplies the ultra-pure materials and filters chip factories need. TSMC is a major customer.
+  makes:
+  - Ultra-pure materials and filters
   cik: 1101302
   about:
     quote: Entegris, Inc. ("Entegris", "the Company", "us", "we", or "our") is a leading supplier of critical advanced
@@ -431,6 +663,8 @@ companies:
   name: Amkor
   layer: packaging
   summary: The largest US-headquartered company that packages and tests chips for others.
+  makes:
+  - Chip packaging and testing
   cik: 1047127
   about:
     quote: Amkor is the world's largest U.S. headquartered outsourced semiconductor assembly and test service provider
@@ -442,8 +676,13 @@ companies:
 - ref: Advanced Semiconductor Engineering, Inc.
   id: name-advanced-semiconductor-engineering
   name: ASE
+  cik: 1122411
+  ticker: ASX
+  files_with_sec: true
   layer: packaging
-  summary: Packages and tests chips; named by Broadcom and Credo. Files nothing with the SEC.
+  summary: Packages and tests chips; named by Broadcom and Credo. It belongs to ASE Technology Holding, which files reports with the SEC.
+  makes:
+  - Chip packaging and testing
   about:
     quote: We use third-party CMs for a significant majority of our assembly and test operations, including TSMC,
       Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware
@@ -458,6 +697,8 @@ companies:
   name: SPIL
   layer: packaging
   summary: Packages and tests chips; named by Broadcom and AMD. Files nothing with the SEC.
+  makes:
+  - Chip packaging and testing
   about:
     quote: The ATMP JVs, Siliconware Precision Industries Ltd. (SPIL) and King Yuan Electronics Company (KYEC) provide
       ATMP services for our products.
@@ -471,6 +712,8 @@ companies:
   name: KYEC
   layer: packaging
   summary: Tests chips; named by AMD and Credo. Files nothing with the SEC.
+  makes:
+  - Chip testing
   about:
     quote: The ATMP JVs, Siliconware Precision Industries Ltd. (SPIL) and King Yuan Electronics Company (KYEC) provide
       ATMP services for our products.
@@ -484,6 +727,8 @@ companies:
   name: Sigurd
   layer: packaging
   summary: Tests chips; named by Credo. Files nothing with the SEC.
+  makes:
+  - Chip testing
   about:
     quote: Upon the completion of processing at the foundry, we use third-party contractors for packaging, assembly
       and testing, including Amkor Technology Inc. (Amkor) and Advanced Semiconductor Engineering, Inc. (ASE) for
@@ -499,6 +744,8 @@ companies:
   name: Tongfu
   layer: packaging
   summary: AMD's partner in its assembly-and-test joint ventures. Files nothing with the SEC.
+  makes:
+  - Chip assembly and testing
   about:
     quote: We are party to two ATMP joint ventures (collectively, the ATMP JVs) with Tongfu Microelectronics Co.,
       Ltd.
@@ -512,6 +759,8 @@ companies:
   name: Arista
   layer: networking
   summary: Makes the network switches inside data centers; Broadcom supplies its switching chips.
+  makes:
+  - Data center network switches
   cik: 1596532
   about:
     quote: 'Our "Centers of Data" strategy is a fundamental pivot from legacy networking approaches that create
@@ -526,6 +775,8 @@ companies:
   name: Credo
   layer: networking
   summary: Makes high-speed copper and optical connections between AI servers.
+  makes:
+  - High-speed copper and optical connections
   cik: 1807794
   about:
     quote: The Company's highspeed copper and optical interconnect products deliver industry-leading power and performance
@@ -539,6 +790,9 @@ companies:
   name: Coherent
   layer: networking
   summary: Makes lasers and optical transceivers that carry data over fiber.
+  makes:
+  - Lasers
+  - Optical transceivers
   cik: 820318
   about:
     quote: Coherent Corp. ("Coherent," the "Company," "we," "us," or "our"), is a vertically integrated manufacturing
@@ -554,6 +808,8 @@ companies:
   name: Lumentum
   layer: networking
   summary: Makes optical and photonic parts for cloud and AI networks.
+  makes:
+  - Optical and photonic parts
   cik: 1633978
   about:
     quote: Our products are essential to a range of cloud, artificial intelligence and machine learning ("AI/ML"),
@@ -568,6 +824,8 @@ companies:
   layer: networking
   summary: Builds optical components and assembles products for other companies. Its two largest customers in fiscal
     2026 were Cisco and NVIDIA.
+  makes:
+  - Optical manufacturing services
   cik: 1408710
   about:
     quote: We provide advanced optical packaging and precision optical, electro-mechanical and electronic manufacturing
@@ -582,6 +840,8 @@ companies:
   name: BizLink
   layer: networking
   summary: Manufactures Credo's active electrical cables. Files nothing with the SEC.
+  makes:
+  - Active electrical cables
   about:
     quote: Upon the completion of processing at the foundry, we use third-party contractors for packaging, assembly
       and testing, including Amkor Technology Inc. (Amkor) and Advanced Semiconductor Engineering, Inc. (ASE) for
@@ -597,6 +857,16 @@ companies:
   name: Cisco
   layer: networking
   summary: Networking equipment; here as Fabrinet's largest customer.
+  makes:
+  - Networking equipment
+  - Silicon One networking chips
+  makes_evidence:
+  - quote: NVIDIA will enable Cisco Silicon One coupled with NVIDIA SuperNICs to become part of the NVIDIA Spectrum-X
+      Ethernet networking platform.
+    url: https://investor.cisco.com/news/news-details/2025/Cisco-Expands-Partnership-with-NVIDIA-to-Accelerate-AI-Adoption-in-the-Enterprise/default.aspx
+    publisher: Cisco
+    type: company
+    date: '2025-02-25'
   cik: 858877
   about:
     quote: During fiscal year 2026, Cisco Systems, Inc., NVIDIA Corporation, Nokia Corporation and Amazon.com, Inc.
@@ -611,6 +881,8 @@ companies:
   name: Nokia
   layer: networking
   summary: Network equipment; here as a Fabrinet customer.
+  makes:
+  - Network equipment
   cik: 924613
   about:
     quote: During fiscal year 2026, Cisco Systems, Inc., NVIDIA Corporation, Nokia Corporation and Amazon.com, Inc.
@@ -625,6 +897,8 @@ companies:
   name: Ciena
   layer: networking
   summary: Optical networking equipment; a Celestica customer.
+  makes:
+  - Optical networking equipment
   cik: 936395
   about:
     quote: Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc.,
@@ -639,6 +913,9 @@ companies:
   name: Supermicro
   layer: servers
   summary: Builds servers and full racks for AI and cloud data centers.
+  makes:
+  - AI servers
+  - Complete server racks
   cik: 1375365
   about:
     quote: We deliver rack-scale solutions optimized for various workloads, including artificial intelligence ("AI")
@@ -652,6 +929,16 @@ companies:
   name: Dell
   layer: servers
   summary: Sells servers, storage and networking, including AI servers.
+  makes:
+  - AI and cloud servers
+  - Storage and networking
+  - PCs
+  makes_evidence:
+  - quote: DELL is growing its presence in the server market through its PowerEdge servers, while HPE is expanding
+      its footprint in the server market through its ProLiant Servers and GreenLake platform.
+    url: https://www.nasdaq.com/articles/dell-technologies-vs-hpe-which-ai-server-stock-has-greater-upside
+    publisher: Nasdaq (Zacks)
+    type: press
   cik: 1571996
   about:
     quote: These solutions range from client devices and peripherals to infrastructure solutions across servers,
@@ -665,6 +952,21 @@ companies:
   name: Hewlett Packard Enterprise
   layer: servers
   summary: Server and networking maker; a Celestica customer.
+  makes:
+  - Servers
+  - AI systems with NVIDIA
+  makes_evidence:
+  - quote: DELL is growing its presence in the server market through its PowerEdge servers, while HPE is expanding
+      its footprint in the server market through its ProLiant Servers and GreenLake platform.
+    url: https://www.nasdaq.com/articles/dell-technologies-vs-hpe-which-ai-server-stock-has-greater-upside
+    publisher: Nasdaq (Zacks)
+    type: press
+  - quote: HPE and NVIDIA announce new NVIDIA AI Computing by HPE, a portfolio of co-developed AI solutions and joint
+      go-to-market integration
+    url: https://hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html
+    publisher: HPE
+    type: company
+    date: '2024-06-18'
   cik: 1645590
   about:
     quote: Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc.,
@@ -679,6 +981,9 @@ companies:
   name: Celestica
   layer: servers
   summary: Contract manufacturer whose 10-K names Amazon, Meta and Google as customers.
+  makes:
+  - Contract manufacturing
+  - Servers, storage and networking hardware
   cik: 1030894
   about:
     quote: We deliver both customized and jointly-designed products, and complete platform solutions in technologies
@@ -692,6 +997,9 @@ companies:
   name: Flex
   layer: servers
   summary: Contract manufacturer that also sells power and cooling products.
+  makes:
+  - Contract manufacturing
+  - Power and cooling products
   cik: 866374
   about:
     quote: The Company's full suite of specialized capabilities includes design and engineering, supply chain, manufacturing,
@@ -705,6 +1013,8 @@ companies:
   name: Jabil
   layer: servers
   summary: Contract manufacturer; Arista names it as a manufacturing partner.
+  makes:
+  - Contract manufacturing
   cik: 898293
   about:
     quote: Jabil is one of the leading providers of engineering, manufacturing, and supply chain solutions.
@@ -717,6 +1027,8 @@ companies:
   name: Sanmina
   layer: servers
   summary: Contract manufacturer; named by Arista and AMD.
+  makes:
+  - Contract manufacturing
   cik: 897723
   about:
     quote: The Company also entered into a Manufacturing Services Agreement with Sanmina with an initial term of
@@ -732,6 +1044,9 @@ companies:
   layer: servers
   summary: A contract manufacturer, also known as Foxconn. Files nothing with the SEC; named by NVIDIA, Broadcom
     and Arista.
+  makes:
+  - Contract electronics manufacturing
+  - AI data center racks
   about:
     quote: We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry
       Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.
@@ -745,6 +1060,8 @@ companies:
   name: Wistron
   layer: servers
   summary: A contract manufacturer; NVIDIA names it in its 10-K. Files nothing with the SEC.
+  makes:
+  - Contract manufacturing
   about:
     quote: We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry
       Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.
@@ -759,6 +1076,8 @@ companies:
   layer: servers
   summary: Makes Supermicro's chassis; Supermicro's 10-K describes it as a related party. Files nothing with the
     SEC.
+  makes:
+  - Server chassis
   about:
     quote: We use Ablecom Technology, Inc. ("Ablecom") and its affiliate Compuware Technology, Inc. ("Compuware"),
       both of which are related parties, for contract design and manufacturing coordination support.
@@ -773,6 +1092,9 @@ companies:
   layer: servers
   summary: Ablecom's affiliate; manufactures for Supermicro and distributes its products. Files nothing with the
     SEC.
+  makes:
+  - Manufacturing for Supermicro
+  - Distribution of Supermicro products
   about:
     quote: In addition, we have appointed Compuware as a nonexclusive authorized distributor of our products in
       Taiwan, China and Australia, in addition to acting as our sales representative on certain transactions in
@@ -787,6 +1109,16 @@ companies:
   name: IBM
   layer: other
   summary: Computer and services company; a Celestica customer.
+  makes:
+  - IBM Cloud
+  - Computers and IT services
+  makes_evidence:
+  - quote: 'IBM (NYSE: IBM) and AMD have announced a collaboration to deploy AMD Instinct MI300X accelerators as a
+      service on IBM Cloud.'
+    url: https://newsroom.ibm.com/2024-11-18-ibm-expands-its-ai-accelerator-offerings-announces-collaboration-with-amd
+    publisher: IBM
+    type: company
+    date: '2024-11-18'
   cik: 51143
   about:
     quote: Prior to our incorporation, we were an IBM manufacturing unit that provided manufacturing services to
@@ -801,6 +1133,17 @@ companies:
   name: GE Vernova
   layer: power
   summary: Makes products that generate, move, convert and store electricity.
+  makes:
+  - Gas turbines
+  - Grid equipment
+  makes_evidence:
+  - quote: offers a wide spectrum of heavy-duty and aeroderivative gas turbines for utilities, independent power producers,
+      and numerous industrial applications, ranging from small, mobile power to utility scale power plants.
+    url: https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm
+    publisher: GE Vernova 10-K
+    type: sec_filing
+    date: '2026-01-29'
+    context: 'GE Vernova''s 10-K, describing its Gas Power business:'
   cik: 1996810
   about:
     quote: GE Vernova Inc. (the Company, GE Vernova, our, we, or us) is a global leader in the electric power industry,
@@ -814,6 +1157,8 @@ companies:
   name: Eaton
   layer: power
   summary: A power management company whose products go into data centers, among other markets.
+  makes:
+  - Electrical power equipment
   cik: 1551182
   about:
     quote: Eaton Corporation plc (Eaton or the Company) is an intelligent power management company dedicated to
@@ -829,6 +1174,9 @@ companies:
   layer: power
   summary: Says it is the largest private-sector power producer in the world. Has 20-year nuclear power agreements
     with Microsoft and Meta.
+  makes:
+  - Nuclear power
+  - Electricity for big buyers
   cik: 1868275
   about:
     quote: 'Constellation Energy Corporation (Nasdaq: CEG), a Fortune 200 company headquartered in Baltimore, is
@@ -843,6 +1191,9 @@ companies:
   name: NextEra Energy
   layer: power
   summary: A US power company. Its agreement with Google enables the restart of the Duane Arnold nuclear plant, and it has about 2.5 GW of clean energy contracts with Meta.
+  makes:
+  - Electricity
+  - Nuclear, solar and storage power
   cik: 753308
   about: FROM_CLAIMS
 - ref: TLN
@@ -850,6 +1201,8 @@ companies:
   name: Talen Energy
   layer: power
   summary: Owns most of the Susquehanna nuclear plant, which sells power to Amazon.
+  makes:
+  - Nuclear power from Susquehanna
   cik: 1622536
   about: FROM_CLAIMS
 - ref: Kairos Power
@@ -857,12 +1210,24 @@ companies:
   name: Kairos Power
   layer: power
   summary: Developing small modular nuclear reactors (SMRs).
+  makes:
+  - Small modular nuclear reactors, in development
   about: FROM_CLAIMS
 - ref: VRT
   id: cik-0001674101
   name: Vertiv
   layer: cooling
   summary: Power and cooling equipment for data centers.
+  makes:
+  - Data center cooling
+  - Data center power equipment
+  makes_evidence:
+  - quote: we pioneer and deliver end-to-end power and cooling technologies to help our customers stay resilient,
+      optimized, and future-ready.
+    url: https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm
+    publisher: Vertiv 10-K
+    type: sec_filing
+    date: '2026-02-13'
   cik: 1674101
   about:
     quote: Vertiv is a global leader in critical digital infrastructure for applications in data centers, communication
@@ -876,6 +1241,15 @@ companies:
   name: Trane Technologies
   layer: cooling
   summary: Heating and cooling systems, including for data centers.
+  makes:
+  - Heating and cooling (HVAC) systems
+  makes_evidence:
+  - quote: We generate revenue and cash primarily through the design, manufacture, sales and service of solutions
+      for Heating, Ventilation and Air Conditioning (HVAC), transport refrigeration, and custom refrigeration solutions.
+    url: https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm
+    publisher: Trane Technologies 10-K
+    type: sec_filing
+    date: '2026-02-05'
   cik: 1466258
   about:
     quote: Trane Technologies plc is a global climate innovator.
@@ -888,6 +1262,16 @@ companies:
   name: Johnson Controls
   layer: cooling
   summary: Building systems, including data center cooling.
+  makes:
+  - Heating and cooling (HVAC) equipment
+  - Building systems
+  makes_evidence:
+  - quote: In 2005, Johnson Controls acquired York International, a global supplier of heating, ventilating and air-conditioning
+      ("HVAC") and refrigeration equipment and services.
+    url: https://www.sec.gov/Archives/edgar/data/833444/000083344425000097/jci-20250930.htm
+    publisher: Johnson Controls 10-K
+    type: sec_filing
+    date: '2025-11-14'
   cik: 833444
   about:
     quote: In addition, the increased maturity and adoption of AI and high-performance computing is currently impacting
@@ -902,6 +1286,8 @@ companies:
   name: Quanta Services
   layer: buildings
   summary: Builds electrical and grid infrastructure, including for data centers.
+  makes:
+  - Electrical and grid construction
   cik: 1050915
   about:
     quote: In addition, the investment of capital into the build out of data centers by technology customers in
@@ -916,6 +1302,8 @@ companies:
   name: Digital Realty
   layer: buildings
   summary: A landlord that owns and leases data centers. Oracle is its second-largest tenant.
+  makes:
+  - Data centers for lease
   cik: 1297996
   about:
     quote: Digital Realty Trust, Inc., through its controlling interest in Digital Realty Trust, L.P. and the subsidiaries
@@ -930,6 +1318,9 @@ companies:
   name: Equinix
   layer: buildings
   summary: Runs data centers that many companies share, plus xScale sites for hyperscalers.
+  makes:
+  - Shared data centers
+  - Hyperscale sites (xScale)
   cik: 1101239
   about:
     quote: xScale Data Centers are designed to serve the unique core workload deployment needs of a targeted group
@@ -943,6 +1334,8 @@ companies:
   name: Blue Owl Capital
   layer: investors
   summary: An investment firm whose funds co-own Meta's Hyperion data center campus.
+  makes:
+  - Investment funds
   cik: 1823945
   about: FROM_CLAIMS
 - ref: LUMN
@@ -950,6 +1343,16 @@ companies:
   name: Lumen
   layer: carrier
   summary: Runs a large communications network; its 10-K calls it one of the world's most interconnected.
+  makes:
+  - Fiber networks
+  makes_evidence:
+  - quote: With approximately 163,000 fiber on-net buildings and over 340,000 route miles of fiber optic cable globally
+      as of December 31, 2025, we are among the largest providers of communications services to domestic and global
+      enterprise customers.
+    url: https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm
+    publisher: Lumen 10-K
+    type: sec_filing
+    date: '2026-02-20'
   cik: 18926
   about:
     quote: We operate one of the world's most interconnected communications networks.
@@ -962,6 +1365,8 @@ companies:
   name: UPS
   layer: logistics
   summary: Package delivery and logistics. Amazon was 10.6% of its 2025 revenue.
+  makes:
+  - Package delivery and logistics
   cik: 1090727
   about:
     quote: UPS, founded in 1907, is a global package delivery and logistics provider.
@@ -974,6 +1379,8 @@ companies:
   name: FedEx
   layer: logistics
   summary: Package and freight delivery.
+  makes:
+  - Package and freight delivery
   cik: 1048911
   about:
     quote: FedEx provides customers and businesses worldwide with a broad portfolio of transportation, e-commerce,
@@ -988,6 +1395,8 @@ companies:
   name: C.H. Robinson
   layer: logistics
   summary: Freight logistics broker.
+  makes:
+  - Freight brokerage (truck, ocean, air)
   cik: 1043277
   about:
     quote: We deliver tailored solutions across the world via truckload, less-than-truckload, ocean, air, and more.
@@ -1000,6 +1409,9 @@ companies:
   name: Expeditors
   layer: logistics
   summary: Buys cargo space from airlines and shipping lines and resells it.
+  makes:
+  - Freight forwarding
+  - Customs brokerage
   cik: 746515
   about:
     quote: As a third-party logistics provider, we purchase cargo space from carriers (such as airlines, ocean shipping
@@ -1013,6 +1425,16 @@ companies:
   name: Apple
   layer: other
   summary: Consumer devices; here only as Amkor's largest customer.
+  makes:
+  - iPhone and Apple Watch
+  - Other consumer devices
+  makes_evidence:
+  - quote: The expansion means that soon, every iPhone and Apple Watch sold around the world will be built with Kentucky-made
+      cover glass.
+    url: https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program
+    publisher: Apple
+    type: company
+    date: '2025-08-06'
   cik: 320193
   about:
     quote: Direct sales to Apple and Qualcomm accounted for 29.8% and 11.1% of our net sales, respectively, for
@@ -1027,6 +1449,8 @@ companies:
   name: Applied Digital
   layer: buildings
   summary: Builds and leases AI data centers in North Dakota; CoreWeave is the tenant at its Polaris Forge 1 campus.
+  makes:
+  - AI data centers for lease
   cik: 1144879
   about: FROM_CLAIMS
 - ref: BE
@@ -1034,6 +1458,8 @@ companies:
   name: Bloom Energy
   layer: power
   summary: Makes fuel cells that generate power on site; it is deploying them at some Oracle Cloud data centers.
+  makes:
+  - Fuel cells for on-site power
   cik: 1664703
   about: FROM_CLAIMS
 - ref: BEP
@@ -1041,6 +1467,8 @@ companies:
   name: Brookfield Renewable
   layer: power
   summary: A renewable power company with a framework to develop over 10.5 GW of new capacity for Microsoft.
+  makes:
+  - Renewable power
   cik: 1533232
   about: FROM_CLAIMS
 - ref: CFS
@@ -1048,12 +1476,16 @@ companies:
   name: Commonwealth Fusion Systems
   layer: power
   summary: A fusion energy company. Google has invested in it and agreed to buy power from its first planned plant.
+  makes:
+  - Fusion power plants, in development
   about: FROM_CLAIMS
 - ref: CIFR
   id: cik-0001819989
   name: Cipher Digital
   layer: buildings
   summary: Formerly Cipher Mining. Leases data center space and power for AI, to Amazon Web Services and to Fluidstack.
+  makes:
+  - Data center space and power for AI
   cik: 1819989
   about: FROM_CLAIMS
 - ref: CORZ
@@ -1061,6 +1493,8 @@ companies:
   name: Core Scientific
   layer: buildings
   summary: Hosts about 590 MW of CoreWeave's computing infrastructure across six sites.
+  makes:
+  - Data center hosting for AI
   cik: 1839341
   about: FROM_CLAIMS
 - ref: ETR
@@ -1069,6 +1503,9 @@ companies:
   layer: power
   summary: A utility; Louisiana regulators approved its plan to build three gas plants to power Meta's Hyperion
     data center.
+  makes:
+  - Electric utility service
+  - Gas power plants
   cik: 65984
   about: FROM_CLAIMS
 - ref: Fluidstack
@@ -1077,12 +1514,17 @@ companies:
   layer: neocloud
   summary: An AI cloud platform. It leases data center capacity from TeraWulf and Cipher and is building Anthropic's
     data centers.
+  makes:
+  - AI cloud platform
+  - Data centers built for Anthropic
   about: FROM_CLAIMS
 - ref: GLXY
   id: cik-0001859392
   name: Galaxy Digital
   layer: buildings
   summary: Leases its Helios data center campus in West Texas to CoreWeave under a 15-year lease.
+  makes:
+  - The Helios data center campus
   cik: 1859392
   about: FROM_CLAIMS
 - ref: Intersect
@@ -1090,18 +1532,24 @@ companies:
   name: Intersect
   layer: buildings
   summary: Provides data center and energy infrastructure. Alphabet agreed to buy it for $4.8 billion plus debt.
+  makes:
+  - Data center and energy infrastructure
   about: FROM_CLAIMS
 - ref: Nscale
   id: name-nscale
   name: Nscale
   layer: neocloud
   summary: An AI cloud company backed by NVIDIA, Dell and Nokia, with a deal to provide Microsoft about 200,000 NVIDIA GB300 GPUs of infrastructure.
+  makes:
+  - AI cloud capacity
   about: FROM_CLAIMS
 - ref: OKLO
   id: cik-0001849056
   name: Oklo
   layer: power
   summary: Develops small modular nuclear reactors. Meta has committed funding for its early development work, and Equinix and Vertiv also work with it.
+  makes:
+  - Small modular nuclear reactors, in development
   cik: 1849056
   about: FROM_CLAIMS
 - ref: SoftBank
@@ -1109,12 +1557,16 @@ companies:
   name: SoftBank Group
   layer: investors
   summary: A Japanese investment group. It has put $30 billion into OpenAI and $2 billion into Intel.
+  makes:
+  - Investments in technology companies
   about: FROM_CLAIMS
 - ref: VST
   id: cik-0001692819
   name: Vistra
   layer: power
   summary: A power company selling Meta more than 2,600 MW from three nuclear plants under 20-year agreements.
+  makes:
+  - Nuclear power
   cik: 1692819
   about: FROM_CLAIMS
 - ref: WULF
@@ -1123,13 +1575,19 @@ companies:
   layer: buildings
   summary: Leases data center capacity at its Lake Mariner campus in New York to Fluidstack, with Google backing
     part of the debt.
+  makes:
+  - Data center capacity for lease
   cik: 1083301
   about: FROM_CLAIMS
 - ref: X-energy
   id: name-x-energy
   name: X-energy
+  cik: 2088896
+  ticker: XE
   layer: power
   summary: Develops small modular nuclear reactors. Amazon invested in it.
+  makes:
+  - Small modular nuclear reactors, in development
   about: FROM_CLAIMS
 
 - ref: InnoLight
@@ -1138,6 +1596,8 @@ companies:
   layer: networking
   summary: A Chinese maker of the plug-in optical transceivers that turn electrical signals into light inside AI
     data centers. NVIDIA names it among the leading suppliers of these modules.
+  makes:
+  - Optical transceivers
   about: FROM_CLAIMS
 - ref: Eoptolink
   id: name-eoptolink
@@ -1145,6 +1605,8 @@ companies:
   layer: networking
   summary: A Chinese maker of high-speed optical transceivers for AI data centers, one of the plug-in module suppliers
     NVIDIA names for its networking platforms.
+  makes:
+  - Optical transceivers
   about: FROM_CLAIMS
 - ref: Tokyo Electron
   id: name-tokyo-electron
@@ -1152,6 +1614,8 @@ companies:
   layer: tools
   summary: Japan's biggest maker of chipmaking tools. Its machines coat, etch, lay down films on and clean silicon
     wafers in the fabs of TSMC, Samsung, Intel and SK hynix.
+  makes:
+  - Coating, etching and cleaning tools
   about: FROM_CLAIMS
 - ref: GLW
   id: cik-0000024741
@@ -1159,20 +1623,31 @@ companies:
   layer: networking
   summary: The glass company that invented low-loss optical fiber. It supplies the fiber and cable that wire AI
     data centers together, including a deal worth up to $6 billion with Meta.
+  makes:
+  - Optical fiber and cable
+  - Cover glass
   cik: 24741
   about: FROM_CLAIMS
 - ref: Cerebras
   id: name-cerebras
   name: Cerebras
+  cik: 2021728
+  ticker: CBRS
   layer: chips
   summary: Makes dinner-plate-sized 'wafer-scale' AI chips and rents them out through its own cloud. OpenAI signed
     up for 750 megawatts of Cerebras computing through 2028.
+  makes:
+  - Wafer-scale AI chips
+  - AI cloud
   about: FROM_CLAIMS
 - ref: Schneider Electric
   id: name-schneider-electric
   name: Schneider Electric
   layer: power
   summary: A French maker of the electrical and cooling gear inside data centers, from switchgear to backup power. It co-designs power and cooling layouts for data centers full of NVIDIA AI systems.
+  makes:
+  - Electrical gear and backup power
+  - Data center cooling
   about: FROM_CLAIMS
 - ref: TSLA
   id: cik-0001318605
@@ -1180,6 +1655,16 @@ companies:
   layer: chips
   summary: The electric car and robot maker designs its own AI chips. Samsung will make the next one, AI6, in Texas
     under a $16.5 billion contract. Tesla also bought a $2 billion stake in xAI in January 2026.
+  makes:
+  - Electric cars
+  - Its own AI chips (AI6)
+  makes_evidence:
+  - quote: Samsung Electronics has secured an eight-year, $16.5 billion deal with Tesla to manufacture the electric
+      car maker’s forthcoming AI6 chip and its fab in Taylor, Texas.
+    url: https://www.datacenterdynamics.com/en/news/samsung-electronics-signs-165bn-deal-with-tesla-to-manufacture-ai6-chips-at-taylor-texas-fab/
+    publisher: DatacenterDynamics
+    type: press
+    date: '2025-07-28'
   cik: 1318605
   about: FROM_CLAIMS
 - ref: Crusoe
@@ -1188,6 +1673,9 @@ companies:
   layer: buildings
   summary: Builds AI data center campuses and runs its own GPU cloud. It built the 1.2-gigawatt Stargate campus
     in Abilene, Texas, that Oracle runs for OpenAI, and is building a 900-megawatt campus next door for Microsoft.
+  makes:
+  - AI data center campuses
+  - GPU cloud
   about: FROM_CLAIMS
 - ref: Quanta Computer
   id: name-quanta-computer
@@ -1195,13 +1683,18 @@ companies:
   layer: servers
   summary: A Taiwanese manufacturer that builds AI servers powered by NVIDIA chips. It names Amazon, Alphabet, Microsoft
     and Meta as its four big U.S. cloud customers. Not the same company as Quanta Services.
+  makes:
+  - AI servers
   about: FROM_CLAIMS
 - ref: ARM
   id: name-arm
   name: Arm
+  cik: 1973239
   layer: chips
   summary: Designs the CPU blueprints that other companies license. NVIDIA's Grace, Amazon's Graviton, Google's
     Axion and Microsoft's Cobalt processors are all built on Arm designs.
+  makes:
+  - CPU designs licensed to others
   about: FROM_CLAIMS
 - ref: Cohere
   id: name-cohere
@@ -1209,6 +1702,8 @@ companies:
   layer: ailab
   summary: A Canadian AI lab that builds models for businesses and governments rather than consumers. Oracle, NVIDIA,
     AMD and Cisco are among its investors.
+  makes:
+  - AI models for businesses and governments
   about: FROM_CLAIMS
 - ref: Character.AI
   id: name-character-ai
@@ -1216,6 +1711,9 @@ companies:
   layer: ailab
   summary: A chatbot app where people talk with AI characters. In 2024 Google licensed its technology and rehired
     its founders in a deal reported at $2.7 billion.
+  makes:
+  - Chatbot app with AI characters
+  - Language-model technology
   about: FROM_CLAIMS
 - ref: Perplexity
   id: name-perplexity
@@ -1223,6 +1721,8 @@ companies:
   layer: ailab
   summary: An AI answer engine that runs models from OpenAI, Anthropic, xAI and others. AWS is its main cloud, and
     it signed a $750 million deal for Microsoft Azure in 2026.
+  makes:
+  - AI answer engine
   about: FROM_CLAIMS
 - ref: G42
   id: name-g42
@@ -1230,12 +1730,17 @@ companies:
   layer: neocloud
   summary: Abu Dhabi's state-backed AI company. It runs data centers and builds AI models, is building Stargate
     UAE with OpenAI and Oracle, and has Microsoft as a $1.5 billion investor.
+  makes:
+  - AI data centers
+  - AI models
   about: FROM_CLAIMS
 - ref: Humain
   id: name-humain
   name: Humain
   layer: neocloud
   summary: Saudi Arabia's state-backed AI company. It is building AI data centers filled with NVIDIA and AMD chips, and an 'AI Zone' with Amazon.
+  makes:
+  - AI data centers in Saudi Arabia
   about: FROM_CLAIMS
 - ref: Scale AI
   id: name-scale-ai
@@ -1243,6 +1748,8 @@ companies:
   layer: ailab
   summary: Labels and creates the training data that AI labs use to build their models. Meta paid $14.3 billion
     for 49% of it in 2025 and hired its founder to lead Meta's superintelligence lab.
+  makes:
+  - Training data for AI models
   about: FROM_CLAIMS
 - ref: SSI
   id: name-safe-superintelligence-ssi
@@ -1250,6 +1757,8 @@ companies:
   layer: ailab
   summary: The AI lab founded by OpenAI co-founder Ilya Sutskever. It trains mostly on Google's TPU chips and signed
     a long-term deal for NVIDIA's Vera Rubin systems in 2026.
+  makes:
+  - Advanced AI research
   about: FROM_CLAIMS
 - ref: Thinking Machines Lab
   id: name-thinking-machines-lab
@@ -1257,6 +1766,8 @@ companies:
   layer: ailab
   summary: The AI lab founded by former OpenAI technology chief Mira Murati. NVIDIA has invested in it, and it rents
     NVIDIA-powered computing from Google Cloud.
+  makes:
+  - AI models and research
   about: FROM_CLAIMS
 - ref: Mistral AI
   id: name-mistral-ai
@@ -1264,6 +1775,9 @@ companies:
   layer: ailab
   summary: France's leading AI lab, maker of the Mistral models. Chip-tool maker ASML is its largest shareholder,
     and it runs its own NVIDIA-powered cloud in France.
+  makes:
+  - Mistral AI models
+  - Its own AI cloud in France
   about: FROM_CLAIMS
 - ref: xAI
   id: name-xai
@@ -1271,19 +1785,47 @@ companies:
   layer: ailab
   summary: Elon Musk's AI lab, maker of the Grok models, which it trains on its Colossus supercomputers in Memphis.
     SpaceX bought xAI in February 2026.
+  makes:
+  - Grok AI models
+  - Colossus supercomputers
+  makes_evidence:
+  - quote: combining the rocket-and-satellite company with the maker of the Grok chatbot.
+    url: https://www.dawn.com/news/1970823
+    publisher: Reuters (via Dawn)
+    type: press
+    date: '2026-02-03'
   about: FROM_CLAIMS
 - ref: SpaceX
   id: name-spacex
   name: SpaceX
+  cik: 1181412
+  ticker: SPCX
   layer: ailab
   summary: The rocket and Starlink satellite company. It bought xAI in February 2026, so the Grok models and the
     Colossus supercomputers now belong to SpaceX.
+  makes:
+  - Rockets and satellites
+  - Starlink internet
+  - Grok AI models, through xAI
+  makes_evidence:
+  - quote: combining the rocket-and-satellite company with the maker of the Grok chatbot.
+    url: https://www.dawn.com/news/1970823
+    publisher: Reuters (via Dawn)
+    type: press
+    date: '2026-02-03'
+  - quote: Starlink was already a cash flow engine, and now it adds an AI revenue layer on top
+    url: https://www.dawn.com/news/1970823
+    publisher: Reuters (via Dawn)
+    type: press
+    date: '2026-02-03'
   about: FROM_CLAIMS
 - ref: MGX
   id: name-mgx
   name: MGX
   layer: investors
   summary: An Abu Dhabi state-backed AI investment fund. It invested in xAI, is building a Paris AI campus with Mistral and NVIDIA, and co-founded the AI Infrastructure Partnership with BlackRock, Microsoft and NVIDIA.
+  makes:
+  - AI investment fund
   about: FROM_CLAIMS
 - ref: PIMCO
   id: name-pimco
@@ -1291,6 +1833,8 @@ companies:
   layer: investors
   summary: One of the world's biggest bond investors. Its funds bought the largest share of the $27 billion of bonds
     that pay for Meta's Hyperion data center campus in Louisiana.
+  makes:
+  - Bond investing
   about: FROM_CLAIMS
 - ref: Silver Lake
   id: name-silver-lake
@@ -1298,6 +1842,8 @@ companies:
   layer: investors
   summary: A technology-focused private equity firm. It founded Vantage Data Centers in 2010, still co-owns it with
     DigitalBridge, and holds a stake in G42.
+  makes:
+  - Technology private equity
   about: FROM_CLAIMS
 - ref: Vantage Data Centers
   id: name-vantage-data-centers
@@ -1305,6 +1851,8 @@ companies:
   layer: buildings
   summary: A developer of hyperscale data center campuses in North America, Europe and Asia, founded by Silver Lake
     and now led by DigitalBridge and Silver Lake as investors.
+  makes:
+  - Hyperscale data center campuses
   about: FROM_CLAIMS
 - ref: KKR
   id: cik-0001404912
@@ -1312,6 +1860,8 @@ companies:
   layer: investors
   summary: A global investment firm. With Energy Capital Partners it set up a $50 billion partnership to build data
     center campuses together with the power plants they need.
+  makes:
+  - Investment funds
   cik: 1404912
   about: FROM_CLAIMS
 - ref: Energy Capital Partners
@@ -1320,6 +1870,8 @@ companies:
   layer: investors
   summary: The largest private owner of power plants and renewables in the U.S. It teamed up with KKR on a $50 billion
     data center and power partnership.
+  makes:
+  - Power plant ownership
   about: FROM_CLAIMS
 - ref: DBRG
   id: cik-0001679688
@@ -1327,6 +1879,8 @@ companies:
   layer: investors
   summary: 'An investment firm that owns digital infrastructure: data centers, cell towers and fiber. SoftBank bought
     it for about $3.1 billion in 2026.'
+  makes:
+  - Digital infrastructure investing
   cik: 1679688
   about: FROM_CLAIMS
 - ref: Ampere Computing
@@ -1334,6 +1888,16 @@ companies:
   name: Ampere Computing
   layer: chips
   summary: Designs Arm-based server processors for cloud data centers. SoftBank bought it for $6.5 billion in 2025.
+  makes:
+  - Server chip designs
+  makes_evidence:
+  - quote: SoftBank Group Corp. (“SBG”) today announced that on November 25, 2025 (U.S. time), it completed the acquisition
+      of all equity interests in Ampere Computing Holdings LLC (“Ampere”), a U.S.-based semiconductor design company,
+      through its subsidiary Silver Bands 6 (US) Corp. (the “Transaction”).
+    url: https://amperecomputing.com/press/completion-of-acquisition-of-ampere-computing
+    publisher: Ampere Computing
+    type: company
+    date: '2025-11-25'
   about: FROM_CLAIMS
 - ref: BAM
   id: cik-0001937926
@@ -1341,6 +1905,8 @@ companies:
   layer: investors
   summary: A Canadian investment manager and one of the biggest owners of power and digital infrastructure. It runs
     a $100 billion AI infrastructure program with NVIDIA and committed up to $5 billion to Bloom Energy fuel cells.
+  makes:
+  - Power and digital infrastructure investing
   cik: 1937926
   about: FROM_CLAIMS
 - ref: APO
@@ -1349,6 +1915,8 @@ companies:
   layer: investors
   summary: A private-credit and private-equity firm. It paid $11 billion for 49% of Intel's Ireland chip-factory
     venture in 2024; Intel agreed to buy the stake back for $14.2 billion in 2026.
+  makes:
+  - Private credit and private equity
   cik: 1858681
   about: FROM_CLAIMS
 - ref: BLK
@@ -1357,6 +1925,8 @@ companies:
   layer: investors
   summary: The world's largest asset manager. With Microsoft, NVIDIA and MGX it founded the AI Infrastructure Partnership,
     whose group agreed to buy Aligned Data Centers for about $40 billion.
+  makes:
+  - Asset management
   cik: 2012383
   about: FROM_CLAIMS
 - ref: BX
@@ -1365,6 +1935,9 @@ companies:
   layer: investors
   summary: The biggest private-markets investor and a major data center owner through QTS. Its funds have lent billions
     to AI clouds such as CoreWeave.
+  makes:
+  - Private-markets investing
+  - Data centers, through QTS
   cik: 1393818
   about: FROM_CLAIMS
 - ref: Aligned Data Centers
@@ -1373,6 +1946,8 @@ companies:
   layer: buildings
   summary: A U.S. developer that builds and runs data center campuses for hyperscalers and AI clouds, with about
     5 gigawatts built or planned. A BlackRock-led group agreed to buy it for about $40 billion.
+  makes:
+  - Data center campuses for hyperscalers
   about: FROM_CLAIMS
 - ref: QTS
   id: name-qts-data-centers
@@ -1380,6 +1955,8 @@ companies:
   layer: buildings
   summary: One of the largest U.S. data center developers, owned by Blackstone since 2021. It builds large campuses
     that it leases to cloud companies.
+  makes:
+  - Large data center campuses for lease
   about: FROM_CLAIMS
 - ref: NTAP
   id: cik-0001002047
@@ -1387,6 +1964,9 @@ companies:
   layer: storage
   summary: A long-time maker of enterprise storage. Its ONTAP software runs inside storage services that AWS, Microsoft
     Azure and Google Cloud sell under their own names.
+  makes:
+  - Enterprise storage
+  - ONTAP storage software
   cik: 1002047
   about: FROM_CLAIMS
 - ref: DDN
@@ -1395,6 +1975,8 @@ companies:
   layer: storage
   summary: Makes high-speed storage for supercomputers and AI clusters, used by xAI, NVIDIA and Lambda. Blackstone
     invested $300 million in it in 2025.
+  makes:
+  - High-speed storage for AI
   about: FROM_CLAIMS
 - ref: SNDK
   id: cik-0002023554
@@ -1402,6 +1984,15 @@ companies:
   layer: storage
   summary: Makes NAND flash memory and SSDs, spun out of Western Digital in 2025. It co-owns flash memory fabs in
     Japan with Kioxia.
+  makes:
+  - Flash memory and storage
+  makes_evidence:
+  - quote: We face intense competition in the semiconductor memory and storage markets from a number of companies,
+      including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation
+    url: https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm
+    publisher: Micron 10-K
+    type: sec_filing
+    date: '2025-10-03'
   cik: 2023554
   about: FROM_CLAIMS
 - ref: Kioxia
@@ -1410,13 +2001,26 @@ companies:
   layer: storage
   summary: A Japanese maker of NAND flash memory, formerly Toshiba's memory business. It runs the world's largest
     flash fabs jointly with Sandisk.
+  makes:
+  - Flash memory
+  makes_evidence:
+  - quote: We face intense competition in the semiconductor memory and storage markets from a number of companies,
+      including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation
+    url: https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm
+    publisher: Micron 10-K
+    type: sec_filing
+    date: '2025-10-03'
   about: FROM_CLAIMS
 - ref: PSTG
   id: name-pure-storage
-  name: Pure Storage
+  name: Everpure (Pure Storage)
+  cik: 1474432
+  ticker: P
   layer: storage
   summary: Makes all-flash storage systems. Meta licenses its DirectFlash technology to replace hard disks with
     flash across its data centers.
+  makes:
+  - All-flash storage systems
   about: FROM_CLAIMS
 - ref: VAST Data
   id: name-vast-data
@@ -1424,6 +2028,8 @@ companies:
   layer: storage
   summary: Makes storage software for AI and is the main data platform under CoreWeave's cloud. Its customers also
     include AWS, Nebius and xAI.
+  makes:
+  - Storage software for AI
   about: FROM_CLAIMS
 - ref: Shin-Etsu Chemical
   id: name-shin-etsu-chemical
@@ -1431,6 +2037,15 @@ companies:
   layer: materials
   summary: Japan's largest chemical company and the world's biggest maker of silicon wafers, the ultra-pure discs
     that chips are built on.
+  makes:
+  - Silicon wafers
+  - Chip materials
+  makes_evidence:
+  - quote: Intel, TSMC, and Texas Instruments use materials produced by Shin-Etsu to make chips for computers, consumer
+      electronics, and telecommunications devices.
+    url: https://www.dnb.com/business-directory/company-profiles.shin-etsu_handotai_co_ltd.107697d891048d1f468d62a6ffa5b6d5.html
+    publisher: Dun & Bradstreet (company profile)
+    type: press
   about: FROM_CLAIMS
 - ref: GlobalWafers
   id: name-globalwafers
@@ -1438,6 +2053,8 @@ companies:
   layer: materials
   summary: The world's third-largest maker of silicon wafers, the blank discs that chips are built on. It runs the
     first new advanced 300 mm wafer plant in the U.S. in decades, in Sherman, Texas.
+  makes:
+  - Silicon wafers
   about: FROM_CLAIMS
 - ref: Air Liquide
   id: name-air-liquide
@@ -1445,6 +2062,8 @@ companies:
   layer: materials
   summary: A French industrial gas company. It supplies the ultra-pure nitrogen and other gases that chip fabs use
     up, including from a $250 million plant built for Micron's new Idaho fab.
+  makes:
+  - Ultra-pure industrial gases
   about: FROM_CLAIMS
 - ref: Ajinomoto
   id: name-ajinomoto
@@ -1452,6 +2071,9 @@ companies:
   layer: materials
   summary: Best known for MSG seasoning, it also makes Ajinomoto Build-up Film (ABF), the insulating film inside
     the substrates under nearly every high-end AI chip.
+  makes:
+  - ABF insulating film
+  - Food seasonings
   about: FROM_CLAIMS
 - ref: Unimicron
   id: name-unimicron
@@ -1459,6 +2081,8 @@ companies:
   layer: packaging
   summary: A Taiwanese maker of ABF package substrates, among the largest in the world and a challenger to Ibiden
     for AI chip substrates.
+  makes:
+  - ABF package substrates
   about: FROM_CLAIMS
 - ref: Hanmi Semiconductor
   id: name-hanmi-semiconductor
@@ -1466,6 +2090,8 @@ companies:
   layer: tools
   summary: A Korean maker of thermo-compression bonders, the machines that stack memory chips into HBM. It is the
     main bonder supplier for SK hynix and Micron.
+  makes:
+  - HBM chip-stacking bonders
   about: FROM_CLAIMS
 - ref: Ibiden
   id: name-ibiden
@@ -1473,6 +2099,8 @@ companies:
   layer: packaging
   summary: A Japanese maker of the substrates that chips are mounted on. It is the main substrate supplier for NVIDIA's
     AI chips and also serves Intel and AMD.
+  makes:
+  - Package substrates for AI chips
   about: FROM_CLAIMS
 - ref: Advantest
   id: name-advantest
@@ -1480,6 +2108,8 @@ companies:
   layer: tools
   summary: The world's largest maker of chip testers. NVIDIA and AMD rely on its machines to catch defective chips
     before they ship.
+  makes:
+  - Chip testers
   about: FROM_CLAIMS
 - ref: BESI
   id: name-besi-be-semiconductor-industries
@@ -1487,6 +2117,9 @@ companies:
   layer: tools
   summary: A Dutch maker of chip assembly machines and the leader in hybrid bonding, which joins stacked chips copper-to-copper.
     Applied Materials owns 9% of it.
+  makes:
+  - Chip assembly machines
+  - Hybrid bonding tools
   about: FROM_CLAIMS
 - ref: Wiwynn
   id: name-wiwynn
@@ -1494,6 +2127,8 @@ companies:
   layer: servers
   summary: 'A Taiwanese server maker from the Wistron group that designs and builds racks for the big clouds: Google,
     AWS, Meta and Microsoft.'
+  makes:
+  - Cloud and AI server racks
   about: FROM_CLAIMS
 - ref: ALAB
   id: cik-0001736297
@@ -1501,14 +2136,19 @@ companies:
   layer: networking
   summary: Makes the connectivity chips that link GPUs, CPUs and memory inside AI servers. Amazon holds a warrant
     tied to up to $6.5 billion of purchases.
+  makes:
+  - Connectivity chips for AI servers
   cik: 1736297
   about: FROM_CLAIMS
 - ref: Infineon
   id: cik-0001107457
   name: Infineon
+  files_with_sec: false
   layer: power
   summary: A German maker of power semiconductors, the chips that convert and control electricity inside server
     power supplies. It works with NVIDIA on 800-volt power for future AI racks.
+  makes:
+  - Power semiconductors
   cik: 1107457
   about: FROM_CLAIMS
 - ref: Delta Electronics
@@ -1517,6 +2157,9 @@ companies:
   layer: power
   summary: A Taiwanese maker of power supplies and cooling gear for servers and data centers, and one of NVIDIA's
     partners for 800-volt rack power.
+  makes:
+  - Server power supplies
+  - Cooling gear
   about: FROM_CLAIMS
 - ref: WMB
   id: cik-0000107263
@@ -1524,6 +2167,9 @@ companies:
   layer: power
   summary: A natural gas pipeline company that now builds gas power plants right beside data centers. Its Socrates
     plants in Ohio power a Meta campus.
+  makes:
+  - Natural gas pipelines
+  - Gas power plants beside data centers
   cik: 107263
   about: FROM_CLAIMS
 - ref: Calpine
@@ -1532,6 +2178,8 @@ companies:
   layer: power
   summary: The largest U.S. generator of electricity from natural gas and geothermal. Constellation bought it from
     Energy Capital Partners in January 2026.
+  makes:
+  - Gas and geothermal power
   about: FROM_CLAIMS
 - ref: CAT
   id: cik-0000018230
@@ -1539,6 +2187,9 @@ companies:
   layer: power
   summary: The heavy-equipment maker. Through its Solar Turbines unit and its engine business it sells gas turbines
     and generators that power data centers on site, including xAI's Colossus campuses.
+  makes:
+  - Gas turbines (Solar Turbines)
+  - Generators
   cik: 18230
   about: FROM_CLAIMS
 - ref: Helion
@@ -1547,6 +2198,8 @@ companies:
   layer: power
   summary: A fusion-power startup backed by Sam Altman. Microsoft signed the first-ever fusion power purchase agreement
     with it, for electricity starting in 2028.
+  makes:
+  - Fusion power, in development
   about: FROM_CLAIMS
 - ref: TerraPower
   id: name-terrapower
@@ -1554,6 +2207,8 @@ companies:
   layer: power
   summary: A Bill Gates-backed nuclear company building the sodium-cooled Natrium reactor. Meta agreed to help fund up
     to eight Natrium plants with up to 2.8 GW of power.
+  makes:
+  - Natrium nuclear reactors, in development
   about: FROM_CLAIMS
 
 - ref: APH
@@ -1562,6 +2217,8 @@ companies:
   layer: networking
   summary: One of the world's biggest makers of connectors and cables. Its high-speed copper cables and connectors
     carry signals and power inside NVIDIA's rack-scale AI systems.
+  makes:
+  - Connectors and cables
   cik: 820313
   about: FROM_CLAIMS
 - ref: Siemens Energy
@@ -1570,6 +2227,9 @@ companies:
   layer: power
   summary: A German maker of gas turbines and grid equipment. With Eaton it sells 500-megawatt on-site gas power
     plants built for data centers.
+  makes:
+  - Gas turbines
+  - Grid equipment
   about: FROM_CLAIMS
 - ref: D
   id: cik-0000715957
@@ -1577,14 +2237,20 @@ companies:
   layer: power
   summary: Virginia's main electric utility, whose territory includes Northern Virginia's 'Data Center Alley'. It
     is exploring a small modular nuclear reactor with Amazon.
+  makes:
+  - Electric utility service in Virginia
   cik: 715957
   about: FROM_CLAIMS
 - ref: AEP
   id: name-american-electric-power-aep
   name: American Electric Power (AEP)
+  cik: 4904
   layer: power
   summary: One of the largest U.S. utilities. It buys Bloom fuel cells to power data centers quickly, including
     for AWS in Ohio and a Google-contracted plant in Wyoming.
+  makes:
+  - Electric utility service
+  - Fuel-cell power for data centers
   about: FROM_CLAIMS
 - ref: MediaTek
   id: name-mediatek
@@ -1592,6 +2258,16 @@ companies:
   layer: chips
   summary: A Taiwanese chip designer best known for phone chips that also designs custom chips for cloud companies.
     It co-designed NVIDIA's GB10 chip, and NVIDIA invested $3.5 billion in its bonds in 2026.
+  makes:
+  - Custom AI chips for cloud companies
+  - Chip co-design (NVIDIA GB10)
+  makes_evidence:
+  - quote: AI chipmaking partners creating custom AI compute deployable with NVIDIA NVLink Fusion include MediaTek,
+      Marvell, Alchip, Astera Labs, Synopsys and Cadence.
+    url: https://nvidianews.nvidia.com/news/nvidia-nvlink-fusion-semi-custom-ai-infrastructure-partner-ecosystem
+    publisher: NVIDIA
+    type: company
+    date: '2025-05-18'
   about: FROM_CLAIMS
 
 hidden:

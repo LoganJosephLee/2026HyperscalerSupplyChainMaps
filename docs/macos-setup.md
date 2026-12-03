@@ -55,7 +55,6 @@ Then:
 cd ~
 gh repo clone LoganJosephLee/2026HyperscalerSupplyChainMaps
 cd 2026HyperscalerSupplyChainMaps
-git checkout claude/hyperscaler-supply-chain-graph-8p7qt4
 ```
 
 <details>
@@ -141,7 +140,7 @@ uv run hscm sections
 
 ```bash
 uv run hscm extract     # resumes if it was interrupted; never pays twice
-uv run hscm verify data/extractions.json --out report.json
+uv run hscm verify data/extractions.json --out data/verification-report.json
 uv run hscm review edit
 uv run hscm build
 make serve              # then open http://localhost:8000
@@ -156,7 +155,7 @@ Extraction output is tracked now, so it travels — but only if it is pushed:
 ```bash
 git add -A
 git commit -m "Extraction run so far"
-git push -u origin claude/hyperscaler-supply-chain-graph-8p7qt4
+git push
 ```
 
 Do this even mid-run. `data/extractions.json` is written after every section, so
