@@ -54,89 +54,49 @@
 
   <h2>How every quote is checked</h2>
   <ul>
-    <li>Quotes from SEC filings are matched against a saved copy of the filing every time the map is rebuilt. If a
-      quote is not in its filing, the build stops.</li>
-    <li>Quotes from web pages are checked by a script that fetches the page and searches it for the exact words. Each
-      quote on the site shows when it was last found. Some sites block scripts; for those, the last successful check
-      is kept.</li>
+    <li>Quotes from SEC filings are matched against a saved copy of the filing every time the map is rebuilt. A quote
+      that is not in its filing stops the rebuild.</li>
+    <li>Quotes from web pages are re-checked by fetching the page and searching it for the exact words. Each quote on
+      the site shows when it was last found.</li>
     <li>A deal that the companies have not confirmed themselves, such as one known only from news reports or shipping
       records, is labelled <em>Reported, not confirmed</em>.</li>
-    <li>The build also refuses a guided tour that steps along an uncited connection, a competitor entry without a
-      quote, and a company that has no quote of its own and no cited connection.</li>
   </ul>
 
-  <h2>How the SEC pipeline reads a filing</h2>
-  <p>Most of the SEC quotes were found by a pipeline that reads annual reports automatically.</p>
+  <h2>How the SEC quotes were found</h2>
   <ol class="steps">
-    <li><strong>Fetch.</strong> Annual reports are downloaded from SEC EDGAR and cached: 43 filings, 41 on Form 10-K
-      and 2 on Form 20-F.</li>
-    <li><strong>Split.</strong> Each filing is split into sections. The pipeline reads the business description, the
-      risk factors and the financial statements, plus every passage about customer concentration.</li>
-    <li><strong>Extract.</strong> A language model (Claude, through the Anthropic API) proposes relationships, each
-      with the sentence it says supports it, word for word. The model is never asked for a link or a date; those
-      are stamped from the filing itself.</li>
-    <li><strong>Verify.</strong> Every sentence is matched back against the filing. A sentence that is not there is
-      thrown out, not repaired, and a near match counts as a failure, because a paraphrase is what an invented claim
-      looks like. In the full run, 186 of 187 checked sentences matched.</li>
-    <li><strong>Resolve.</strong> Company names are matched to SEC registrant numbers. Uncertain matches went to a
-      person, and the decisions are saved in <code>aliases.yaml</code>.</li>
+    <li><strong>Read.</strong> A program downloads 43 annual reports from the SEC and reads the parts about the
+      business, its risks, its finances and its biggest customers.</li>
+    <li><strong>Extract.</strong> A language model (Claude) proposes relationships, each with the sentence that
+      supports it, word for word.</li>
+    <li><strong>Verify.</strong> Every sentence is matched back against the filing, and anything that is not there
+      word for word is thrown out. 186 of 187 sentences matched. The results were also read by hand and corrected
+      where needed.</li>
   </ol>
-  <p>Verification catches invented sentences. It cannot catch a real sentence read the wrong way, so the extracted
-    records were also read by hand; the fixes are kept in <code>sources/corrections.yaml</code>.</p>
 
   <h2>Who gets written down</h2>
   <p>US companies must report when a single customer makes up 10% or more of their revenue, and they often name it.
     That rule falls mostly on suppliers: a chipmaker names its big cloud customers, while the cloud companies' own
-    reports rarely name their suppliers. Smaller relationships usually go unnamed.</p>
-  <p>So coverage follows who gets written down, not company size. A large supplier that nobody names stays off the
-    map, and a company based outside the US appears only when a filing, an announcement or a news report names it.</p>
+    reports rarely name their suppliers. So coverage follows who gets written down, not company size, and a large
+    supplier that nobody names stays off the map.</p>
+  <p><span data-fig="nonfilers">63</span> of the companies here do not file reports with the SEC, such as OpenAI,
+    Samsung and Foxconn. They are on the map because a filing, an announcement or a news report names them.</p>
 
-  <h2>Companies that do not file with the SEC</h2>
-  <p><span data-fig="nonfilers">65</span> of the companies here do not file reports with the SEC: private companies
-    such as OpenAI, and companies listed only outside the US, such as Samsung and Foxconn. They are on the map because
-    a filing, an announcement or a news report names them, and there are no SEC filings of their own to check those
-    claims against.</p>
-
-  <h2>Floors, products and competitors</h2>
+  <h2>Floors, competitors and numbers</h2>
   <ul>
-    <li>Floors group companies by the job they do in the chain. Choosing a floor is the one place the map uses
-      judgement rather than a quote: a company that does several jobs sits on the floor of its main role here, and its
-      panel lists everything it makes.</li>
-    <li>Each list of what a company makes is backed by a quote: the one behind its summary, one of its own, or its
-      cited deals.</li>
-    <li>Competitors are named only when a source names them. More than half of the pairs come from the competition
-      section of a company's own annual report; the rest come from news reports and company pages. When a company lists its rivals, each one is shown as competing with that company; nothing is
-      claimed about how those rivals relate to each other. <span data-fig="norivals">75</span> companies have no cited
-      competitor yet, often because the companies they compete with are not on the map. Their panels show the other
-      companies on the same floor instead.</li>
-  </ul>
-
-  <h2>Numbers</h2>
-  <p>A number appears only when a quote states it. Shares do not all measure the same thing: one filing gives a share
-    of the supplier's revenue, another a share of the buyer's purchases, another a share of the wafers it buys. Each
-    is shown as its source states it, so two numbers on the map are not always comparable.</p>
-
-  <h2>Known gaps</h2>
-  <ul>
-    <li>ASML's annual report on Form 20-F follows its own layout, which the section splitter cannot read correctly, so
-      the pipeline skips it rather than read the wrong text. ASML still appears through other companies' filings and
-      announcements.</li>
-    <li>Which filings the pipeline reads is a choice, listed in <code>src/hscm/config.py</code>. A company whose own
-      filings are not read appears only when someone else names it.</li>
-    <li>SEC filings were read up to <span data-fig="secdate">August 18, 2026</span>. The newest source on the map is
-      from <span data-fig="newest">September 30, 2026</span>, and the map was last rebuilt on
-      <span data-fig="built">December 2, 2026</span>.</li>
+    <li>Floors group companies by the job they do in the chain. A company that does several jobs sits on the floor
+      of its main role, and its panel lists everything it makes.</li>
+    <li>Competitors are named only when a source names them, most of them from the competition section of a
+      company's own annual report. <span data-fig="norivals">75</span> companies have no cited competitor yet; their
+      panels show the other companies on the same floor instead.</li>
+    <li>A number appears only when a quote states it, and each is shown as its source states it, so two numbers on
+      the map are not always comparable.</li>
+    <li>SEC filings were read up to <span data-fig="secdate">August 18, 2026</span>, and the newest source on the map
+      is from <span data-fig="newest">September 30, 2026</span>.</li>
   </ul>
 
   <h2>Get the data</h2>
-  <ul>
-    <li><a href="data/map.json" download>map.json</a>: everything on this site, including every company, connection,
-      quote and source.</li>
-    <li><a href="data/relationships.csv" download>relationships.csv</a>: the raw output of the SEC pipeline, one row
-      per relationship with its supporting sentence and a link to the filing.</li>
-    <li>The code, the hand-curated source files and the tests are on
-      <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">GitHub</a>.</li>
-  </ul>
+  <p>Everything on this site is in one file: <a href="data/map.json" download>map.json</a>. The code is on
+    <a href="https://github.com/LoganJosephLee/2026HyperscalerSupplyChainMaps">GitHub</a>.</p>
 </main>
 
 <footer class="site-footer">
@@ -175,8 +135,7 @@
       nonfilers: data.nodes.filter(function (n) { return !n.files_with_sec; }).length,
       norivals: data.nodes.filter(function (n) { return !(n.rivals || []).length; }).length,
       secdate: fmt(m.sec_data_as_of),
-      newest: fmt(m.newest_source_date),
-      built: fmt(m.built)
+      newest: fmt(m.newest_source_date)
     };
     document.querySelectorAll("[data-fig]").forEach(function (el) {
       var v = figs[el.getAttribute("data-fig")];

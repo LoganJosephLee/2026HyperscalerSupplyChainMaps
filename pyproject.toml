@@ -40,5 +40,5 @@ testpaths = ["tests"]
 # cp1252 on Windows — so a filing containing a non-breaking hyphen writes fine
 # on one machine and raises UnicodeEncodeError on another. This is the only
 # check that catches it without a Windows machine to run on. Requires
-# PYTHONWARNDEFAULTENCODING=1, which the Makefile and run.ps1 both set.
+# PYTHONWARNDEFAULTENCODING=1, which the Makefile and the test workflow set.
 filterwarnings = ["error::EncodingWarning"]
